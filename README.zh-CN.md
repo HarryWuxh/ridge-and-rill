@@ -42,7 +42,7 @@ $minecraft-build 用随包的局域网客户端连接我的基岩版测试世界
 <details>
 <summary><strong>第一次试建：检查 9 × 7 铜石地坪</strong></summary>
 
-<img src="minecraft-build/assets/details/views/inlay-main.webp" width="280" alt="63 格铜石地坪俯视图">
+<img src="https://harrywuxh.github.io/ridge-and-rill/inlay.webp" width="280" alt="63 格铜石地坪俯视图">
 
 选一片远离出生点的平整石地，锚点取地面中心上方第一格空气。把示例坐标换成你的位置，保持区块加载，玩家和其他实体都退到施工范围及外围两格之外。
 

@@ -43,7 +43,7 @@ Expect `world=... fingerprint=... permission=...`. Compare the world name with t
 <details>
 <summary><strong>First build: check a 9 × 7 courtyard tile</strong></summary>
 
-<img src="minecraft-build/assets/details/views/inlay-main.webp" width="280" alt="Top view of the 63-block copper and stone inlay">
+<img src="https://harrywuxh.github.io/ridge-and-rill/inlay.webp" width="280" alt="Top view of the 63-block copper and stone inlay">
 
 Pick a flat stone base away from spawn. Use the first air block above the center as the anchor. Replace the example coordinates below. Keep the site loaded and all entities outside the footprint plus two blocks.
 
