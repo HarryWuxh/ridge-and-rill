@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>山城营造录 | 给 Codex 等 AI Agent 的 Minecraft 建造 Skill</title>
+    <meta
+      name="description"
+      content="把山城营造录装进 Codex，让 AI Agent 帮你规划 Minecraft 建筑，按反馈改稿、检查并交付分层图纸。"
+    />
+    <meta property="og:title" content="山城营造录 | 给 Codex 等 AI Agent 的 Minecraft 建造 Skill" />
+    <meta
+      property="og:description"
+      content="把山城营造录装进 Codex，让 AI Agent 帮你规划 Minecraft 建筑，按反馈改稿、检查并交付分层图纸。"
+    />
+    <meta property="og:url" content="https://harrywuxh.github.io/ridge-and-rill/zh.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://harrywuxh.github.io/ridge-and-rill/images/ridge.jpg" />
+    <meta property="og:image:alt" content="暮色下的山城" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://harrywuxh.github.io/ridge-and-rill/zh.html" />
+    <link rel="alternate" hreflang="en" href="https://harrywuxh.github.io/ridge-and-rill/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://harrywuxh.github.io/ridge-and-rill/zh.html" />
+
+    <link rel="stylesheet" href="gallery.css?v=120" />
+    <script defer src="guide.js?v=120"></script>
+  </head>
+  <body>
+    <header class="wrap">
+      <a class="brand" href="#">
+        Ridge
+        <i>&amp;</i>
+        Rill
+        <span>山城营造录</span>
+      </a>
+      <nav aria-label="主导航">
+        <a class="optional" href="#try">安装到 Codex</a>
+        <a href="#connect">接入游戏</a>
+        <a class="optional" href="showcase-zh.html">作品故事</a>
+        <a href="https://github.com/HarryWuxh/ridge-and-rill">GitHub ↗</a>
+        <a href="index.html?lang=en">EN</a>
+      </nav>
+    </header>
+    <main>
+      <div class="hero" id="ridge">
+        <img
+          fetchpriority="high"
+          width="2880"
+          height="1462"
+          src="images/ridge.jpg"
+          alt="暮色中的山城，主堡和白塔俯瞰广场"
+        />
+        <div class="wrap">
+          <div class="lead">
+            <p class="tag">面向 AI Agent 的开源 Minecraft 建造 Skill</p>
+            <h1>
+              让 Codex 当你的
+              <br />
+              Minecraft 建筑师
+            </h1>
+            <p>
+              告诉
+              Agent，你想从哪里看见家，走近时又舍不得哪处细节。它会为你规划整片建筑，按反馈改稿、检查，并给出能照着搭的图纸。
+            </p>
+            <div class="row">
+              <a class="cta" href="#try">在 Codex 里试试 →</a>
+              <a href="#example">看看它怎么改 ↓</a>
+            </div>
+          </div>
+        </div>
+        <div class="credit">山城　/　离线渲染</div>
+      </div>
+      <section class="wrap" id="example">
+        <p class="tag">山城实作　/　从花园回家</p>
+        <h2>
+          主堡要醒目，
+          <wbr />
+          <span class="keep-title">小亭也要找得到。</span>
+        </h2>
+        <div class="intro">
+          <blockquote>
+            “我从花园望过去，一眼就能认出主堡，却总看不清该在哪儿拐上露台。能让路边的小亭也好认一点，又不把它盖成第二座塔吗？”
+          </blockquote>
+          <p>
+            Agent
+            保留了高塔原来的高度，把层层实顶打开，让四道石肋托起灯亭，肋间露出天空。小亭沿用同样的深色屋面，屋脊却低低地落在石廊转角。
+          </p>
+        </div>
+        <div class="comparison">
+          <figure>
+            <a href="images/gardenview-before.png">
+              <img
+                loading="lazy"
+                width="970"
+                height="1057"
+                src="images/gardenview-before.png"
+                alt="小亭的浅色檐墙和身后的窗台连成一片。"
+              />
+            </a>
+            <figcaption>
+              <b>原稿</b>
+              小亭的浅色檐墙和身后的窗台连成一片。
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="images/gardenview-after.png">
+              <img
+                loading="lazy"
+                width="970"
+                height="1057"
+                src="images/gardenview-after.png"
+                alt="塔冠透出天空，小亭标出转弯，石廊把两处连起来。"
+              />
+            </a>
+            <figcaption>
+              <b>改稿</b>
+              塔冠透出天空，小亭标出转弯，石廊把两处连起来。
+            </figcaption>
+          </figure>
+        </div>
+        <div class="spread">
+          <div class="intro">
+            <p class="tag">再走近几步　/　花园小亭</p>
+            <blockquote>
+              “可别把小亭改成一块平顶。那是我每天拐去露台的地方。远看让它安静一点，走到檐下，我还想看到石拱里那盏灯。”
+            </blockquote>
+            <p>八根柱子留在原位。厚檐退开，露出柱头、拱腹和吊灯。两根柱子之间，照旧能穿过去。</p>
+          </div>
+          <div class="comparison">
+            <figure>
+              <a href="images/below-before.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="980"
+                  src="images/below-before.png"
+                  alt="厚檐压住入口，拱藏在后面。"
+                />
+              </a>
+              <figcaption>
+                <b>原稿</b>
+                厚檐压住入口，拱藏在后面。
+              </figcaption>
+            </figure>
+            <figure>
+              <a href="images/below-after.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="980"
+                  src="images/below-after.png"
+                  alt="檐口收薄，拱和吊灯成了眼前的主角。"
+                />
+              </a>
+              <figcaption>
+                <b>改稿</b>
+                檐口收薄，拱和吊灯成了眼前的主角。
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+        <p class="fine">
+          山城设计记录改写，非逐字对话。同组前后图来自相同机位的离线模型。已有世界的测绘与改建另用了项目工具。
+        </p>
+        <div class="by">
+          <a href="showcase-zh.html">换个距离看：从塔冠、沿廊到檐下 →</a>
+          <a href="showcase-zh.html#ferry">没有城墙的湖村，靠什么认路？</a>
+        </div>
+      </section>
+      <section class="soft" id="start">
+        <div id="try" class="wrap prompts">
+          <div>
+            <p class="tag">第一次使用　/　无需打开游戏</p>
+            <h2>换到你的世界试试。</h2>
+            <p class="desc">
+              在电脑上用 Codex
+              打开一个本地项目。把第一段发到对话框里，安装后新开会话，再说你想建什么。找不到技能时重启 Codex。
+            </p>
+            <div class="links">
+              <a
+                href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#安装"
+              >
+                安装指南 ↗
+              </a>
+              <a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip">
+                下载 ZIP ↓
+              </a>
+            </div>
+            <p class="fine">用别的 Agent？把完整技能目录交给支持读取本地文件的 Agent，让它从 SKILL.md 开始。</p>
+          </div>
+          <div class="steps">
+            <div>
+              <h3>安装到 Codex</h3>
+              <div class="cmd">
+                <pre>
+$skill-installer 请从 https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build 安装 minecraft-build 技能。</pre
+                >
+                <button data-text="复制到剪贴板" aria-label="复制安装请求">
+                  <img src="lucide/icons/copy.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div>
+              <h3>在新会话里，先要一版方案</h3>
+              <div class="cmd">
+                <pre>
+$minecraft-build 我想在临湖的山坡上建一座能长期住的城堡。从船上要能认出回家的主堡，靠岸后沿城墙走，不看路牌也能找到花园入口。转角留座能歇脚的小亭，石拱下挂一盏灯。别让一排塔顶把山脊全挡住。先给我看方案，不连接游戏。</pre
+                >
+                <button data-text="复制到剪贴板" aria-label="复制第一句">
+                  <img src="lucide/icons/copy.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div>
+              <h3>看过方案，接着说</h3>
+              <div class="cmd">
+                <pre>
+小亭我很喜欢，尤其是走到下面抬头看见的拱和灯。可从船上看，它比主堡还抢眼。别把主堡加高，也别把亭子拆了。能让我从水上、沿墙转弯和站在檐下各看一次改前改后吗？</pre
+                >
+                <button data-text="复制到剪贴板" aria-label="复制改稿要求">
+                  <img src="lucide/icons/copy.svg" alt="" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="connect" class="wrap split">
+        <div>
+          <p class="tag">从图纸到游戏</p>
+          <h2>能直接建进我的世界吗？</h2>
+          <p class="desc">安装 Skill 不会自动连接游戏。先让 Agent 帮你判断设备适合哪种方式。</p>
+          <div class="cmd">
+            <pre>
+$minecraft-build 我想把方案建到我的世界里。先问我用什么设备和游戏版本，检查本机条件，告诉我下一步怎么做。先不要连接游戏或修改世界。</pre
+            >
+            <button data-text="复制到剪贴板" aria-label="复制接入请求">
+              <img src="lucide/icons/copy.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div>
+          <details open>
+            <summary>兼容的基岩版局域网 · Agent 试建</summary>
+            <p>
+              备份存档，在同一可信局域网打开测试副本，开启多人游戏和局域网可见。确认版本和权限兼容后，私下提供主机的内网地址和端口。先只核对世界，再检查空地；你确认范围、另行授权后，Agent
+              才施工并回读。
+            </p>
+            <a
+              href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#开世界"
+            >
+              照着接入，先试一块小地坪 ↗
+            </a>
+          </details>
+          <details>
+            <summary>可导入行为包的基岩版 · 由你确认</summary>
+            <p>Agent 准备行为包。你在测试副本中导入、启用并检查空地，确认后执行，再按指引复核。</p>
+            <a
+              href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#行为包"
+            >
+              查看行为包步骤 ↗
+            </a>
+          </details>
+          <details>
+            <summary>Java 版或只想自己搭 · 按图施工</summary>
+            <p>让 Agent 按你的版本整理每层搭法和用料，核对方块名称与朝向。不需要向它开放世界。</p>
+            <a href="island-home.html">试读湖畔小屋逐层图 ↗</a>
+          </details>
+          <p class="fine">
+            随包工具只在兼容的基岩版空地新建，不会替换旧建筑。具体能否直连取决于游戏版本、设备和权限。
+          </p>
+        </div>
+      </section>
+      <section class="night" id="ferry">
+        <div class="wrap">
+          <p class="tag">从零设计　/　麦帆渡与双钟坡</p>
+          <h2>从湖上认钟楼，下船后看哪里？</h2>
+          <p class="deck">
+            一个没有看过山城工程和对话的 Agent，只带着 Skill
+            设计了麦帆渡。钟楼让人从水上认出渡口。上岸后，两座摊棚之间露出的台阶，把人引进村子。
+          </p>
+          <figure class="shot">
+            <a href="images/ferry-shore.jpg">
+              <img
+                loading="lazy"
+                width="2560"
+                height="1414"
+                src="images/ferry-shore.jpg"
+                alt="湖心看麦帆渡的钟楼和码头"
+              />
+            </a>
+          </figure>
+          <a href="showcase-zh.html#ferry">顺着小溪，从新码头走到老村 →</a>
+        </div>
+      </section>
+      <div class="sr-only feedback" role="status"></div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>Ridge &amp; Rill</strong>
+        　·　
+        <a href="https://github.com/HarryWuxh/ridge-and-rill">GitHub ↗</a>
+        　·　代码及蓝图适用 MIT 许可。宣传图为离线渲染，版权归 HarryWuxh 所有。技能包不含完整世界或宣传渲染器。
+        <br />
+        独立社区项目，与 Mojang 或 Microsoft 无关联，未经两者批准。 ·
+        <a href="lucide/LICENSE">Lucide</a>
+      </div>
+    </footer>
+  </body>
+</html>

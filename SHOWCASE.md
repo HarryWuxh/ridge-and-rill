@@ -1,10 +1,20 @@
 # Reading a build · 看图学营造
 
-[Interactive study / 试排三跨](https://harrywuxh.github.io/ridge-and-rill/showcase.html#bays) · [Skill / 技能](minecraft-build/SKILL.md) · [English](README.md) · [中文入门](README.zh-CN.md)
+[Four viewpoints](https://harrywuxh.github.io/ridge-and-rill/showcase.html?lang=en#tower) · [山城四组对照](https://harrywuxh.github.io/ridge-and-rill/showcase-zh.html#tower) · [Interactive study / 试排三跨](https://harrywuxh.github.io/ridge-and-rill/showcase.html#bays) · [Skill / 技能](minecraft-build/SKILL.md) · [English](README.md) · [中文入门](README.zh-CN.md)
 
 Use each view to ask one question. An image can show a sightline. You still need geometry to prove clearance, and a loaded game to verify water and neighbor updates.
 
 每个视角只回答一个问题。效果图能说明视线，不能替代净空检查、水流稳定后的回读或存盘重开复验。
+
+## One landmark, four views · 主堡与小亭
+
+[![Keep and pavilion viewed from the garden](docs/images/gardenview-after.png)](https://harrywuxh.github.io/ridge-and-rill/showcase.html?lang=en#tower)
+
+The keep did not grow taller. An open crown sets it against the sky, while a short dark roof marks the turn on the terrace. From underneath, the stone arch and lantern matter more than the skyline. On the way back, one light marks the stair. Each pair uses the same camera across two offline revisions.
+
+从花园望去，透空的塔冠和低矮的亭顶各有轮廓。走近转角，抬头能看见石拱和灯；回头时，梯口的一盏灯接手指路。高塔没有加高，亭下八根柱子未移。四组对照使用原模型同机位渲染。
+
+[How the agent judges hierarchy / 主次、节奏与连接](minecraft-build/references/hierarchy.md) · [From the dock to the old village / 两村总图](https://harrywuxh.github.io/ridge-and-rill/showcase-zh.html#twins)
 
 ## Wheatsail Ferry · 麦帆渡
 

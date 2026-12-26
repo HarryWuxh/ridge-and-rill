@@ -1,65 +1,85 @@
-<h1 align="center"><a href="https://harrywuxh.github.io/ridge-and-rill/"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/ridge-zh-sm.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/ridge-zh.jpg" width="100%" alt="山城营造录 · 用 Codex 等 AI Agent 建造 Minecraft 建筑的 Skill"></picture></a><br>
-  <a href="#安装到-codex"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/install-zh-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/install-zh.png" width="25%" alt="安装到 Codex"></picture></a><a href="#接入游戏"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/connect-zh-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/connect-zh.png" width="25%" alt="接入游戏"></picture></a><a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/zip-zh-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/zip-zh.png" width="25%" alt="下载完整包"></picture></a><a href="README.md"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/language-zh-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/language-zh.png" width="25%" alt="English"></picture></a>
-</h1>
+# 山城营造录 · 给 Codex 等 AI Agent 的 Minecraft 建造 Skill
 
-**山城营造录是让 Codex 等 AI Agent 帮你设计、建造和检查 Minecraft 建筑的 Skill。** 你说想住在什么地方、哪些东西舍不得拆，Agent 负责把想法做成方案。看过效果，直接用日常语言改；满意后可以拿图纸自己搭，或授权 Agent 在兼容的基岩版世界里试建。
+告诉 Agent，你想从哪里看见家，走近时又舍不得哪处细节。它会为你规划整片建筑，按反馈改稿、检查，并给出能照着搭的图纸。在兼容的基岩版里，还可以授权它在空地试建并复查。
 
-[项目主页](https://harrywuxh.github.io/ridge-and-rill/?lang=zh) · [看作品](https://harrywuxh.github.io/ridge-and-rill/showcase.html) · [接入游戏](#接入游戏) · [English](README.md)
+**[安装到 Codex](#start)** · [能接入我的游戏吗？](#connect) · [English](README.md) · [网站](https://harrywuxh.github.io/ridge-and-rill/zh.html) · [作品故事](https://harrywuxh.github.io/ridge-and-rill/showcase-zh.html)
 
-## 从一句话开始
+![山城全景](https://harrywuxh.github.io/ridge-and-rill/images/ridge.jpg)
 
-> 用 $minecraft-build 帮我在湖边建个适合长期生存的小村。想在家门口钓鱼，岸边的老树别动。先给我看看整体效果。
+## 主堡要醒目，小亭也要找得到。
 
-[![麦帆渡，从湖面望向钟楼、磨坊和农田](https://harrywuxh.github.io/ridge-and-rill/images/readme/ferry.jpg)](https://harrywuxh.github.io/ridge-and-rill/showcase.html#ferry)
+> “我从花园望过去，一眼就能认出主堡，却总看不清该在哪儿拐上露台。能让路边的小亭也好认一点，又不把它盖成第二座塔吗？”
 
-**麦帆渡** · 一个新会话里的 Agent 用这套技能从零设计的湖岸聚落。它没有拿到山城工程或之前的对话。[走进麦帆渡](https://harrywuxh.github.io/ridge-and-rill/showcase.html#ferry)
+Agent 保留了高塔原来的高度，把层层实顶打开，让四道石肋托起灯亭，肋间露出天空。小亭沿用同样的深色屋面，屋脊却低低地落在石廊转角。
 
-不需要先选蓝图，也不用先接入游戏。Agent 会安排建筑、道路和日常设施，检查方案后交给你看。有想法就接着说：
+<a href="https://harrywuxh.github.io/ridge-and-rill/images/gardenview-before.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/gardenview-before.png" alt="小亭的浅色檐墙和身后的窗台连成一片。" width="49%"></a> <a href="https://harrywuxh.github.io/ridge-and-rill/images/gardenview-after.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/gardenview-after.png" alt="塔冠透出天空，小亭标出转弯，石廊把两处连起来。" width="49%"></a>
 
-> 码头可以再热闹一点，住宅就照现在这样。帮我改好，再看看从船上望过去是什么样。
+> “可别把小亭改成一块平顶。那是我每天拐去露台的地方。远看让它安静一点，走到檐下，我还想看到石拱里那盏灯。”
 
-## 在已有世界里继续建
+八根柱子留在原位。厚檐退开，露出柱头、拱腹和吊灯。两根柱子之间，照旧能穿过去。
 
-[![山城近景：正门镇的山脚集市与主堡廊下灯火](https://harrywuxh.github.io/ridge-and-rill/images/readme/walk.jpg)](https://harrywuxh.github.io/ridge-and-rill/showcase.html#city-title)
+<a href="https://harrywuxh.github.io/ridge-and-rill/images/below-before.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/below-before.png" alt="厚檐压住入口，拱藏在后面。" width="49%"></a> <a href="https://harrywuxh.github.io/ridge-and-rill/images/below-after.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/below-after.png" alt="檐口收薄，拱和吊灯成了眼前的主角。" width="49%"></a>
 
-**第一期山城** · 从山脚集市到主堡和水院，场景在多轮反馈中逐步成形。[查看作品与幕后取舍](SHOWCASE.md)
+**[换个机位，看看沿廊转弯和回望梯口的变化 →](https://harrywuxh.github.io/ridge-and-rill/showcase-zh.html#tower)**
 
-有自己的世界？给 Agent 一张截图或已有模型，说清哪里想改、哪里要留。它会把新设计放回原场景里考虑，检查周边是否受影响。也可以只让它找问题。能验证到哪一步，取决于你提供的资料和授予的访问权限。
+_山城设计记录改写，非逐字对话。同组前后图来自相同机位的离线模型。已有世界的测绘与改建另用了项目工具。_
 
-## 安装到 Codex
+<a name="安装到-codex"></a>
+<a name="start"></a>
 
-在电脑上打开一个本地项目，把这句话发到 **Codex 对话框**，不用打开终端：
+## 用 Codex 试试，不必先开游戏
 
-```text
-$skill-installer 请从下面的地址安装 minecraft-build 技能：
-https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build
-```
-
-也可[下载 ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip) 后[手动安装](minecraft-build/references/connect.zh-CN.md#安装)。新开会话，输入 `$minecraft-build` 选择技能。没看到就重启 Codex。
-
-新会话里发送上面的湖村需求，或者直接描述你想建的地方。设计和改稿不需要开游戏。
-
-## 接入游戏
-
-**不知道自己的设备能用哪种方式？** 安装后直接发给 Agent：
+在电脑上打开一个本地项目，把下面这句话发到 **Codex 对话框**：
 
 ```text
-用 $minecraft-build 帮我把设计建到 Minecraft 里。先检查这台电脑的条件，
-问我需要的游戏信息，帮我选合适的方式。先不要连接或修改世界。
+$skill-installer 请从 https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build 安装 minecraft-build 技能。
 ```
 
-- **[让 Agent 直连基岩版](minecraft-build/references/connect.zh-CN.md#开世界)**：在同一可信局域网打开可恢复的测试副本，把房主内网地址和端口私下交给本机 Agent。先授权核对世界身份，再由它检查空地；你确认范围后才施工和复查。
-- **[在游戏里确认](minecraft-build/references/connect.zh-CN.md#行为包)**：使用支持导入的基岩版设备，让 Agent 准备行为包，你在游戏里确认放置。[示例行为包](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/Builder.mcpack)
-- **[照着图纸自己搭](https://harrywuxh.github.io/ridge-and-rill/island-home.html)**：想亲手建、使用 Java 版或设备不支持接入时，让 Agent 给你分层搭法。
+安装后新开会话。没看到技能就重启 Codex。试试这句，或换成你自己的想法：
 
-内置施工工具只在兼容空位新增，不自动拆改已有建筑、搬动物品或放水。不保证所有主机或服务器均可连接。实机施工前请保留可恢复副本。[兼容性与完整接入指南](minecraft-build/references/connect.zh-CN.md)
+```text
+$minecraft-build 我想在临湖的山坡上建一座能长期住的城堡。从船上要能认出回家的主堡，靠岸后沿城墙走，不看路牌也能找到花园入口。转角留座能歇脚的小亭，石拱下挂一盏灯。别让一排塔顶把山脊全挡住。先给我看方案，不连接游戏。
+```
 
-[Skill 入口](minecraft-build/SKILL.md) · [可选建筑参考](minecraft-build/references/details.md) · [作品说明](SHOWCASE.md) · [下载技能包](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)
+看过第一版，你可以继续说：
 
-作品为经过建模和渲染的离线示例。下载包不含完整世界或宣传渲染器。
+```text
+小亭我很喜欢，尤其是走到下面抬头看见的拱和灯。可从船上看，它比主堡还抢眼。别把主堡加高，也别把亭子拆了。能让我从水上、沿墙转弯和站在檐下各看一次改前改后吗？
+```
+
+也可以 [下载 ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip) 或看 [手动安装和其他 Agent 的用法](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#安装)。
+
+<a name="接入游戏"></a>
+<a name="connect"></a>
+
+## 怎么接入游戏？
+
+安装不会自动进服。先把判断设备和版本的工作交给 Agent：
+
+```text
+$minecraft-build 我想把方案建到我的世界里。先问我用什么设备和游戏版本，检查本机条件，告诉我下一步怎么做。先不要连接游戏或修改世界。
+```
+
+- **[兼容的基岩版局域网](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#开世界)**：备份后，在同一可信局域网开启测试副本，打开多人游戏和局域网可见。私下提供主机内网地址和端口，先只核对世界，再检查空地。你确认范围并另行授权后，Agent 才试建并回读。
+- **[可导入行为包的基岩版](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#行为包)**：Agent 准备行为包，你在测试副本中导入、预检、确认和复核。
+- **[Java 版或只想自己搭](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#离线)**：让 Agent 按版本给你整理分层搭法，无需开放世界。
+
+随包工具只在兼容的基岩版空位新增，不自动拆改旧建筑、搬动物品或放水。能否直连取决于设备、版本与权限。
+
+## 没有城墙，湖村靠什么认路？
+
+一个没有看过山城工程或聊天记录的新 Agent，只带着 Skill 设计了麦帆渡。船上看，会堂钟楼高过屋脊；走上码头，两座摊棚把台阶框在正中。后来接入旧村时，18 栋老房子各留原位，树林仍分隔着两片屋顶。
+
+<img src="https://harrywuxh.github.io/ridge-and-rill/images/ferry-shore.jpg" width="49%" alt="水上看钟楼"> <img src="https://harrywuxh.github.io/ridge-and-rill/images/arrival.jpg" width="49%" alt="码头看街口">
+
+[从湖上走到老村，看两村总图 →](https://harrywuxh.github.io/ridge-and-rill/showcase-zh.html#ferry)
 
 ---
 
+[Skill 入口](minecraft-build/SKILL.md) · [可选建筑参考](minecraft-build/references/details.md) · [作品说明](SHOWCASE.md) · [下载技能包](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)
+
 [参与贡献](CONTRIBUTING.md) · [反馈问题](https://github.com/HarryWuxh/ridge-and-rill/issues) · [安全说明](SECURITY.md) · [MIT 许可](LICENSE) · [第三方许可](minecraft-build/NOTICE.md) · [Lucide 图标](docs/lucide/LICENSE)
 
-宣传渲染图由 HarryWuxh 保留版权。独立社区项目，与 Mojang 或 Microsoft 无关联，未经两者批准。
+代码和蓝图采用 MIT 许可。宣传图为离线渲染，版权归 HarryWuxh 所有。下载包不含完整世界或宣传渲染器。
+
+独立社区项目，与 Mojang 或 Microsoft 无关联，未经两者批准。

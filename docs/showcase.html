@@ -1,127 +1,487 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Showcase · Ridge &amp; Rill | 山城营造录作品集</title>
-  <meta name="description" content="A Minecraft building skill for Codex and other AI agents. Plan player routes, shape a facade, test a difficult turn and verify the build. 山城营造录 · 从动线、构造到实机复验。">
-  <meta property="og:title" content="Ridge &amp; Rill | An AI agent skill for building in Minecraft">
-  <meta property="og:description" content="Follow a landing to the hall, try three equal arches and see how an agent checks a finished Minecraft build.">
-  <meta property="og:url" content="https://harrywuxh.github.io/ridge-and-rill/showcase.html">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://harrywuxh.github.io/ridge-and-rill/images/ridge.jpg">
-  <meta property="og:image:alt" content="The mountain city towers above a market at dusk.">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="gallery.css?v=110">
-  <script defer src="showcase.js?v=110"></script>
-</head>
-<body>
-<header>
-  <a class="brand" href="./">Ridge <i>&amp;</i> Rill <span lang="zh-CN">山城营造录</span></a>
-  <nav aria-label="Showcase">
-    <a href="./">Home · 主页</a><a href="#ferry">Ferry · 麦帆渡</a>
-    <a href="#city-title">City · 山城</a><a href="./#start">Codex · 安装</a>
-  </nav>
-</header>
-<main>
-  <h1 class="visually-hidden">Showcase · 山城营造录作品集</h1>
-  <section id="ferry" aria-labelledby="ferry-title">
-    <div class="intro">
-      <div>
-        <p class="kicker">01 / Wheatsail Ferry · 麦帆渡</p>
-        <h2 id="ferry-title">Find the door from the water<span lang="zh-CN">从船上，怎么看出该往哪里走？</span></h2>
-      </div>
-      <div>
-        <p>From the lake you can pick out a green bell tower. On foot, the gap between the awnings frames the hall. Draw the trip from boat to workshop before setting down houses. The gap is part of the plan.</p>
-        <p lang="zh-CN">湖上先认青顶钟楼，走上码头，棚檐之间正好露出公共厅。先画卸货到工坊的路线，让去农田的路另过溪桥。两间房之间留多宽，取决于人要走到哪里、看见什么。</p>
-      </div>
-    </div>
-    <div class="pair">
-      <figure><a href="images/lake.jpg"><img loading="lazy" width="1920" height="1215" src="images/lake.jpg" alt="A red-sailed boat approaches a village of timber gables, wheat fields and a windmill."></a><figcaption>On approach · a landmark <span lang="zh-CN">远看轮廓</span></figcaption></figure>
-      <figure><a href="images/arrival.jpg"><img loading="lazy" width="1280" height="775" src="images/arrival.jpg" alt="At walking height, two canvas awnings frame the doors to the hall."></a><figcaption>At eye level · a clear doorway <span lang="zh-CN">近看门前留白</span></figcaption></figure>
-    </div>
-    <p class="credits">Wheatsail Ferry began in a fresh agent session, without the city project. The final images include custom modeling and rendering.<br><span lang="zh-CN">麦帆渡从独立会话起步，未提供山城工程。成图经过额外建模与渲染。</span></p>
-  </section>
-  <section id="bays" aria-labelledby="bay-title">
-    <div class="intro">
-      <div>
-        <p class="kicker">02 / Span study · 开间推演</p>
-        <h2 id="bay-title">One block too many<span lang="zh-CN">多出来的一格，放在哪里？</span></h2>
-      </div>
-      <div>
-        <p>Three equal openings, each at least eight blocks clear. Four one-block piers. Both ends must match. Work out the empty space before choosing the stone.</p>
-        <p lang="zh-CN">三跨等宽，每跨至少净宽八格，共用四根单格柱，两端整格对称。先把空的地方算明白，再挑石材。</p>
-      </div>
-    </div>
-    <div class="study">
-      <div class="drawing">
-        <div class="ruler"><span>Elevation · 立面示意</span><span id="measure">28 blocks · 28 格</span></div>
-        <div id="elevation" aria-hidden="true"></div>
-        <div class="ruler"><span>1 grid unit · 一格一方块</span><span id="sum">4 + 3 × 8 = 28</span></div>
-      </div>
-      <div class="controls">
-        <fieldset hidden>
-          <legend>Frontage · 总长（格）</legend>
-          <div class="choices">
-            <label><input type="radio" name="length" value="28" checked><span>28</span></label>
-            <label><input type="radio" name="length" value="29"><span>29</span></label>
-            <label><input type="radio" name="length" value="30"><span>30</span></label>
-          </div>
-        </fieldset>
-        <div role="status" aria-atomic="true">
-          <h3 id="verdict">Equal spans · 三跨等宽</h3>
-          <p id="result">Piers at 0, 9, 18 and 27. Eight clear blocks between each pair.</p>
-          <p id="result-zh" lang="zh-CN">从零起算，柱位在 0、9、18、27。三跨各空八格，端部没有余量。</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>From keep to shore | Ridge &amp; Rill</title>
+    <meta
+      name="description"
+      content="Compare four matching views of a Minecraft keep and a garden pavilion, then follow the path between two lakeside villages."
+    />
+    <meta property="og:title" content="From keep to shore | Ridge &amp; Rill" />
+    <meta
+      property="og:description"
+      content="Compare four matching views of a Minecraft keep and a garden pavilion, then follow the path between two lakeside villages."
+    />
+    <meta property="og:url" content="https://harrywuxh.github.io/ridge-and-rill/showcase.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://harrywuxh.github.io/ridge-and-rill/images/terraces.jpg" />
+    <meta property="og:image:alt" content="The mountain city at dusk" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://harrywuxh.github.io/ridge-and-rill/showcase.html" />
+    <link rel="alternate" hreflang="en" href="https://harrywuxh.github.io/ridge-and-rill/showcase.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://harrywuxh.github.io/ridge-and-rill/showcase-zh.html" />
+    <script>
+      const lang = new URLSearchParams(location.search).get("lang");
+      if (lang === "zh" || (lang !== "en" && /^zh/i.test(navigator.language))) {
+        location.replace("showcase-zh.html" + location.hash);
+      }
+    </script>
+    <link rel="stylesheet" href="gallery.css?v=120" />
+    <script defer src="showcase.js?v=120"></script>
+  </head>
+  <body>
+    <header class="wrap">
+      <a class="brand" href="index.html?lang=en">
+        Ridge
+        <i>&amp;</i>
+        Rill
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html?lang=en">Home</a>
+        <a href="index.html?lang=en#try">Try it</a>
+        <a href="showcase-zh.html">中文</a>
+      </nav>
+    </header>
+    <main>
+      <section class="wrap feature topline">
+        <p class="tag">Ridge &amp; Rill　/　Two ways home</p>
+        <h1>Spot home from afar. Find the door up close.</h1>
+        <p class="deck">
+          In the city, the tower gives way to a pavilion as you get closer. At Wheatsail Ferry, two market awnings
+          take over from a bell tower.
+        </p>
+        <div class="menu">
+          <a class="bay-link" href="#bays">Span study ↓</a>
+          <a href="#tower">Tower and pavilion ↓</a>
+          <a href="#ferry">Wheatsail Ferry ↓</a>
+          <a href="#twins">Twinbell Hill ↓</a>
         </div>
-        <noscript>29 leaves one unpaired block. At 30, reserve one at each end. 29 格无法平分余量，30 格两端各留一格。</noscript>
+        <figure class="shot">
+          <a href="images/terraces.jpg">
+            <img
+              fetchpriority="high"
+              width="2880"
+              height="1508"
+              src="images/terraces.jpg"
+              alt="Walls and towers follow the ridge in the mountain city."
+            />
+          </a>
+          <figcaption>
+            City panorama · Unbroken stretches of wall between towers reveal the slope. Below, an earlier design
+            study at the keep.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="wrap topline" id="tower">
+        <p id="city-title" class="tag">The keep　/　One revision, four viewpoints</p>
+        <h2>
+          A keep you can spot.
+          <span class="turn">A turn you won’t miss.</span>
+        </h2>
+        <blockquote class="deck">
+          “I can spot the keep from the garden, but I keep missing the turn onto the terrace. Can you make the
+          pavilion easier to find without turning it into a second tower?”
+        </blockquote>
+        <div class="looks" role="group" aria-label="Compare viewpoints" hidden>
+          <button type="button" aria-controls="v0" aria-pressed="true">Garden</button>
+          <button type="button" aria-controls="v1" aria-pressed="false">Terrace</button>
+          <button type="button" aria-controls="v2" aria-pressed="false">Under the eaves</button>
+          <button type="button" aria-controls="v3" aria-pressed="false">Looking back</button>
+        </div>
+        <div class="plates" id="v0">
+          <div class="comparison">
+            <figure>
+              <a href="images/gardenview-before.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="1057"
+                  src="images/gardenview-before.png"
+                  alt="The pale parapet blends into the windows behind it."
+                />
+              </a>
+              <figcaption>
+                <b>Before</b>
+                The pale parapet blends into the windows behind it.
+              </figcaption>
+            </figure>
+            <figure>
+              <a href="images/gardenview-after.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="1057"
+                  src="images/gardenview-after.png"
+                  alt="An open crown marks the keep. A low roof marks the turn. The gallery joins them."
+                />
+              </a>
+              <figcaption>
+                <b>After</b>
+                An open crown marks the keep. A low roof marks the turn. The gallery joins them.
+              </figcaption>
+            </figure>
+          </div>
+          <div class="words">
+            <span class="seq">01 / Garden</span>
+            <h3>Let the sky through</h3>
+            <p>
+              The agent kept the tower at its original height. Four stone ribs now carry a lantern room, with sky
+              showing between them. A low roof in the same dark stone marks the turn along the gallery.
+            </p>
+          </div>
+        </div>
+        <div class="plates" id="v1">
+          <div class="comparison">
+            <figure>
+              <a href="images/sight-before.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="689"
+                  src="images/sight-before.png"
+                  alt="Thick walls wrap around the pavilion roof."
+                />
+              </a>
+              <figcaption>
+                <b>Before</b>
+                Thick walls wrap around the pavilion roof.
+              </figcaption>
+            </figure>
+            <figure>
+              <a href="images/sight-after.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="689"
+                  src="images/sight-after.png"
+                  alt="A short dark ridge marks the turn above continuous stone paving."
+                />
+              </a>
+              <figcaption>
+                <b>After</b>
+                A short dark ridge marks the turn above continuous stone paving.
+              </figcaption>
+            </figure>
+          </div>
+          <div class="words">
+            <span class="seq">02 / Terrace</span>
+            <h3>One accent at the turn</h3>
+            <p>
+              Pale columns carry the gallery along. One low roof interrupts that long line where the path turns.
+              Put a spire on every bay and you lose the cue.
+            </p>
+          </div>
+        </div>
+        <div class="plates" id="v2">
+          <div class="comparison">
+            <figure>
+              <a href="images/below-before.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="980"
+                  src="images/below-before.png"
+                  alt="The heavy cornice hides the arch."
+                />
+              </a>
+              <figcaption>
+                <b>Before</b>
+                The heavy cornice hides the arch.
+              </figcaption>
+            </figure>
+            <figure>
+              <a href="images/below-after.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="980"
+                  src="images/below-after.png"
+                  alt="A thinner eave brings the arch and lantern into view."
+                />
+              </a>
+              <figcaption>
+                <b>After</b>
+                A thinner eave brings the arch and lantern into view.
+              </figcaption>
+            </figure>
+          </div>
+          <div class="words">
+            <span class="seq">03 / Under the eaves</span>
+            <h3>Keep the detail overhead</h3>
+            <p>
+              All eight columns stayed put. The detail moved down to the capitals, the underside of the arch and
+              the lantern. You can still walk straight through.
+            </p>
+          </div>
+        </div>
+        <div class="plates" id="v3">
+          <div class="comparison">
+            <figure>
+              <a href="images/junction-before.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="747"
+                  src="images/junction-before.png"
+                  alt="Three light posts crowd the landing."
+                />
+              </a>
+              <figcaption>
+                <b>Before</b>
+                Three light posts crowd the landing.
+              </figcaption>
+            </figure>
+            <figure>
+              <a href="images/junction-after.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="747"
+                  src="images/junction-after.png"
+                  alt="One lantern marks the stair. The rail follows the bend."
+                />
+              </a>
+              <figcaption>
+                <b>After</b>
+                One lantern marks the stair. The rail follows the bend.
+              </figcaption>
+            </figure>
+          </div>
+          <div class="words">
+            <span class="seq">04 / Looking back</span>
+            <h3>Find the stair on the way back</h3>
+            <p>
+              Walking back, the important thing is the top step. With the extra posts gone, the low rail leads to
+              one light at the head of the stairs.
+            </p>
+          </div>
+        </div>
+        <p class="fine">
+          Adapted from the mountain city project. Each pair uses the same camera in two offline models. Surveying
+          and editing the existing world required separate tools.
+        </p>
+        <details id="check-title" class="memo">
+          <summary>Did the new roof change the walk?</summary>
+          <p>
+            All four pairs use matching camera settings. Eight columns remain, with a two-block clear passage.
+            Within the same bounds the roof occupied 148 block positions instead of 229, counting slabs and stairs.
+            The combined model was checked on 27 routes, including courtyard to workshop and gallery to terrace.
+            These are offline checks, not a game reload test.
+          </p>
+        </details>
+      </section>
+      <section class="night" id="ferry">
+        <div class="wrap">
+          <p class="tag">Wheatsail Ferry　/　The same question by the water</p>
+          <h2>Once you land, the bell tower can step back.</h2>
+          <p class="deck">
+            A fresh agent used the skill to design a village without seeing the city files or conversation. The
+            hall rises above the houses, the mill stands by the fields, and low roofs on either side leave the
+            market visible from the lake.
+          </p>
+          <div class="comparison rooms">
+            <figure>
+              <a href="images/ferry-shore.jpg">
+                <img
+                  loading="lazy"
+                  width="2560"
+                  height="1414"
+                  src="images/ferry-shore.jpg"
+                  alt="From the boat, the tower tells you where to land."
+                />
+              </a>
+              <figcaption>From the boat, the tower tells you where to land.</figcaption>
+            </figure>
+            <figure>
+              <a href="images/arrival.jpg">
+                <img
+                  loading="lazy"
+                  width="1280"
+                  height="775"
+                  src="images/arrival.jpg"
+                  alt="On the pier, the gap between the stalls frames the steps ahead."
+                />
+              </a>
+              <figcaption>On the pier, the gap between the stalls frames the steps ahead.</figcaption>
+            </figure>
+          </div>
+          <p class="fine">
+            These views show the integrated design and the original village study, respectively. They illustrate
+            one idea, not a matched comparison.
+          </p>
+        </div>
+      </section>
+      <section id="twins" class="wrap">
+        <p class="tag">Twinbell Hill　/　Two distinct neighbors</p>
+        <h2>Neighbors, not duplicates.</h2>
+        <blockquote class="deck">
+          “Keep all of Wheatsail Ferry. But there’s a village uphill already. Give those neighbors a way down to
+          market without building the same village twice.”
+        </blockquote>
+        <div class="places">
+          <figure>
+            <div class="area">
+              <a href="images/map.jpg">
+                <img
+                  loading="lazy"
+                  width="2250"
+                  height="2394"
+                  src="images/map.jpg"
+                  alt="North up. The stone lane follows the creek from the ferry’s west street to the old village."
+                />
+              </a>
+              <svg viewBox="0 0 210 223.44" aria-hidden="true">
+                <polyline
+                  fill="none"
+                  stroke="#fff9ec"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2.9"
+                  points="88.5,169.22 89.5,169.22 90.5,169.22 91.5,169.22 92.5,169.22 93.5,169.22 93.5,168.22 94.5,168.22 95.5,168.22 96.5,168.22 96.5,167.22 96.5,166.22 96.5,165.22 96.5,164.22 96.5,163.22 96.5,162.22 96.5,161.22 96.5,160.22 96.5,159.22 96.5,158.22 96.5,157.22 95.5,157.22 95.5,156.22 95.5,155.22 95.5,154.22 95.5,153.22 94.5,153.22 94.5,152.22 93.5,152.22 93.5,151.22 93.5,150.22 93.5,149.22 93.5,148.22 92.5,148.22 92.5,147.22 92.5,146.22 91.5,146.22 91.5,145.22 91.5,144.22 90.5,144.22 90.5,143.22 89.5,143.22 89.5,142.22 89.5,141.22 89.5,140.22 88.5,140.22 88.5,139.22 88.5,138.22 88.5,137.22 89.5,137.22 89.5,136.22 89.5,135.22 90.5,135.22 90.5,134.22 90.5,133.22 91.5,133.22 91.5,132.22 91.5,131.22 91.5,130.22 91.5,129.22 91.5,128.22 91.5,127.22 91.5,126.22 91.5,125.22 91.5,124.22 92.5,124.22 92.5,123.22 92.5,122.22 93.5,122.22 93.5,121.22 93.5,120.22 94.5,120.22 94.5,119.22 95.5,119.22 95.5,118.22 96.5,118.22 96.5,117.22 97.5,117.22 97.5,116.22 98.5,116.22 98.5,115.22 98.5,114.22 98.5,113.22 98.5,112.22 98.5,111.22 98.5,110.22 98.5,109.22 98.5,108.22 97.5,108.22 97.5,107.22 97.5,106.22 96.5,106.22 96.5,105.22 96.5,104.22 96.5,103.22 96.5,102.22 96.5,101.22 96.5,100.22 97.5,100.22 97.5,99.22 97.5,98.22 98.5,98.22 98.5,97.22 98.5,96.22 99.5,96.22 99.5,95.22 99.5,94.22 100.5,94.22 100.5,93.22 100.5,92.22 101.5,92.22 101.5,91.22 101.5,90.22 102.5,90.22 102.5,89.22 103.5,89.22 103.5,88.22 104.5,88.22 104.5,87.22 104.5,86.22 104.5,85.22 104.5,84.22 104.5,83.22 104.5,82.22 104.5,81.22 104.5,80.22 104.5,79.22 105.5,79.22 105.5,78.22 105.5,77.22 105.5,76.22 105.5,75.22 105.5,74.22 105.5,73.22 104.5,73.22 104.5,72.22 103.5,72.22 103.5,71.22 103.5,70.22 102.5,70.22 102.5,69.22 102.5,68.22 102.5,67.22 102.5,66.22"
+                />
+                <polyline
+                  fill="none"
+                  stroke="#aa421f"
+                  stroke-width="1.55"
+                  stroke-linejoin="round"
+                  points="88.5,169.22 89.5,169.22 90.5,169.22 91.5,169.22 92.5,169.22 93.5,169.22 93.5,168.22 94.5,168.22 95.5,168.22 96.5,168.22 96.5,167.22 96.5,166.22 96.5,165.22 96.5,164.22 96.5,163.22 96.5,162.22 96.5,161.22 96.5,160.22 96.5,159.22 96.5,158.22 96.5,157.22 95.5,157.22 95.5,156.22 95.5,155.22 95.5,154.22 95.5,153.22 94.5,153.22 94.5,152.22 93.5,152.22 93.5,151.22 93.5,150.22 93.5,149.22 93.5,148.22 92.5,148.22 92.5,147.22 92.5,146.22 91.5,146.22 91.5,145.22 91.5,144.22 90.5,144.22 90.5,143.22 89.5,143.22 89.5,142.22 89.5,141.22 89.5,140.22 88.5,140.22 88.5,139.22 88.5,138.22 88.5,137.22 89.5,137.22 89.5,136.22 89.5,135.22 90.5,135.22 90.5,134.22 90.5,133.22 91.5,133.22 91.5,132.22 91.5,131.22 91.5,130.22 91.5,129.22 91.5,128.22 91.5,127.22 91.5,126.22 91.5,125.22 91.5,124.22 92.5,124.22 92.5,123.22 92.5,122.22 93.5,122.22 93.5,121.22 93.5,120.22 94.5,120.22 94.5,119.22 95.5,119.22 95.5,118.22 96.5,118.22 96.5,117.22 97.5,117.22 97.5,116.22 98.5,116.22 98.5,115.22 98.5,114.22 98.5,113.22 98.5,112.22 98.5,111.22 98.5,110.22 98.5,109.22 98.5,108.22 97.5,108.22 97.5,107.22 97.5,106.22 96.5,106.22 96.5,105.22 96.5,104.22 96.5,103.22 96.5,102.22 96.5,101.22 96.5,100.22 97.5,100.22 97.5,99.22 97.5,98.22 98.5,98.22 98.5,97.22 98.5,96.22 99.5,96.22 99.5,95.22 99.5,94.22 100.5,94.22 100.5,93.22 100.5,92.22 101.5,92.22 101.5,91.22 101.5,90.22 102.5,90.22 102.5,89.22 103.5,89.22 103.5,88.22 104.5,88.22 104.5,87.22 104.5,86.22 104.5,85.22 104.5,84.22 104.5,83.22 104.5,82.22 104.5,81.22 104.5,80.22 104.5,79.22 105.5,79.22 105.5,78.22 105.5,77.22 105.5,76.22 105.5,75.22 105.5,74.22 105.5,73.22 104.5,73.22 104.5,72.22 103.5,72.22 103.5,71.22 103.5,70.22 102.5,70.22 102.5,69.22 102.5,68.22 102.5,67.22 102.5,66.22"
+                />
+              </svg>
+              <div class="marks">
+                <span class="pin dot" style="left: 42.1%; top: 75.7%">1</span>
+                <span class="pin dot" style="left: 46.9%; top: 48.7%">2</span>
+                <span class="pin dot" style="left: 48.8%; top: 27.4%">3</span>
+              </div>
+            </div>
+            <figcaption>North up. The red line follows the stone lane from the model.</figcaption>
+          </figure>
+          <div class="words">
+            <h3>
+              <span class="seq">01</span>
+              West street
+            </h3>
+            <p>
+              The dock still faces the lake. The uphill lane branches off to the west, away from the steps where
+              people unload and trade.
+            </p>
+            <h3>
+              <span class="seq">02</span>
+              Creek and woods
+            </h3>
+            <p>
+              The path bends with the creek. Trees briefly hide one roofline from the other. Along 143 steps,
+              adjacent centerline heights differ by at most half a block.
+            </p>
+            <h3>
+              <span class="seq">03</span>
+              Twinbell Hill
+            </h3>
+            <p>
+              Roofs come back into view as you climb. The old village keeps its 18 houses on the slope. Pale walls,
+              dark timbers and tile echo the ferry below.
+            </p>
+          </div>
+        </div>
+        <div class="comparison">
+          <figure>
+            <a href="images/old-north.jpg">
+              <img
+                loading="lazy"
+                width="1900"
+                height="1027"
+                src="images/old-north.jpg"
+                alt="Before · Houses and fields already follow the hill."
+              />
+            </a>
+            <figcaption>Before · Houses and fields already follow the hill.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/north.jpg">
+              <img
+                loading="lazy"
+                width="2250"
+                height="1216"
+                src="images/north.jpg"
+                alt="After · The same hillside spacing, with new roofs and street edges."
+              />
+            </a>
+            <figcaption>After · The same hillside spacing, with new roofs and street edges.</figcaption>
+          </figure>
+        </div>
+        <p class="fine">
+          Designing the original settlement and integrating it into the existing world were separate projects. The
+          latter required additional survey and editing tools.
+        </p>
+        <div class="by">
+          <a href="index.html?lang=en#try">Try your own idea →</a>
+          <a href="index.html?lang=en#connect">Can it connect to my game?</a>
+        </div>
+      </section>
+      <section class="wrap topline" id="bays" aria-labelledby="bay-title">
+        <div class="intro">
+          <p class="tag">A closer look　/　Planning for empty space</p>
+          <h2 id="bay-title">One block too many</h2>
+          <p>
+            Three equal openings, each at least eight blocks clear. Four one-block piers. Both ends must match.
+            Work out the empty space before choosing the stone.
+          </p>
+        </div>
+        <div class="study">
+          <div class="drawing">
+            <div class="ruler">
+              <span>Elevation</span>
+              <span id="measure">28 blocks</span>
+            </div>
+            <div id="elevation" aria-hidden="true"></div>
+            <div class="ruler">
+              <span>One grid unit per block</span>
+              <span id="sum">4 + 3 × 8 = 28</span>
+            </div>
+          </div>
+          <div class="controls">
+            <fieldset hidden>
+              <legend>Frontage (blocks)</legend>
+              <div class="choices">
+                <label>
+                  <input type="radio" name="length" value="28" checked />
+                  <span>28</span>
+                </label>
+                <label>
+                  <input type="radio" name="length" value="29" />
+                  <span>29</span>
+                </label>
+                <label>
+                  <input type="radio" name="length" value="30" />
+                  <span>30</span>
+                </label>
+              </div>
+            </fieldset>
+            <div role="status" aria-atomic="true">
+              <h3 id="verdict">Equal spans</h3>
+              <p id="result">Piers at 0, 9, 18 and 27. Eight clear blocks between each pair.</p>
+            </div>
+            <noscript>29 leaves one unpaired block. At 30, reserve one at each end.</noscript>
+          </div>
+        </div>
+        <p class="fine">
+          <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/SHOWCASE.md">
+            More design notes and checks ↗
+          </a>
+        </p>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>Ridge &amp; Rill</strong>
+        　·　
+        <a href="https://github.com/HarryWuxh/ridge-and-rill">GitHub ↗</a>
+        　·　Code and blueprints: MIT. Offline promotional renders © HarryWuxh. Complete worlds and the
+        promotional renderer are not included.
+        <br />
+        Independent community project, not affiliated with or approved by Mojang or Microsoft. ·
+        <a href="lucide/LICENSE">Lucide</a>
       </div>
-    </div>
-  </section>
-  <section aria-labelledby="city-title">
-    <div class="intro">
-      <div>
-        <p class="kicker">03 / The mountain city · 山城</p>
-        <h2 id="city-title">Build the turn first<span lang="zh-CN">先搭一跨，再拐一个弯</span></h2>
-      </div>
-      <div>
-        <p>Share the corner pier. Recess the inner face for shadow and finish the back. Look up from both approaches before repeating a bay. At the threshold, the lights leave the street axis and follow the corridor.</p>
-        <p lang="zh-CN">转角只立一根共用柱。外圈定轮廓，拱腹退一格留阴影，背面也收口。从两个方向仰看檐底，再延伸整排。进了门槛，灯位就改按走廊自身的中线排布。</p>
-      </div>
-    </div>
-    <figure><a href="images/ridge.jpg"><img loading="lazy" src="images/ridge.jpg" width="2880" height="1462" alt="The mountain city gate and towers above the market."></a><figcaption>South gate at dusk <span lang="zh-CN">正门暮色</span></figcaption></figure>
-    <div class="pair">
-      <figure><a href="images/market.jpg"><img loading="lazy" width="1920" height="1079" src="images/market.jpg" alt="A tiered stone fountain among striped awnings and rows of crops."></a><figcaption>The approach · keep stalls off the path <span lang="zh-CN">摊位让出转角</span></figcaption></figure>
-      <figure><a href="images/arcade.jpg"><img loading="lazy" width="1920" height="1097" src="images/arcade.jpg" alt="A line of amber lanterns leads through the stone arches."></a><figcaption>Under the arch · follow the axis <span lang="zh-CN">廊内自成一轴</span></figcaption></figure>
-    </div>
-    <figure><a href="images/terraces.jpg"><img loading="lazy" width="2880" height="1508" src="images/terraces.jpg" alt="White towers and a silver tree above a descending chain of courtyard pools."></a><figcaption>Water court · trace the bank from end to end <span lang="zh-CN">白塔水院，沿岸查看接头和落差</span></figcaption></figure>
-  </section>
-  <section aria-labelledby="check-title">
-    <div class="intro">
-      <div>
-        <p class="kicker">04 / Field checks · 完工巡检</p>
-        <h2 id="check-title">Walk it both ways<span lang="zh-CN">去时看路，回来查漏</span></h2>
-      </div>
-      <div>
-        <p>A perfect centerline can hide a missing corner. In a scratch model, remove the outer block of a three-wide turn. Does the check catch it? Fix it, then test the whole width on both approaches.</p>
-        <p lang="zh-CN">三格宽的路，中线能走，转角外沿却可能是坑。在离线副本里故意挖掉外角一格，确认检查能发现它。修好后从两头重走，连路肩一起查。</p>
-      </div>
-    </div>
-    <div class="pair">
-      <figure><a href="images/bridge.jpg"><img loading="lazy" width="1280" height="731" src="images/bridge.jpg" alt="A low stone arch spans the stream by the mill."></a><figcaption>At the bank · clearance and support <span lang="zh-CN">桥下看水，桥头查落脚</span></figcaption></figure>
-      <figure><a href="images/evening.jpg"><img loading="lazy" width="1280" height="790" src="images/evening.jpg" alt="Cottage windows and lanterns mark the route from the docks after sunset."></a><figcaption>After dark · light the next turn <span lang="zh-CN">夜间找下一处转向</span></figcaption></figure>
-    </div>
-    <div class="checks">
-      <div><h3>Offline · 离线</h3><p>Test the full width, stair directions and protected edges.</p><p lang="zh-CN">重读合稿，检查全宽、楼梯朝向和保护区。</p></div>
-      <div><h3>In game · 实机</h3><p>Read back the work and its neighbors after updates settle.</p><p lang="zh-CN">等水流稳定，复核目标与周边拼角、栏墙及照明。</p></div>
-      <div><h3>Reopen · 重载</h3><p>Save and reopen, then compare the same footprint again.</p><p lang="zh-CN">存盘重开后复测相同范围。只重连不能证明已重载。</p></div>
-    </div>
-  </section>
-  <aside><nav aria-label="Start here"><a href="./#start">Install in Codex · 安装技能</a><a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/SHOWCASE.md">Field notes · 幕后取舍 ↗</a></nav></aside>
-</main>
-<footer>
-  <p>Offline renders © 2026 HarryWuxh. All rights reserved. No game captures, worlds or shaders included. 宣传图保留版权，非实机截图。</p>
-  <p>Independent community project, not affiliated with or approved by Mojang or Microsoft.</p>
-  <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/SHOWCASE.md">Field notes &amp; credits</a> · <a href="lucide/LICENSE">Lucide icons</a>
-</footer>
-</body>
+    </footer>
+  </body>
 </html>

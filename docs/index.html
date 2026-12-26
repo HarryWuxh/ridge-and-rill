@@ -1,129 +1,337 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ridge &amp; Rill | A Minecraft building skill for Codex and other AI agents · 山城营造录</title>
-  <meta name="description" content="Tell your AI agent what you want in Minecraft. Get a design, revise it in chat and approve a build on a compatible Bedrock site. 山城营造录 · 说出想建的地方，让 Agent 完成设计、改稿和获准的试建。">
-  <meta property="og:title" content="Ridge &amp; Rill | An AI agent skill for building in Minecraft">
-  <meta property="og:description" content="Tell your AI agent what you want in Minecraft. Get a design, revise it in chat and approve a build on a compatible Bedrock site. 山城营造录 · 说出想建的地方，让 Agent 完成设计、改稿和获准的试建。">
-  <meta property="og:url" content="https://harrywuxh.github.io/ridge-and-rill/">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://harrywuxh.github.io/ridge-and-rill/images/ridge.jpg">
-  <meta property="og:image:alt" content="The mountain city towers above a market at dusk.">
-  <meta name="twitter:card" content="summary_large_image">
-  <script>
-    const language = new URLSearchParams(location.search).get("lang");
-    if (language === "zh" || (language !== "en" && /^zh/i.test(navigator.language))) {
-      document.documentElement.lang = "zh-CN";
-      document.title = "山城营造录 | 让 AI Agent 帮你建 Minecraft · Ridge & Rill";
-    }
-  </script>
-  <link rel="stylesheet" href="gallery.css?v=110">
-  <script defer src="guide.js?v=110"></script>
-</head>
-<body class="home">
-<header>
-  <a class="brand" href="#ridge">Ridge <i>&amp;</i> Rill <span lang="zh-CN">山城营造录</span></a>
-  <nav aria-label="Project">
-    <a href="showcase.html"><span lang="en">Showcase</span><span lang="zh-CN">作品集</span></a>
-    <a href="#connect"><span lang="en">Connect</span><span lang="zh-CN">接入游戏</span></a>
-    <a href="https://github.com/HarryWuxh/ridge-and-rill">GitHub ↗</a>
-    <a href="?lang=zh" lang="en" hreflang="zh-CN">中文</a><a href="?lang=en" lang="zh-CN" hreflang="en">English</a>
-  </nav>
-</header>
-<main>
-  <figure class="cover" id="ridge">
-    <div class="panorama">
-      <a href="images/ridge.jpg"><img src="images/ridge.jpg" width="2880" height="1462" fetchpriority="high" alt="The mountain city at dusk · 山城正门暮色"></a>
-      <div class="headline">
-        <p class="kicker"><span lang="en">Minecraft building skill for Codex &amp; other AI agents</span><span lang="zh-CN">适用于 Codex 等 AI Agent 的 Minecraft 建造 Skill</span></p>
-        <h1><span lang="en">Let your agent build<br>your Minecraft world</span><span lang="zh-CN">让 Agent 帮你建造<br>Minecraft 世界</span></h1>
-        <p lang="en">Describe the place you want. Your agent designs it, revises it with you and can build it in a compatible Bedrock world with your approval.</p><p lang="zh-CN">说出你的想法，Agent 负责设计、改稿和检查。你还可以授权它在兼容的基岩版世界里试建。</p>
-        <nav aria-label="Start here">
-          <a class="primary" href="#start"><span lang="en">Install in Codex</span><span lang="zh-CN">安装到 Codex</span></a>
-          <a href="showcase.html"><span lang="en">Explore the builds</span><span lang="zh-CN">看看建成的样子</span> ↗</a>
-        </nav>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ridge &amp; Rill | A Minecraft building skill for Codex and other AI agents</title>
+    <meta
+      name="description"
+      content="Install the Minecraft building skill for Codex. Plan your settlement, revise it in chat, get layer guides and try an approved build on a compatible Bedrock site."
+    />
+    <meta
+      property="og:title"
+      content="Ridge &amp; Rill | A Minecraft building skill for Codex and other AI agents"
+    />
+    <meta
+      property="og:description"
+      content="Install the Minecraft building skill for Codex. Plan your settlement, revise it in chat, get layer guides and try an approved build on a compatible Bedrock site."
+    />
+    <meta property="og:url" content="https://harrywuxh.github.io/ridge-and-rill/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://harrywuxh.github.io/ridge-and-rill/images/ridge.jpg" />
+    <meta property="og:image:alt" content="The mountain city at dusk" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://harrywuxh.github.io/ridge-and-rill/" />
+    <link rel="alternate" hreflang="en" href="https://harrywuxh.github.io/ridge-and-rill/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://harrywuxh.github.io/ridge-and-rill/zh.html" />
+    <script>
+      const lang = new URLSearchParams(location.search).get("lang");
+      if (lang === "zh" || (lang !== "en" && /^zh/i.test(navigator.language))) {
+        location.replace("zh.html" + location.hash);
+      }
+    </script>
+    <link rel="stylesheet" href="gallery.css?v=120" />
+    <script defer src="guide.js?v=120"></script>
+  </head>
+  <body>
+    <header class="wrap">
+      <a class="brand" href="#">
+        Ridge
+        <i>&amp;</i>
+        Rill
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="optional" href="#try">Install</a>
+        <a href="#connect">Connect</a>
+        <a class="optional" href="showcase.html?lang=en">Stories</a>
+        <a href="https://github.com/HarryWuxh/ridge-and-rill">GitHub ↗</a>
+        <a href="zh.html">中文</a>
+      </nav>
+    </header>
+    <main>
+      <div class="hero" id="ridge">
+        <img
+          fetchpriority="high"
+          width="2880"
+          height="1462"
+          src="images/ridge.jpg"
+          alt="The keep and White Tower rise above the mountain city at dusk"
+        />
+        <div class="wrap">
+          <div class="lead">
+            <p class="tag">An open-source Minecraft building skill for AI agents</p>
+            <h1>
+              Make Codex your
+              <br />
+              Minecraft architect
+            </h1>
+            <p>
+              Tell your agent how you want to find your way home and which details you love up close. It plans the
+              whole place, revises it with you and checks the design before making a layer guide.
+            </p>
+            <div class="row">
+              <a class="cta" href="#try">Try it in Codex →</a>
+              <a href="#example">See a redesign ↓</a>
+            </div>
+          </div>
+        </div>
+        <div class="credit">The mountain city　/　Offline render</div>
       </div>
-    </div>
-    <figcaption><span lang="en">The mountain city · South gate at dusk</span><span lang="zh-CN">第一期山城 · 正门暮色</span><small><span lang="en">Offline render</span><span lang="zh-CN">离线模型渲染</span></small></figcaption>
-  </figure>
-  <section id="ferry" aria-labelledby="ferry-title">
-    <div class="intro">
-      <div>
-        <p class="kicker"><span lang="en">Wheatsail Ferry</span><span lang="zh-CN">麦帆渡</span></p>
-        <h2 id="ferry-title"><span lang="en">“I want to fish outside my door.”</span><span lang="zh-CN">“我想在家门口钓鱼。”</span></h2>
+      <section class="wrap" id="example">
+        <p class="tag">The keep　/　Coming home</p>
+        <h2>
+          A keep you can spot.
+          <span class="turn">A turn you won’t miss.</span>
+        </h2>
+        <div class="intro">
+          <blockquote>
+            “I can spot the keep from the garden, but I keep missing the turn onto the terrace. Can you make the
+            pavilion easier to find without turning it into a second tower?”
+          </blockquote>
+          <p>
+            The agent kept the tower at its original height. Four stone ribs now carry a lantern room, with sky
+            showing between them. A low roof in the same dark stone marks the turn along the gallery.
+          </p>
+        </div>
+        <div class="comparison">
+          <figure>
+            <a href="images/gardenview-before.png">
+              <img
+                loading="lazy"
+                width="970"
+                height="1057"
+                src="images/gardenview-before.png"
+                alt="The pale parapet blends into the windows behind it."
+              />
+            </a>
+            <figcaption>
+              <b>Before</b>
+              The pale parapet blends into the windows behind it.
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="images/gardenview-after.png">
+              <img
+                loading="lazy"
+                width="970"
+                height="1057"
+                src="images/gardenview-after.png"
+                alt="An open crown marks the keep. A low roof marks the turn. The gallery joins them."
+              />
+            </a>
+            <figcaption>
+              <b>After</b>
+              An open crown marks the keep. A low roof marks the turn. The gallery joins them.
+            </figcaption>
+          </figure>
+        </div>
+        <div class="spread">
+          <div class="intro">
+            <p class="tag">A few steps closer　/　The pavilion</p>
+            <blockquote>
+              “Please don’t flatten the pavilion, though. That’s where I turn onto the terrace every day. It can be
+              quiet from a distance. Up close, I still want that lantern framed by a stone arch.”
+            </blockquote>
+            <p>
+              All eight columns stayed put. The detail moved down to the capitals, the underside of the arch and
+              the lantern. You can still walk straight through.
+            </p>
+          </div>
+          <div class="comparison">
+            <figure>
+              <a href="images/below-before.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="980"
+                  src="images/below-before.png"
+                  alt="The heavy cornice hides the arch."
+                />
+              </a>
+              <figcaption>
+                <b>Before</b>
+                The heavy cornice hides the arch.
+              </figcaption>
+            </figure>
+            <figure>
+              <a href="images/below-after.png">
+                <img
+                  loading="lazy"
+                  width="970"
+                  height="980"
+                  src="images/below-after.png"
+                  alt="A thinner eave brings the arch and lantern into view."
+                />
+              </a>
+              <figcaption>
+                <b>After</b>
+                A thinner eave brings the arch and lantern into view.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+        <p class="fine">
+          Adapted from the mountain city project. Each pair uses the same camera in two offline models. Surveying
+          and editing the existing world required separate tools.
+        </p>
+        <div class="by">
+          <a href="showcase.html?lang=en">See the tower, the terrace and the arch up close →</a>
+          <a href="showcase.html?lang=en#ferry">What guides you in a village without walls?</a>
+        </div>
+      </section>
+      <section class="soft" id="start">
+        <div id="try" class="wrap prompts">
+          <div>
+            <p class="tag">Get started　/　No game required</p>
+            <h2>Try it in your world.</h2>
+            <p class="desc">
+              Open a local project in Codex. Paste the installation request into chat, then start a new
+              conversation. If the skill is missing, restart Codex.
+            </p>
+            <div class="links">
+              <a
+                href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#installation"
+              >
+                Setup guide ↗
+              </a>
+              <a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip">
+                Download ZIP ↓
+              </a>
+            </div>
+            <p class="fine">
+              Using another agent? Give it the complete skill folder and ask it to start with SKILL.md. It needs
+              local file access.
+            </p>
+          </div>
+          <div class="steps">
+            <div>
+              <h3>Install in Codex</h3>
+              <div class="cmd">
+                <pre>
+$skill-installer Install minecraft-build from https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build</pre
+                >
+                <button data-text="Copy prompt" aria-label="Copy installation request">
+                  <img src="lucide/icons/copy.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div>
+              <h3>Ask for a design in a new chat</h3>
+              <div class="cmd">
+                <pre>
+$minecraft-build Plan a lakeside castle I can live in. I want to recognize my keep from the boat, then follow the wall to the garden without signs. Give me a small pavilion at the turn, with a lantern under a stone arch. Leave some of the ridge visible between the towers. Show me a design first. Stay offline.</pre
+                >
+                <button data-text="Copy prompt" aria-label="Copy first prompt">
+                  <img src="lucide/icons/copy.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div>
+              <h3>After you see the design, follow up</h3>
+              <div class="cmd">
+                <pre>
+I love the arch and lantern when I stand under the pavilion. From the boat, though, the pavilion steals the show. Keep it, and don’t make the keep taller. Show me the change from the water, at the turn in the wall and under the eaves.</pre
+                >
+                <button data-text="Copy prompt" aria-label="Copy revision">
+                  <img src="lucide/icons/copy.svg" alt="" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="connect" class="wrap split">
+        <div>
+          <p class="tag">From plans to blocks</p>
+          <h2>Can it build in my world?</h2>
+          <p class="desc">
+            Installing the skill doesn't connect it to your game. Ask your agent which option fits your setup.
+          </p>
+          <div class="cmd">
+            <pre>
+$minecraft-build I want to build this in my world. Ask about my device and game version, check my local setup, and tell me what to do next. Don't connect to or change my world yet.</pre
+            >
+            <button data-text="Copy prompt" aria-label="Copy setup request">
+              <img src="lucide/icons/copy.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div>
+          <details open>
+            <summary>Supported Bedrock LAN · Let your agent build</summary>
+            <p>
+              Back up the world. Open a test copy on the same trusted LAN as your computer and enable multiplayer
+              and LAN visibility. Check compatibility and permissions, then give your agent the local IP and port
+              in a private chat. Confirm the world and check the empty site before separately authorizing a build
+              and readback.
+            </p>
+            <a
+              href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#host"
+            >
+              Connect and try a small floor ↗
+            </a>
+          </details>
+          <details>
+            <summary>Bedrock with pack import · You confirm in game</summary>
+            <p>
+              Your agent prepares a behavior pack. Import it in a test copy, check the empty site and confirm
+              placement in game. Then follow the verification steps.
+            </p>
+            <a
+              href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#pack"
+            >
+              Pack instructions ↗
+            </a>
+          </details>
+          <details>
+            <summary>Java Edition or manual build · Follow a guide</summary>
+            <p>
+              Ask your agent for materials and layer instructions adapted to your edition. Check block names and
+              directions. No world access needed.
+            </p>
+            <a href="island-home.html">Preview a layer guide · 中文 ↗</a>
+          </details>
+          <p class="fine">
+            The included tools only place new blocks in supported empty Bedrock sites. They do not replace existing
+            structures. Direct access depends on version, device and permissions.
+          </p>
+        </div>
+      </section>
+      <section class="night" id="ferry">
+        <div class="wrap">
+          <p class="tag">A fresh start　/　Wheatsail Ferry and Twinbell Hill</p>
+          <h2>The bell tower guides you ashore. What takes over on land?</h2>
+          <p class="deck">
+            A fresh agent designed Wheatsail Ferry with the skill alone, without the mountain city files or chat
+            history. A bell tower marks the landing from the lake. On shore, two stalls frame the steps into town.
+          </p>
+          <figure class="shot">
+            <a href="images/ferry-shore.jpg">
+              <img
+                loading="lazy"
+                width="2560"
+                height="1414"
+                src="images/ferry-shore.jpg"
+                alt="Wheatsail Ferry from the lake"
+              />
+            </a>
+          </figure>
+          <a href="showcase.html?lang=en#ferry">Follow the creek from the new dock to the old village →</a>
+        </div>
+      </section>
+      <div class="sr-only feedback" role="status"></div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>Ridge &amp; Rill</strong>
+        　·　
+        <a href="https://github.com/HarryWuxh/ridge-and-rill">GitHub ↗</a>
+        　·　Code and blueprints: MIT. Offline promotional renders © HarryWuxh. Complete worlds and the
+        promotional renderer are not included.
+        <br />
+        Independent community project, not affiliated with or approved by Mojang or Microsoft. ·
+        <a href="lucide/LICENSE">Lucide</a>
       </div>
-      <div>
-        <p lang="en">A request like that is enough to start. Your agent plans the village, checks how it fits together and shows you a proposal. No map file or game connection required.</p><p lang="zh-CN">有这样一个想法就能开始。村子怎么布局、房子建在哪儿、路怎么连，都交给 Agent。它会先检查方案，再给你看。没有存档也可以。</p>
-        <a href="showcase.html#ferry"><span lang="en">Visit Wheatsail Ferry</span><span lang="zh-CN">走进麦帆渡</span> ↗</a>
-      </div>
-    </div>
-    <figure><a href="images/lake.jpg"><img loading="lazy" width="1920" height="1215" src="images/lake.jpg" alt="Wheatsail Ferry viewed from the lake · 从湖上看麦帆渡"></a>
-      <figcaption><span lang="en">A new settlement designed in a fresh agent session</span><span lang="zh-CN">从全新 Agent 会话起步的湖岸聚落</span><small><span lang="en">Offline render</span><span lang="zh-CN">离线模型渲染</span></small></figcaption>
-    </figure>
-  </section>
-  <section aria-labelledby="revisit">
-    <div class="intro">
-      <div>
-        <p class="kicker"><span lang="en">The mountain city</span><span lang="zh-CN">第一期山城</span></p>
-        <h2 id="revisit"><span lang="en">“Bring the square to life. Keep the old gate.”</span><span lang="zh-CN">“广场热闹些，老城门别动。”</span></h2>
-      </div>
-      <div>
-        <p lang="en">Already have a world? Share a screenshot or model. Your agent can revise the design around the places you love, look for problems and show you what changed.</p><p lang="zh-CN">已经有自己的世界？发一张截图或已有模型，说说想改什么、想保留什么。Agent 会结合周围的建筑改稿，检查有没有影响别处，再把变化展示给你。</p>
-        <a href="showcase.html#city-title"><span lang="en">Walk through the city</span><span lang="zh-CN">逛逛山城</span> ↗</a>
-      </div>
-    </div>
-    <div class="pair">
-      <figure><a href="images/market.jpg"><img loading="lazy" width="1920" height="1079" src="images/market.jpg" alt="The market · 山脚集市"></a><figcaption><span lang="en">The market gardens</span><span lang="zh-CN">山脚集市</span></figcaption></figure>
-      <figure><a href="images/arcade.jpg"><img loading="lazy" width="1920" height="1097" src="images/arcade.jpg" alt="The arcade · 主堡回廊"></a><figcaption><span lang="en">Inside the keep</span><span lang="zh-CN">主堡回廊</span></figcaption></figure>
-    </div>
-  </section>
-  <section id="start" aria-labelledby="start-title">
-    <p class="kicker">Ridge &amp; Rill / minecraft-build</p>
-    <h2 id="start-title"><span lang="en">Bring your idea to Codex</span><span lang="zh-CN">在 Codex 里开始建造</span></h2>
-    <div class="guide">
-      <div>
-        <h3><span lang="en">01 &nbsp; Install the skill</span><span lang="zh-CN">01 &nbsp; 安装技能</span></h3>
-        <p lang="en">Open a local project. Send this in Codex chat.</p><p lang="zh-CN">打开一个本地项目，把下面这句话发到 Codex 对话框。</p>
-        <div class="prompt"><code>$skill-installer Install the minecraft-build skill from https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build</code></div>
-        <nav><a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip"><span lang="en">Download ZIP</span><span lang="zh-CN">下载技能包</span></a>
-          <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#installation" lang="en">Other agents ↗</a>
-          <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#安装" lang="zh-CN">其他 Agent 和手动安装 ↗</a></nav>
-      </div>
-      <div>
-        <h3><span lang="en">02 &nbsp; Ask for your first design</span><span lang="zh-CN">02 &nbsp; 说出你的想法</span></h3>
-        <p lang="en">Start a new chat and describe your site, or try this request.</p><p lang="zh-CN">新开一个会话，描述你的场地，或者试试下面这句。</p>
-        <div class="prompt" lang="en"><code>$minecraft-build Design a lakeside village I can live in. I want to fish outside my door. Keep the old oak. Show me the design before connecting to the game.</code></div><div class="prompt" lang="zh-CN"><code>用 $minecraft-build 帮我在湖边建一个能长期住的小村。我想在家门口钓鱼，岸边老树别动。先给我看看整体效果，不进游戏。</code></div>
-        <p lang="en">Ask for changes in the same chat. Nothing is placed in your game.</p><p lang="zh-CN">在同一对话里继续改稿。设计阶段不会改动游戏。</p>
-      </div>
-    </div>
-    <div id="connect" class="guide">
-      <div>
-        <h2><span lang="en">Ready to build?</span><span lang="zh-CN">想把它建进游戏？</span></h2>
-        <p lang="en">Let your agent check which options work on your device first.</p><p lang="zh-CN">让 Agent 先检查你的设备适合哪种接入方式。</p>
-        <div class="prompt" lang="en"><code>$minecraft-build Check my setup and help me get this design into Minecraft. Ask for the game details you need. Do not connect or make changes yet.</code></div><div class="prompt" lang="zh-CN"><code>用 $minecraft-build 帮我把这个方案建进 Minecraft。先检查电脑环境，问我必要的游戏信息，推荐接入方式。先不要连接或修改世界。</code></div>
-      </div>
-      <div>
-        <h3><span lang="en">Build with your agent</span><span lang="zh-CN">让 Agent 施工</span></h3>
-        <p lang="en">Open a recoverable Bedrock test copy on the same trusted LAN. Your local agent can confirm the world with you, check an empty site, then build and verify with your approval.</p><p lang="zh-CN">在同一可信局域网打开可恢复的基岩版测试副本。本机 Agent 可以先与你核对世界，再检查空地。你确认施工范围后，它才会放置方块并复查。</p>
-        <nav>
-          <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#host" lang="en">Compatibility and LAN setup ↗</a>
-          <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#开世界" lang="zh-CN">查看兼容条件和直连步骤 ↗</a>
-        </nav>
-        <h3><span lang="en">Or place it yourself</span><span lang="zh-CN">也可以自己动手</span></h3>
-        <p lang="en">Ask for a behavior pack to run in a compatible Bedrock world, or a layer guide to follow by hand.</p><p lang="zh-CN">可以让 Agent 准备行为包，在兼容的基岩版设备上自己确认放置，或者拿分层图纸亲手搭。</p>
-        <nav><a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#pack" lang="en">Behavior pack ↗</a><a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#行为包" lang="zh-CN">行为包 ↗</a><a href="island-home.html"><span lang="en">Sample layer guide</span><span lang="zh-CN">逐层图示例</span> ↗</a></nav>
-      </div>
-    </div>
-    <p class="alternatives"><span lang="en">The bundled tools add blocks only on compatible empty sites. They don't demolish buildings or place water automatically. Always back up before building.</span><span lang="zh-CN">内置施工工具只在兼容空位新增方块，不自动拆改旧建筑或放水。施工前请先备份世界。</span></p>
-    <p role="status" class="feedback"></p>
-  </section>
-</main>
-<footer>
-  <p lang="en">Offline renders © 2026 HarryWuxh. All rights reserved. Complete worlds and the promotional renderer are not included.</p><p lang="zh-CN">宣传图为离线渲染，由 HarryWuxh 保留版权。下载包不含完整世界或宣传渲染器。</p>
-  <p lang="en">Independent community project, not affiliated with or approved by Mojang or Microsoft.</p><p lang="zh-CN">独立社区项目，与 Mojang 或 Microsoft 无关联，未经两者批准。</p>
-  <a href="https://github.com/HarryWuxh/ridge-and-rill">GitHub</a> · <a href="showcase.html"><span lang="en">Showcase</span><span lang="zh-CN">作品集</span></a> · <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/SHOWCASE.md"><span lang="en">Credits</span><span lang="zh-CN">作品说明</span></a> · <a href="lucide/LICENSE">Lucide</a>
-</footer>
-</body>
+    </footer>
+  </body>
 </html>
