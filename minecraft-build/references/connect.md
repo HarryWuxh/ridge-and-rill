@@ -1,4 +1,4 @@
-# From Codex chat to a Minecraft build
+# Connect your AI agent to Minecraft
 
 [中文](connect.zh-CN.md) · [Project](https://github.com/HarryWuxh/ridge-and-rill) · [Client source](../lan/main.go)
 
@@ -6,15 +6,26 @@ Pick **LAN** to let a local agent connect, **[pack](#pack)** to run an agent's b
 
 ## Installation
 
-In a local Codex project, send:
+[Download the ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip) and keep the extracted `minecraft-build` folder intact. Put it in a local project your agent can read, or use your agent’s skill installer. Keep one copy.
+
+> Read minecraft-build/SKILL.md in this project and use that skill for my Minecraft builds.
+
+> Build me a two-story lakeside cabin with a workshop downstairs and a lake view upstairs.
+
+Once loaded, use plain language. Your agent can design with file access alone. To join a game it also needs to run local commands on the same trusted LAN as the host. Otherwise, use offline plans. Ask for answers in your language; most reference material is Chinese. Keep project files outside the skill directory.
+
+<details>
+<summary>Optional: Install with Codex</summary>
+
+Open a local project in Codex and send:
 
 ```text
 $skill-installer Install the minecraft-build skill from https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build
 ```
 
-Alternatively, unpack the [release ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip). For a single project the path should be `.agents/skills/minecraft-build/SKILL.md` under the project root. Use one copy only. Try `$minecraft-build` in a new chat; restart if it doesn't appear. See [Codex skills](https://developers.openai.com/codex/skills/).
+Start a new chat. For a manual project install, the path should be `.agents/skills/minecraft-build/SKILL.md`. Try `$minecraft-build` and restart Codex if the skill doesn’t appear. See [Codex skills](https://developers.openai.com/codex/skills/).
 
-Other agents can read [SKILL.md](../SKILL.md) with the rest of the folder intact. Ask for answers in your language; most reference material is Chinese. Chat-only tools can help with design but cannot run a local client. Keep plans and generated files outside the skill directory.
+</details>
 
 ## Host
 
@@ -26,7 +37,7 @@ Other agents can read [SKILL.md](../SKILL.md) with the rest of the folder intact
 Send this privately, replacing `HOST:PORT`:
 
 ```text
-$minecraft-build Connect to my Bedrock test world at HOST:PORT using the bundled LAN client. Build the client locally if needed. I authorize identify only. Show me the world name, fingerprint and permission, then stop. Do not check or place blocks.
+Connect to my Bedrock test world at HOST:PORT using the bundled LAN client. Build the client locally if needed. I authorize identify only. Show me the world name, fingerprint and permission, then stop. Do not check or place blocks.
 ```
 
 A local connection briefly joins as `LocalBuilder` and may start game simulation. `identify` sends no construction commands. Expect `world="..." fingerprint=... permission=...`. Match the world name and check the site yourself. Save the fingerprint for this endpoint only. The client disconnects; it doesn't wait in chat for new instructions.
@@ -102,7 +113,7 @@ python3 -I -S -B scripts/layers.py market --turn 90 --out ../market.html
 
 | Symptom | Next step |
 | --- | --- |
-| Codex can't see the skill | Check for double nesting after unzip. Keep the whole folder with `SKILL.md` directly inside. |
+| My agent can't see the skill | Check for double nesting after unzip. Keep the whole folder with `SKILL.md` directly inside. |
 | Timeout or failed join | Confirm the local execution environment, LAN visibility, host IPv4, port, supported protocol and guest policy. Don't disable authentication. Try the pack or offline plans. |
 | No operator permission | Owner decides whether to grant it during `-wait-op`. The agent cannot grant itself access. |
 | Check stops or reports a conflict | Inspect the first failing position, foundation, loaded chunks and entity buffer. Pick another empty site, don't clear it automatically. |

@@ -1,4 +1,4 @@
-# 从 Codex 对话框到 Minecraft 第一块地坪
+# 让你的 Agent 接入 Minecraft
 
 [English](connect.md) · [项目主页](https://github.com/HarryWuxh/ridge-and-rill) · [客户端源码](../lan/main.go)
 
@@ -6,27 +6,38 @@
 
 ## 安装
 
+[下载技能包](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)，解压后保留完整的 `minecraft-build` 目录。让 Agent 读取本地项目里的这个文件夹，或用它自带的技能安装功能加载整个目录。任选一种，只保留一份。
+
+> 请读取项目里的 minecraft-build/SKILL.md，接下来用这个技能帮我建造。
+
+> 帮我在湖边建一栋两层木屋，一楼做工坊，二楼能看湖。
+
+加载后直接用日常语言交流。设计只需读取文件。直连游戏还需要 Agent 能在同一可信局域网的电脑上执行命令。不能运行本地工具时，先做设计和图纸。新项目文件放在技能目录外。
+
+<details>
+<summary>可选：用 Codex 安装</summary>
+
 用 Codex 打开本地项目，发送：
 
 ```text
 $skill-installer 请安装 https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build 中的 minecraft-build 技能。
 ```
 
-也可[下载 ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)，把完整目录解压到项目里的 `.agents/skills/` 下。最终应是 `.agents/skills/minecraft-build/SKILL.md`，只保留一份。在新会话输入 `$minecraft-build`，看不到就重启 Codex。[Codex 技能说明](https://developers.openai.com/codex/skills/)
+安装后新开会话。若手动安装，项目路径应为 `.agents/skills/minecraft-build/SKILL.md`。输入 `$minecraft-build`，看不到就重启 Codex。[Codex 技能说明](https://developers.openai.com/codex/skills/)
 
-其他 Agent 可直接读取 [SKILL.md](../SKILL.md)，保留同目录全部文件。要直连，必须能在局域网里的电脑上运行命令。纯聊天或不能访问本地网络的远程环境只能做设计和文件交付。新项目文件放在技能目录外。
+</details>
 
 ## 开世界
 
 1. 先留可恢复备份，给测试副本起独立的名字。不要在唯一存档上试。进入主世界，让施工区域保持加载。
-2. 在支持的设备上选“游戏 → 编辑世界 → 多人游戏”，打开“多人游戏”和“对局域网玩家可见”，重新进入副本。运行 Codex 的电脑和开世界的设备要在同一可信局域网里。[基岩版局域网说明](https://help.minecraft.net/hc/en-us/articles/35697355112717)
+2. 在支持的设备上选“游戏 → 编辑世界 → 多人游戏”，打开“多人游戏”和“对局域网玩家可见”，重新进入副本。运行 Agent 的电脑和开世界的设备要在同一可信局域网里。[基岩版局域网说明](https://help.minecraft.net/hc/en-us/articles/35697355112717)
 3. 在**开世界的设备**网络设置或路由器的已连接设备列表里查看内网 IPv4。再向房主确认游戏端口。自建基岩版服务器看 `server.properties` 的 `server-port`；常见端口是 `19132`，不保证每个世界都用它。同一台电脑也要用内网 IPv4，不能填 `localhost`。不确定就停下来确认，不扫描、不做公网端口转发，也不把地址发到公开问题区。[服务器说明](https://help.minecraft.net/hc/en-us/articles/49914677714957)
 4. 本机准备 Python 3.9+ 和 Go 1.25+。随包客户端使用 RakNet，协议 `2259`（`1.26.70`）。目标必须允许本地访客、提供世界名和 LevelID，施工还需命令权限及回执。能看到房间不代表外部客户端一定能进。客户端不支持 Realms、微软账号登录、强制资源包或 Java 版服务器。Switch 如果满足条件可作为房主，程序运行在电脑上。不要为此关闭认证或放宽网络防护。
 
-在私密会话中将 `HOST:PORT` 换成确认过的内网地址与端口，再发给 Codex：
+在私密会话中将 `HOST:PORT` 换成确认过的内网地址与端口，再发给 Agent：
 
 ```text
-$minecraft-build 用随包的局域网客户端连接我的基岩版测试世界 HOST:PORT。需要时先在本机编译。只授权 identify，返回世界名、指纹和权限就停下，不检查场地、不放方块。
+用随包的局域网客户端连接我的基岩版测试世界 HOST:PORT。需要时先在本机编译。只授权 identify，返回世界名、指纹和权限就停下，不检查场地、不放方块。
 ```
 
 成功时会返回 `world="..." fingerprint=... permission=...`。先核对世界名和地标。`identify` 会以 `LocalBuilder` 短暂加入，可能触发游戏模拟，但不发施工命令。每次请求结束后角色都会离开，不是常驻聊天机器人。
@@ -40,7 +51,7 @@ $minecraft-build 用随包的局域网客户端连接我的基岩版测试世界
 **二、只查不写。** 换成你的坐标，发送：
 
 ```text
-$minecraft-build 世界名已核对。使用之前的指纹，在 100 65 100 预排 inlay，旋转 0 度，地基 stone。运行 check，列出范围和冲突，等我确认。需要操作员时用 -wait-op 等我手动授权。
+世界名已核对。使用之前的指纹，在 100 65 100 预排 inlay，旋转 0 度，地基 stone。运行 check，列出范围和冲突，等我确认。需要操作员时用 -wait-op 等我手动授权。
 ```
 
 房主可以在隔离的测试副本中，于 `-wait-op` 的 60 秒窗口内手动给本次加入的 `LocalBuilder` 操作员权限。`permission=2` 表示操作员。完成后撤除临时权限。检查通过应看到 126 个检查点、63 个拟写入位置、待放水 0 和 `Clear.`，此时还未放置。

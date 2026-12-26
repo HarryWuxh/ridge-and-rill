@@ -1,78 +1,75 @@
-# Ridge & Rill · A Minecraft building skill for Codex and other AI agents
+# Ridge & Rill · A Minecraft building skill for AI agents
 
-Tell your agent how you want to find your way home and which details you love up close. It plans the whole place, revises it with you and checks the design before making a layer guide. On compatible Bedrock setups it can also build on an empty site and check the result with your approval.
+**Describe a house or an entire village in one sentence. Let your agent build it in Minecraft.** Review the design and ask for changes in chat. With your approval, your agent can place and check the build on an empty site in a compatible Bedrock world.
 
-**[Install in Codex](#start)** · [Can it connect to my world?](#connect) · [简体中文](README.zh-CN.md) · [Website](https://harrywuxh.github.io/ridge-and-rill/?lang=en) · [Design stories](https://harrywuxh.github.io/ridge-and-rill/showcase.html?lang=en)
-
-![The mountain city](https://harrywuxh.github.io/ridge-and-rill/images/ridge.jpg)
-
-## A keep you can spot. A turn you won’t miss.
-
-> “I can spot the keep from the garden, but I keep missing the turn onto the terrace. Can you make the pavilion easier to find without turning it into a second tower?”
-
-The agent kept the tower at its original height. Four stone ribs now carry a lantern room, with sky showing between them. A low roof in the same dark stone marks the turn along the gallery.
-
-<a href="https://harrywuxh.github.io/ridge-and-rill/images/gardenview-before.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/gardenview-before.png" alt="The pale parapet blends into the windows behind it." width="49%"></a> <a href="https://harrywuxh.github.io/ridge-and-rill/images/gardenview-after.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/gardenview-after.png" alt="An open crown marks the keep. A low roof marks the turn. The gallery joins them." width="49%"></a>
-
-> “Please don’t flatten the pavilion, though. That’s where I turn onto the terrace every day. It can be quiet from a distance. Up close, I still want that lantern framed by a stone arch.”
-
-All eight columns stayed put. The detail moved down to the capitals, the underside of the arch and the lantern. You can still walk straight through.
-
-<a href="https://harrywuxh.github.io/ridge-and-rill/images/below-before.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/below-before.png" alt="The heavy cornice hides the arch." width="49%"></a> <a href="https://harrywuxh.github.io/ridge-and-rill/images/below-after.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/below-after.png" alt="A thinner eave brings the arch and lantern into view." width="49%"></a>
-
-**[Compare four views, including the turn and the walk back →](https://harrywuxh.github.io/ridge-and-rill/showcase.html?lang=en#tower)**
-
-_Adapted from the mountain city project. Each pair uses the same camera in two offline models. Surveying and editing the existing world required separate tools._
+**[Download the skill](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)** · [Connect to Minecraft](#connect) · [Showcase](#gallery) · [Website](https://harrywuxh.github.io/ridge-and-rill/?lang=en) · [简体中文](README.zh-CN.md)
 
 <a name="install-in-codex"></a>
 <a name="start"></a>
 
-## Try it in Codex without opening the game
+## Start with your own AI agent
 
-Open a local project on your computer. Paste this into **Codex chat**:
-
-```text
-$skill-installer Install minecraft-build from https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build
-```
-
-Start a new chat. Restart Codex if the skill is missing. Try this or describe your own place:
+[Download the ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip). Unzip it, put the entire `minecraft-build` folder in a project your agent can read, then send this message:
 
 ```text
-$minecraft-build Plan a lakeside castle I can live in. I want to recognize my keep from the boat, then follow the wall to the garden without signs. Give me a small pavilion at the turn, with a lantern under a stone arch. Leave some of the ridge visible between the towers. Show me a design first. Stay offline.
+Read minecraft-build/SKILL.md in this project and use that skill for my Minecraft builds.
 ```
 
-Once you see a first design, follow up:
+If your agent supports skill imports, you can import the whole folder instead.
+
+<details>
+<summary>Optional: Install with Codex</summary>
+
+We built this project with Codex. You can use any AI agent that can read the skill folder. In a local Codex project, send this and start a new chat after installation:
 
 ```text
-I love the arch and lantern when I stand under the pavilion. From the boat, though, the pavilion steals the show. Keep it, and don’t make the keep taller. Show me the change from the water, at the turn in the wall and under the eaves.
+$skill-installer Install the minecraft-build skill from https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build
 ```
 
-You can also [download the ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip) or see the [manual setup and other agents](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#installation).
+</details>
+
+### Try either prompt, or write your own
+
+> Build me a two-story lakeside cabin with a workshop downstairs and a lake view upstairs.
+
+> Build a medieval fishing village with paths connecting the docks, market and homes.
+
+Want a change? Just say “Make the dock a little wider.” No need to describe the village again.
 
 <a name="connect-to-minecraft"></a>
 <a name="connect"></a>
 
-## Can my agent join my world?
+## How do I build it in my world?
 
-Installing the skill never joins a game. First ask your agent to check what your setup supports:
+You can design without opening Minecraft. To connect directly, your agent needs to run commands on a computer on the same local network.
 
 ```text
-$minecraft-build I want to build this in my world. Ask about my device and game version, check my local setup, and tell me what to do next. Don't connect to or change my world yet.
+I want to build this in my game. Check my setup and edition, then explain how to connect. Don’t join or change my world yet.
 ```
 
-- **[Compatible Bedrock LAN](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#host)** · Back up your world, open a test copy on the same trusted LAN and enable multiplayer and LAN visibility. Share the host’s local IP and port in private. Identify the world first, then check the empty site. Approve the scope separately before placement and readback.
-- **[Bedrock with pack import](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#pack)** · Your agent prepares a behavior pack. You import, check, approve and verify it in a test copy.
-- **[Java Edition or manual building](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#offline)** · Ask for layer instructions adapted to your edition. No world access needed.
+- **[Bedrock LAN](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#host)**: Back up your world and open a test copy. Have your agent check the world and empty site. Approve placement separately, then let it build and verify.
+- **[Bedrock behavior pack](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#pack)**: Your agent prepares the pack. You import and confirm placement on a supported device.
+- **[Java Edition or manual building](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#offline)**: Ask for a layer guide and materials list. No world access required.
 
-The included placement tools only add blocks to compatible empty Bedrock sites. They don't replace existing builds, move inventories or place water automatically. Direct access depends on device, version and permissions.
+<a name="gallery"></a>
 
-## What guides you in a village without walls?
+## Showcase
 
-A fresh agent designed Wheatsail Ferry without the city files or chat history. From the boat, the bell tower rises above the roofs. On the pier, two stalls frame the steps into town. When the village was later connected to its older neighbor, all 18 hillside houses stayed in place, with woods between the two settlements.
+<a href="https://harrywuxh.github.io/ridge-and-rill/images/lake.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/lake.jpg" alt="Timber homes, a bell tower and a sailboat on the shore of Wheatsail Ferry" width="100%"></a>
 
-<img src="https://harrywuxh.github.io/ridge-and-rill/images/ferry-shore.jpg" width="49%" alt="The bell tower from the water"> <img src="https://harrywuxh.github.io/ridge-and-rill/images/arrival.jpg" width="49%" alt="The street from the pier">
+**Wheatsail Ferry**
 
-[Walk from the pier to the hillside village →](https://harrywuxh.github.io/ridge-and-rill/showcase.html?lang=en#ferry)
+<a href="https://harrywuxh.github.io/ridge-and-rill/images/market.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/market.jpg" alt="Path through gardens and market stalls beside a fountain" width="49%"></a> <a href="https://harrywuxh.github.io/ridge-and-rill/images/arcade.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/arcade.jpg" alt="Lanterns lighting the stone arcade at night" width="49%"></a>
+
+**Market gardens · The keep arcade**
+
+<a href="https://harrywuxh.github.io/ridge-and-rill/images/terraces.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/terraces.jpg" alt="The keep, bridge and towers of the mountain city at sunset" width="100%"></a>
+
+**Mountain city at dusk**
+
+[Explore the design stories →](https://harrywuxh.github.io/ridge-and-rill/showcase.html?lang=en)
+
+_Offline renders of project models. Changes to the existing mountain city used additional tools._
 
 ---
 

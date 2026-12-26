@@ -3,18 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Ridge &amp; Rill | A Minecraft building skill for Codex and other AI agents</title>
+    <title>Ridge &amp; Rill · A Minecraft building skill for AI agents</title>
     <meta
       name="description"
-      content="Install the Minecraft building skill for Codex. Plan your settlement, revise it in chat, get layer guides and try an approved build on a compatible Bedrock site."
+      content="Describe a house or a whole village in one sentence. Your AI agent can design it, revise it in chat and build it on an approved empty site in Minecraft Bedrock."
     />
-    <meta
-      property="og:title"
-      content="Ridge &amp; Rill | A Minecraft building skill for Codex and other AI agents"
-    />
+    <meta property="og:title" content="Ridge &amp; Rill · A Minecraft building skill for AI agents" />
     <meta
       property="og:description"
-      content="Install the Minecraft building skill for Codex. Plan your settlement, revise it in chat, get layer guides and try an approved build on a compatible Bedrock site."
+      content="Describe a house or a whole village in one sentence. Your AI agent can design it, revise it in chat and build it on an approved empty site in Minecraft Bedrock."
     />
     <meta property="og:url" content="https://harrywuxh.github.io/ridge-and-rill/" />
     <meta property="og:type" content="website" />
@@ -30,7 +27,7 @@
         location.replace("zh.html" + location.hash);
       }
     </script>
-    <link rel="stylesheet" href="gallery.css?v=120" />
+    <link rel="stylesheet" href="gallery.css?v=121" />
     <script defer src="guide.js?v=120"></script>
   </head>
   <body>
@@ -41,9 +38,9 @@
         Rill
       </a>
       <nav aria-label="Main navigation">
-        <a class="optional" href="#try">Install</a>
+        <a class="optional" href="#try">Get started</a>
         <a href="#connect">Connect</a>
-        <a class="optional" href="showcase.html?lang=en">Stories</a>
+        <a class="optional" href="#gallery">Showcase</a>
         <a href="https://github.com/HarryWuxh/ridge-and-rill">GitHub ↗</a>
         <a href="zh.html">中文</a>
       </nav>
@@ -59,180 +56,93 @@
         />
         <div class="wrap">
           <div class="lead">
-            <p class="tag">An open-source Minecraft building skill for AI agents</p>
+            <p class="tag">An open-source building skill for AI agents</p>
             <h1>
-              Make Codex your
+              Build in Minecraft
               <br />
-              Minecraft architect
+              with one prompt
             </h1>
             <p>
-              Tell your agent how you want to find your way home and which details you love up close. It plans the
-              whole place, revises it with you and checks the design before making a layer guide.
+              Tell your AI agent what to build, from a single cabin to a whole village. Review the design and ask
+              for changes in chat. With your approval, it can build and check the result on an empty site in a
+              compatible Bedrock world.
             </p>
             <div class="row">
-              <a class="cta" href="#try">Try it in Codex →</a>
-              <a href="#example">See a redesign ↓</a>
+              <a
+                class="cta"
+                href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip"
+              >
+                Download ↓
+              </a>
+              <a href="#try">Get started</a>
+              <a href="#gallery">Showcase</a>
             </div>
           </div>
         </div>
-        <div class="credit">The mountain city　/　Offline render</div>
+        <div class="credit">Mountain city　/　Offline render</div>
       </div>
-      <section class="wrap" id="example">
-        <p class="tag">The keep　/　Coming home</p>
-        <h2>
-          A keep you can spot.
-          <span class="turn">A turn you won’t miss.</span>
-        </h2>
-        <div class="intro">
-          <blockquote>
-            “I can spot the keep from the garden, but I keep missing the turn onto the terrace. Can you make the
-            pavilion easier to find without turning it into a second tower?”
-          </blockquote>
-          <p>
-            The agent kept the tower at its original height. Four stone ribs now carry a lantern room, with sky
-            showing between them. A low roof in the same dark stone marks the turn along the gallery.
-          </p>
-        </div>
-        <div class="comparison">
-          <figure>
-            <a href="images/gardenview-before.png">
-              <img
-                loading="lazy"
-                width="970"
-                height="1057"
-                src="images/gardenview-before.png"
-                alt="The pale parapet blends into the windows behind it."
-              />
-            </a>
-            <figcaption>
-              <b>Before</b>
-              The pale parapet blends into the windows behind it.
-            </figcaption>
-          </figure>
-          <figure>
-            <a href="images/gardenview-after.png">
-              <img
-                loading="lazy"
-                width="970"
-                height="1057"
-                src="images/gardenview-after.png"
-                alt="An open crown marks the keep. A low roof marks the turn. The gallery joins them."
-              />
-            </a>
-            <figcaption>
-              <b>After</b>
-              An open crown marks the keep. A low roof marks the turn. The gallery joins them.
-            </figcaption>
-          </figure>
-        </div>
-        <div class="spread">
-          <div class="intro">
-            <p class="tag">A few steps closer　/　The pavilion</p>
-            <blockquote>
-              “Please don’t flatten the pavilion, though. That’s where I turn onto the terrace every day. It can be
-              quiet from a distance. Up close, I still want that lantern framed by a stone arch.”
-            </blockquote>
-            <p>
-              All eight columns stayed put. The detail moved down to the capitals, the underside of the arch and
-              the lantern. You can still walk straight through.
-            </p>
-          </div>
-          <div class="comparison">
-            <figure>
-              <a href="images/below-before.png">
-                <img
-                  loading="lazy"
-                  width="970"
-                  height="980"
-                  src="images/below-before.png"
-                  alt="The heavy cornice hides the arch."
-                />
-              </a>
-              <figcaption>
-                <b>Before</b>
-                The heavy cornice hides the arch.
-              </figcaption>
-            </figure>
-            <figure>
-              <a href="images/below-after.png">
-                <img
-                  loading="lazy"
-                  width="970"
-                  height="980"
-                  src="images/below-after.png"
-                  alt="A thinner eave brings the arch and lantern into view."
-                />
-              </a>
-              <figcaption>
-                <b>After</b>
-                A thinner eave brings the arch and lantern into view.
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-        <p class="fine">
-          Adapted from the mountain city project. Each pair uses the same camera in two offline models. Surveying
-          and editing the existing world required separate tools.
-        </p>
-        <div class="by">
-          <a href="showcase.html?lang=en">See the tower, the terrace and the arch up close →</a>
-          <a href="showcase.html?lang=en#ferry">What guides you in a village without walls?</a>
-        </div>
-      </section>
       <section class="soft" id="start">
-        <div id="try" class="wrap prompts">
+        <div class="wrap prompts" id="try">
           <div>
-            <p class="tag">Get started　/　No game required</p>
-            <h2>Try it in your world.</h2>
+            <p class="tag">Quick start</p>
+            <h2>Use your own AI agent</h2>
             <p class="desc">
-              Open a local project in Codex. Paste the installation request into chat, then start a new
-              conversation. If the skill is missing, restart Codex.
+              Unzip the download. Put the entire minecraft-build folder in a project your agent can read, then send
+              this message:
             </p>
+            <div class="cmd">
+              <pre>Read minecraft-build/SKILL.md in this project and use that skill for my Minecraft builds.</pre>
+              <button data-text="Copy prompt" aria-label="Copy skill setup">
+                <img src="lucide/icons/copy.svg" alt="" />
+              </button>
+            </div>
+            <p class="fine">If your agent supports skill imports, you can import the whole folder instead.</p>
             <div class="links">
-              <a
-                href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#installation"
-              >
-                Setup guide ↗
-              </a>
               <a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip">
                 Download ZIP ↓
               </a>
+              <a
+                href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#installation"
+              >
+                Installation guide ↗
+              </a>
             </div>
-            <p class="fine">
-              Using another agent? Give it the complete skill folder and ask it to start with SKILL.md. It needs
-              local file access.
-            </p>
+            <details>
+              <summary>Optional: Install with Codex</summary>
+              <p>
+                We built this project with Codex. You can use any AI agent that can read the skill folder. Send
+                this in a local Codex project and start a new chat after installation.
+              </p>
+              <div class="cmd">
+                <pre>
+$skill-installer Install the minecraft-build skill from https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build</pre
+                >
+                <button data-text="Copy prompt" aria-label="Copy installation prompt">
+                  <img src="lucide/icons/copy.svg" alt="" />
+                </button>
+              </div>
+            </details>
           </div>
-          <div class="steps">
+          <div class="steps" id="example">
+            <p class="tag">Try a prompt</p>
+            <h2>What do you want to build?</h2>
+            <p class="desc">
+              Describe what you want in one sentence. No blueprints, block lists or game commands needed.
+            </p>
             <div>
-              <h3>Install in Codex</h3>
+              <h3>One house</h3>
               <div class="cmd">
-                <pre>
-$skill-installer Install minecraft-build from https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build</pre
-                >
-                <button data-text="Copy prompt" aria-label="Copy installation request">
+                <pre>Build me a two-story lakeside cabin with a workshop downstairs and a lake view upstairs.</pre>
+                <button data-text="Copy prompt" aria-label="Copy house prompt">
                   <img src="lucide/icons/copy.svg" alt="" />
                 </button>
               </div>
             </div>
             <div>
-              <h3>Ask for a design in a new chat</h3>
+              <h3>A whole village</h3>
               <div class="cmd">
-                <pre>
-$minecraft-build Plan a lakeside castle I can live in. I want to recognize my keep from the boat, then follow the wall to the garden without signs. Give me a small pavilion at the turn, with a lantern under a stone arch. Leave some of the ridge visible between the towers. Show me a design first. Stay offline.</pre
-                >
-                <button data-text="Copy prompt" aria-label="Copy first prompt">
-                  <img src="lucide/icons/copy.svg" alt="" />
-                </button>
-              </div>
-            </div>
-            <div>
-              <h3>After you see the design, follow up</h3>
-              <div class="cmd">
-                <pre>
-I love the arch and lantern when I stand under the pavilion. From the boat, though, the pavilion steals the show. Keep it, and don’t make the keep taller. Show me the change from the water, at the turn in the wall and under the eaves.</pre
-                >
-                <button data-text="Copy prompt" aria-label="Copy revision">
+                <pre>Build a medieval fishing village with paths connecting the docks, market and homes.</pre>
+                <button data-text="Copy prompt" aria-label="Copy village prompt">
                   <img src="lucide/icons/copy.svg" alt="" />
                 </button>
               </div>
@@ -245,13 +155,14 @@ I love the arch and lantern when I stand under the pavilion. From the boat, thou
           <p class="tag">From plans to blocks</p>
           <h2>Can it build in my world?</h2>
           <p class="desc">
-            Installing the skill doesn't connect it to your game. Ask your agent which option fits your setup.
+            You can design without opening Minecraft. To connect directly, your agent needs to run commands on a
+            computer on the same local network.
           </p>
           <div class="cmd">
             <pre>
-$minecraft-build I want to build this in my world. Ask about my device and game version, check my local setup, and tell me what to do next. Don't connect to or change my world yet.</pre
+I want to build this in my game. Check my setup and edition, then explain how to connect. Don’t join or change my world yet.</pre
             >
-            <button data-text="Copy prompt" aria-label="Copy setup request">
+            <button data-text="Copy prompt" aria-label="Copy connection request">
               <img src="lucide/icons/copy.svg" alt="" />
             </button>
           </div>
@@ -297,26 +208,65 @@ $minecraft-build I want to build this in my world. Ask about my device and game 
           </p>
         </div>
       </section>
-      <section class="night" id="ferry">
+
+      <section class="night" id="gallery">
         <div class="wrap">
-          <p class="tag">A fresh start　/　Wheatsail Ferry and Twinbell Hill</p>
-          <h2>The bell tower guides you ashore. What takes over on land?</h2>
-          <p class="deck">
-            A fresh agent designed Wheatsail Ferry with the skill alone, without the mountain city files or chat
-            history. A bell tower marks the landing from the lake. On shore, two stalls frame the steps into town.
+          <p class="tag">Ridge &amp; Rill　/　Offline renders</p>
+          <h2>Showcase</h2>
+          <div class="portfolio">
+            <figure id="ferry">
+              <a href="images/lake.jpg">
+                <img
+                  loading="lazy"
+                  width="1920"
+                  height="1215"
+                  src="images/lake.jpg"
+                  alt="Timber homes, a bell tower and a sailboat on the shore of Wheatsail Ferry"
+                />
+              </a>
+              <figcaption>Wheatsail Ferry</figcaption>
+            </figure>
+            <figure>
+              <a href="images/market.jpg">
+                <img
+                  loading="lazy"
+                  width="1920"
+                  height="1079"
+                  src="images/market.jpg"
+                  alt="Path through gardens and market stalls beside a fountain"
+                />
+              </a>
+              <figcaption>Market gardens</figcaption>
+            </figure>
+            <figure>
+              <a href="images/arcade.jpg">
+                <img
+                  loading="lazy"
+                  width="1920"
+                  height="1097"
+                  src="images/arcade.jpg"
+                  alt="Lanterns lighting the stone arcade at night"
+                />
+              </a>
+              <figcaption>The keep arcade</figcaption>
+            </figure>
+            <figure>
+              <a href="images/terraces.jpg">
+                <img
+                  loading="lazy"
+                  width="2880"
+                  height="1508"
+                  src="images/terraces.jpg"
+                  alt="The keep, bridge and towers of the mountain city at sunset"
+                />
+              </a>
+              <figcaption>Mountain city at dusk</figcaption>
+            </figure>
+          </div>
+          <a href="showcase.html?lang=en">Explore the design stories →</a>
+          <p class="fine">
+            Offline renders of project models. Changes to the existing mountain city used additional tools.
           </p>
-          <figure class="shot">
-            <a href="images/ferry-shore.jpg">
-              <img
-                loading="lazy"
-                width="2560"
-                height="1414"
-                src="images/ferry-shore.jpg"
-                alt="Wheatsail Ferry from the lake"
-              />
-            </a>
-          </figure>
-          <a href="showcase.html?lang=en#ferry">Follow the creek from the new dock to the old village →</a>
         </div>
       </section>
       <div class="sr-only feedback" role="status"></div>

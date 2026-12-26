@@ -125,7 +125,7 @@ nav a:hover {
   z-index: -1;
 }
 .lead {
-  max-width: 594px;
+  max-width: 680px;
   text-shadow:
     0 1px 9px #081117,
     0 2px 20px #071915ba;
@@ -214,6 +214,9 @@ h3 {
 .prompts {
   grid-template-columns: 0.84fr 1.16fr;
   gap: 7%;
+}
+.steps > .desc {
+  margin-bottom: 18px;
 }
 .steps > div {
   border-top: 1px solid #b9cdc4;
@@ -357,7 +360,7 @@ footer {
     gap: 4%;
   }
   .lead {
-    max-width: 530px;
+    max-width: 600px;
   }
 }
 @media (max-width: 780px) {
@@ -430,7 +433,7 @@ footer {
   }
   .hero .row {
     font-size: 15px;
-    gap: 13px;
+    gap: 11px;
   }
   .hero .cta {
     padding: 11px 14px;
@@ -455,7 +458,7 @@ footer {
     font-size: 13px;
   }
 }
-@media (max-width: 365px) {
+@media (max-width: 385px) {
   h1,
   :lang(en) h1 {
     font-size: 31px;
@@ -629,10 +632,21 @@ footer {
   margin-right: 9px;
 }
 
-.spread {
-  border-top: 1px solid #b4c7bf;
-  padding: 30px 0 0;
-  margin-top: 34px;
+.portfolio {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px 18px;
+  margin: 28px auto;
+}
+.portfolio > :first-child,
+.portfolio > :last-child {
+  grid-column: 1 / -1;
+}
+@media (max-width: 560px) {
+  .portfolio {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
 }
 .rooms {
   margin-top: 24px;
