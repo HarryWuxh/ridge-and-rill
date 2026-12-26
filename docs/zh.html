@@ -22,8 +22,9 @@
     <link rel="alternate" hreflang="en" href="https://harrywuxh.github.io/ridge-and-rill/" />
     <link rel="alternate" hreflang="zh-CN" href="https://harrywuxh.github.io/ridge-and-rill/zh.html" />
 
-    <link rel="stylesheet" href="gallery.css?v=135" />
+    <link rel="stylesheet" href="gallery.css?v=136" />
     <script defer src="guide.js?v=130"></script>
+    <script defer src="atlas.js"></script>
   </head>
   <body>
     <header class="wrap">
@@ -224,61 +225,172 @@
             <span>再决定每一栋怎么建</span>
           </h2>
           <p class="desc">
-            每栋建筑都在争当主角，整座城反而没有了中心。山城营造录让 Agent
-            从你想怎样生活出发，把地形、建筑和它们之间的空间放在一起设计，再用同一套标准判断每次改动是否让整体变得更好。
+            山城营造录让 Agent
+            从你想怎样生活出发，把地形、建筑和空地一起规划。远看认得方向，走近找得到路，住久了也方便扩建。
           </p>
-          <div class="places">
-            <div class="words">
-              <h3>
-                <span class="seq">01</span>
-                从生活方式推导空间布局
-              </h3>
-              <p>
-                从房间到街区，Agent
-                先理清哪些地方常要来回走，哪些活动需要彼此隔开，再顺着地势和水系组织空间。通行、停留和远眺需要的空地，与建筑一起规划。
-              </p>
-              <h3>
-                <span class="seq">02</span>
-                用主次和节奏串起空间
-              </h3>
-              <p>
-                沿玩家的来路安排主景、转折和背景。建筑的高低、疏密和空间的开合决定了人先看见什么、在哪里转向、走近后又能发现什么。
-              </p>
-              <h3>
-                <span class="seq">03</span>
-                统一建筑语言，保留个体差异
-              </h3>
-              <p>
-                整组建筑共享比例、结构和用材的规则，再按各自的功能与重要性分配体量和细节。即使分期扩建，新旧街区也能彼此呼应，各有面貌。
-              </p>
-              <h3>
-                <span class="seq">04</span>
-                让总图和方块尺度相互校准
-              </h3>
-              <p>
-                总图划定每栋建筑能占多大地方，Agent
-                用方块实尺试建，反推结构、通行和使用至少需要多少空间。两者冲突时，重新推敲间距、朝向和体量，必要时重排总图。
-              </p>
-              <h3>
-                <span class="seq">05</span>
-                用整体体验检验每一次改动
-              </h3>
-              <p>
-                从相同视角对比新旧方案，远看轮廓，沿途看空间变化，走进去检验日常使用。即使单栋更精美，只要它遮住主景或切断原有动线，就要回到布局重新设计。
-              </p>
+          <div class="atlas">
+            <div class="atlas-tabs" hidden role="tablist" aria-labelledby="why-title">
+              <button type="button" role="tab" id="tab-layout" aria-controls="view-layout"><span>空间</span>布局</button>
+              <button type="button" role="tab" id="tab-rhythm" aria-controls="view-rhythm"><span>主次</span>节奏</button>
+              <button type="button" role="tab" id="tab-style" aria-controls="view-style"><span>建筑</span>语言</button>
+              <button type="button" role="tab" id="tab-scale" aria-controls="view-scale"><span>方块</span>尺度</button>
+              <button type="button" role="tab" id="tab-review" aria-controls="view-review"><span>整体</span>复验</button>
             </div>
-            <figure>
-              <a href="images/map.jpg">
+            <figure id="view-layout">
+              <div class="diagram">
                 <img
                   loading="lazy"
-                  width="2250"
-                  height="2394"
-                  src="images/map.jpg"
-                  alt="麦帆渡与双钟坡的完整俯视图，两个聚落之间保留了连续的溪流、林地与道路。"
+                  width="2560"
+                  height="1414"
+                  src="images/ferry-shore.jpg"
+                  alt="麦帆渡的岸边集市连接码头、溪对岸的住宅与田边磨坊。虚线表示空间联系。"
                 />
-              </a>
+                <img class="tracing" loading="lazy" src="images/atlas-layout.svg" alt="" />
+                <span style="left: 16%; top: 20%">住宅</span>
+                <span style="left: 20%; top: 88%">码头</span>
+                <span style="left: 62%; top: 88%">集市</span>
+                <span style="left: 86%; top: 19%">磨坊</span>
+              </div>
               <figcaption>
-                <a href="showcase-zh.html#twins">麦帆渡与双钟坡：看两座村庄如何共用一张总图 →</a>
+                <p class="tag">麦帆渡</p>
+                <h3>让日常往来决定布局</h3>
+                <p>
+                  你经常在哪些地方来回走？Agent
+                  把联系紧密的空间放在一起，顺着山坡和水岸安排道路，也为停留和远眺留出空地。
+                </p>
+                <p class="reading">从码头上岸就是集市。在这里分路，过桥回家，沿田边走就到磨坊。</p>
+                <a href="showcase-zh.html#twins">看两村总图 →</a>
+              </figcaption>
+            </figure>
+            <figure id="view-rhythm">
+              <div class="diagram">
+                <img
+                  loading="lazy"
+                  width="2880"
+                  height="1462"
+                  src="images/ridge.jpg"
+                  alt="顺着入城视线，远处是主堡，近处是门楼和连贯的低墙。"
+                />
+                <img class="tracing" loading="lazy" src="images/atlas-rhythm.svg" alt="" />
+                <span style="left: 38%; top: 11%">主堡</span>
+                <span style="left: 19%; top: 87%">门楼</span>
+                <span style="left: 85%; top: 86%">城墙</span>
+              </div>
+              <figcaption>
+                <p class="tag">山城</p>
+                <h3>让视线跟着脚步走</h3>
+                <p>
+                  Agent
+                  沿来路安排主景、转折和背景。用高低和疏密分配注意力，让每一段路都有方向，也让视线有地方停顿。
+                </p>
+                <p class="reading">远处的主堡标出城心。到了城下，低缓的城墙把目光引向门楼。</p>
+                <a href="showcase-zh.html#tower">从城里回望 →</a>
+              </figcaption>
+            </figure>
+            <figure id="view-style">
+              <div class="diagram">
+                <img
+                  loading="lazy"
+                  width="1280"
+                  height="731"
+                  src="images/bridge.jpg"
+                  alt="石桥连接两岸。两侧房屋都用深色木梁衬浅墙，高度和开间各不相同。"
+                />
+                <img class="tracing" loading="lazy" src="images/atlas-style.svg" alt="" />
+                <span style="left: 16%; top: 87%">木梁</span>
+                <span style="left: 50%; top: 87%">石桥</span>
+                <span style="left: 84%; top: 87%">浅墙</span>
+              </div>
+              <figcaption>
+                <p class="tag">麦帆渡</p>
+                <h3>风格统一，轮廓各异</h3>
+                <p>
+                  Agent
+                  为整片街区定下比例、结构和用材的共同规则，再按各栋建筑的用途分配体量与细节。以后扩建，也有了可延续的风格。
+                </p>
+                <p class="reading">
+                  溪岸两侧都用深色木梁衬浅墙。屋顶的高低和立柱的间距各有变化，石桥把两岸连在一起。
+                </p>
+                <a href="showcase-zh.html#twins">看相邻的两座村庄 →</a>
+              </figcaption>
+            </figure>
+            <figure id="view-scale">
+              <div class="cutaway">
+                <div>
+                  <img
+                    loading="lazy"
+                    width="1560"
+                    height="1320"
+                    src="images/garrison-main.webp"
+                    alt="四座角塔与中间的主厅"
+                  />
+                  <span>外观</span>
+                </div>
+                <div>
+                  <img
+                    loading="lazy"
+                    width="1560"
+                    height="1320"
+                    src="images/garrison-section.webp"
+                    alt="兵营剖面中训练场与两翼的位置"
+                  />
+                  <span>剖面</span>
+                </div>
+                <strong>占地 87 × 58 格</strong>
+              </div>
+              <figcaption>
+                <p class="tag">四塔兵营</p>
+                <h3>用方块实尺反推总图</h3>
+                <p>
+                  地形决定能用多大一片地。Agent
+                  再用方块试建，检验每处空间是否够用。两者冲突时，就调整朝向、间距，必要时重排总图。
+                </p>
+                <p class="reading">
+                  四座角塔定出营地的边界。把屋顶拿掉，就能看清主厅和两翼给露天训练场留了多少空间。
+                </p>
+                <a href="showcase-zh.html#bays">看一格怎样改变布局 →</a>
+              </figcaption>
+            </figure>
+            <figure id="view-review">
+              <div class="revision">
+                <div>
+                  <img
+                    loading="lazy"
+                    width="1900"
+                    height="1027"
+                    src="images/old-north.jpg"
+                    alt="改造前山坡上的旧村"
+                  />
+                  <span>改造前</span>
+                </div>
+                <div>
+                  <img
+                    loading="lazy"
+                    width="2250"
+                    height="1216"
+                    src="images/north.jpg"
+                    alt="改造后的双钟坡，田地与林缘依然清晰"
+                  />
+                  <span>改造后</span>
+                </div>
+                <input
+                  hidden
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  aria-label="左右拖动对比双钟坡，调整改造前画面的占比"
+                />
+              </div>
+              <figcaption>
+                <p class="tag">双钟坡</p>
+                <h3>把改动放回全景里看</h3>
+                <p>
+                  Agent
+                  从同一视角对照前后方案，再沿日常路线检查。即使单栋更漂亮，只要遮了主景、断了旧路，就该回到布局重新推敲。
+                </p>
+                <p class="reading">坡上的屋顶换了样子。对照田埂、林缘和房屋间的空地，仍能认出原先的村庄。</p>
+                <a href="showcase-zh.html#twins">看双钟坡的改造 →</a>
               </figcaption>
             </figure>
           </div>

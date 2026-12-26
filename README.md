@@ -74,15 +74,11 @@ My Bedrock test copy is open. Confirm the private host and port with me. Join on
 
 ## Why Ridge & Rill?
 
-**Plan the whole place before designing each building.** When every building competes for attention, a town loses its center. Ridge & Rill helps your agent plan around how you live, fitting buildings and open spaces to the land. It judges every revision by how well the whole place works.
+**Plan the whole place before designing each building.** Your agent lays out buildings, paths and open spaces around the way you live. Landmarks guide you, a shared style ties the streets together and a trial in blocks checks that everything fits. As you expand, your agent compares the old and new plans in the same landscape.
 
-1. **Plan around how you live.** From rooms to districts, your agent keeps frequent trips short and separates activities that clash. Slopes and waterways shape the layout. Routes, gathering places and views get space from the start.
-2. **Compose the view as you move.** A landmark gives you a bearing. A shift in height or density marks a turn. Your agent alternates focal points with quieter stretches so each destination comes into view as you approach.
-3. **Give different buildings a shared identity.** Shared proportions, structural patterns and materials give a settlement its character. Purpose and prominence guide the size and detail of each building, so new districts belong without looking identical.
-4. **Test the master plan at block scale.** The site sets an upper limit on each footprint. A full-scale trial shows how much space the structure and its occupants need. If the two clash, your agent rethinks spacing, orientation and size, even if that means redrawing the plan.
-5. **Judge each revision in context.** Your agent compares drafts from the same viewpoints and checks the routes you use. If a finer building hides a landmark or cuts off a route, it’s time to revisit the layout.
+<a href="https://harrywuxh.github.io/ridge-and-rill/?lang=en#why"><picture><source media="(max-width: 760px)" srcset="docs/images/readme/atlas-sm.jpg"><img src="docs/images/readme/atlas.jpg" width="100%" alt="Wheatsail Ferry’s market connects the dock, homes and mill. The wide plate also shows the city skyline and a barracks cutaway."></picture></a>
 
-[See how two villages share one plan →](https://harrywuxh.github.io/ridge-and-rill/showcase.html?lang=en#twins)
+At Wheatsail Ferry, the dock leads straight to the market. From there, cross the bridge home or follow the fields to the mill. [Explore all five views and compare Twinbell Hill before and after →](https://harrywuxh.github.io/ridge-and-rill/?lang=en#why)
 
 <a name="gallery"></a>
 

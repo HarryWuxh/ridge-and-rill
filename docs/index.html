@@ -27,8 +27,9 @@
         location.replace("zh.html" + location.hash);
       }
     </script>
-    <link rel="stylesheet" href="gallery.css?v=135" />
+    <link rel="stylesheet" href="gallery.css?v=136" />
     <script defer src="guide.js?v=130"></script>
+    <script defer src="atlas.js"></script>
   </head>
   <body>
     <header class="wrap">
@@ -252,67 +253,182 @@ My Bedrock test copy is open. Confirm the private host and port with me. Join on
           <p class="tag">Why Ridge &amp; Rill</p>
           <h2 id="why-title">Plan the whole place before designing each building</h2>
           <p class="desc">
-            When every building competes for attention, a town loses its center. Ridge &amp; Rill helps your agent
-            plan around how you live, fitting buildings and open spaces to the land. It judges every revision by
-            how well the whole place works.
+            Tell your agent how you want to live. Ridge &amp; Rill helps it design a place you can recognize from a
+            distance, find your way through on foot and expand over time.
           </p>
-          <div class="places">
-            <div class="words">
-              <h3>
-                <span class="seq">01</span>
-                Plan around how you live
-              </h3>
-              <p>
-                From rooms to districts, your agent keeps frequent trips short and separates activities that clash.
-                Slopes and waterways shape the layout. Routes, gathering places and views get space from the start.
-              </p>
-              <h3>
-                <span class="seq">02</span>
-                Compose the view as you move
-              </h3>
-              <p>
-                A landmark gives you a bearing. A shift in height or density marks a turn. Your agent alternates
-                focal points with quieter stretches so each destination comes into view as you approach.
-              </p>
-              <h3>
-                <span class="seq">03</span>
-                Give different buildings a shared identity
-              </h3>
-              <p>
-                Shared proportions, structural patterns and materials give a settlement its character. Purpose and
-                prominence guide the size and detail of each building, so new districts belong without looking
-                identical.
-              </p>
-              <h3>
-                <span class="seq">04</span>
-                Test the master plan at block scale
-              </h3>
-              <p>
-                The site sets an upper limit on each footprint. A full-scale trial shows how much space the
-                structure and its occupants need. If the two clash, your agent rethinks spacing, orientation and
-                size, even if that means redrawing the plan.
-              </p>
-              <h3>
-                <span class="seq">05</span>
-                Judge each revision in context
-              </h3>
-              <p>
-                Your agent compares drafts from the same viewpoints and checks the routes you use. If a finer
-                building hides a landmark or cuts off a route, it’s time to revisit the layout.
-              </p>
+          <div class="atlas">
+            <div class="atlas-tabs" hidden role="tablist" aria-labelledby="why-title">
+              <button type="button" role="tab" id="tab-layout" aria-controls="view-layout">Layout</button>
+              <button type="button" role="tab" id="tab-rhythm" aria-controls="view-rhythm">Rhythm</button>
+              <button type="button" role="tab" id="tab-style" aria-controls="view-style">Style</button>
+              <button type="button" role="tab" id="tab-scale" aria-controls="view-scale">Scale</button>
+              <button type="button" role="tab" id="tab-review" aria-controls="view-review">Review</button>
             </div>
-            <figure>
-              <a href="images/map.jpg">
+            <figure id="view-layout">
+              <div class="diagram">
                 <img
                   loading="lazy"
-                  width="2250"
-                  height="2394"
-                  src="images/map.jpg"
-                  alt="Overhead plan of Wheatsail Ferry and Twinbell Hill, with a creek, woodland and a path between the two villages."
+                  width="2560"
+                  height="1414"
+                  src="images/ferry-shore.jpg"
+                  alt="Dotted lines connect the market at Wheatsail Ferry to the dock, homes across the creek and the mill by the fields."
                 />
-              </a>
+                <img class="tracing" loading="lazy" src="images/atlas-layout.svg" alt="" />
+                <span style="left: 16%; top: 20%">Homes</span>
+                <span style="left: 20%; top: 88%">Dock</span>
+                <span style="left: 62%; top: 88%">Market</span>
+                <span style="left: 86%; top: 19%">Mill</span>
+              </div>
               <figcaption>
-                <a href="showcase.html?lang=en#twins">See how two villages share one plan →</a>
+                <p class="tag">Wheatsail Ferry</p>
+                <h3>Plan around daily life</h3>
+                <p>
+                  Which trips do you make most often? Your agent keeps those destinations close, follows slopes and
+                  shorelines, and saves room to stop and take in the view.
+                </p>
+                <p class="reading">
+                  The market sits where three routes meet. Step off the dock, cross the bridge home or head past
+                  the fields to the mill.
+                </p>
+                <a href="showcase.html?lang=en#twins">See both villages on one map →</a>
+              </figcaption>
+            </figure>
+            <figure id="view-rhythm">
+              <div class="diagram">
+                <img
+                  loading="lazy"
+                  width="2880"
+                  height="1462"
+                  src="images/ridge.jpg"
+                  alt="The keep rises behind a gatehouse set between two stretches of lower wall."
+                />
+                <img class="tracing" loading="lazy" src="images/atlas-rhythm.svg" alt="" />
+                <span style="left: 38%; top: 11%">Keep</span>
+                <span style="left: 19%; top: 87%">Gatehouse</span>
+                <span style="left: 85%; top: 86%">Wall</span>
+              </div>
+              <figcaption>
+                <p class="tag">The mountain city</p>
+                <h3>Guide the eye as you move</h3>
+                <p>
+                  Your agent gives landmarks room to stand out. Changes in height and spacing draw your eye to the
+                  next turn, with quieter stretches in between.
+                </p>
+                <p class="reading">
+                  The keep marks the heart of the city. Up close, the low walls lead your eye to the gatehouse.
+                </p>
+                <a href="showcase.html?lang=en#tower">Look back from inside the city →</a>
+              </figcaption>
+            </figure>
+            <figure id="view-style">
+              <div class="diagram">
+                <img
+                  loading="lazy"
+                  width="1280"
+                  height="731"
+                  src="images/bridge.jpg"
+                  alt="A stone bridge links the two banks, where timber frames and pale walls repeat across houses of different sizes."
+                />
+                <img class="tracing" loading="lazy" src="images/atlas-style.svg" alt="" />
+                <span style="left: 16%; top: 87%">Timber</span>
+                <span style="left: 50%; top: 87%">Stone</span>
+                <span style="left: 84%; top: 87%">Infill</span>
+              </div>
+              <figcaption>
+                <p class="tag">Wheatsail Ferry</p>
+                <h3>One style, many silhouettes</h3>
+                <p>
+                  Your agent sets shared rules for proportion, structure and materials. Each building takes its
+                  shape from its purpose, so the town can grow without repeating itself.
+                </p>
+                <p class="reading">
+                  Dark beams frame pale walls on both banks of the creek. The rooflines and spacing of the posts
+                  vary from house to house.
+                </p>
+                <a href="showcase.html?lang=en#twins">Explore two neighboring villages →</a>
+              </figcaption>
+            </figure>
+            <figure id="view-scale">
+              <div class="cutaway">
+                <div>
+                  <img
+                    loading="lazy"
+                    width="1560"
+                    height="1320"
+                    src="images/garrison-main.webp"
+                    alt="Four corner towers and a central hall."
+                  />
+                  <span>Exterior</span>
+                </div>
+                <div>
+                  <img
+                    loading="lazy"
+                    width="1560"
+                    height="1320"
+                    src="images/garrison-section.webp"
+                    alt="A cutaway shows the yard between the wings."
+                  />
+                  <span>Cutaway</span>
+                </div>
+                <strong>87 × 58 blocks</strong>
+              </div>
+              <figcaption>
+                <p class="tag">Four-tower barracks</p>
+                <h3>Test the plan in blocks</h3>
+                <p>
+                  The land sets a limit on space. A full-scale trial shows what each activity really needs. If the
+                  two clash, your agent adjusts the spacing, turns buildings or redraws the plan.
+                </p>
+                <p class="reading">
+                  Four towers define the corners. The cutaway shows how the hall and wings leave an open yard for
+                  training.
+                </p>
+                <a href="showcase.html?lang=en#bays">See what one block changes →</a>
+              </figcaption>
+            </figure>
+            <figure id="view-review">
+              <div class="revision">
+                <div>
+                  <img
+                    loading="lazy"
+                    width="1900"
+                    height="1027"
+                    src="images/old-north.jpg"
+                    alt="The original hillside village."
+                  />
+                  <span>Before</span>
+                </div>
+                <div>
+                  <img
+                    loading="lazy"
+                    width="2250"
+                    height="1216"
+                    src="images/north.jpg"
+                    alt="Twinbell Hill after the redesign, with fields and woodland still visible."
+                  />
+                  <span>After</span>
+                </div>
+                <input
+                  hidden
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  aria-label="Compare Twinbell Hill: percentage of the original view shown"
+                />
+              </div>
+              <figcaption>
+                <p class="tag">Twinbell Hill</p>
+                <h3>See each change in context</h3>
+                <p>
+                  Your agent compares the same views and checks the routes you use. Even a beautiful addition calls
+                  for a new layout if it hides a landmark or cuts off a path.
+                </p>
+                <p class="reading">
+                  The roofs have changed. Trace the field edges, tree line and gaps between homes to see the old
+                  village in the new one.
+                </p>
+                <a href="showcase.html?lang=en#twins">Explore the hillside redesign →</a>
               </figcaption>
             </figure>
           </div>
