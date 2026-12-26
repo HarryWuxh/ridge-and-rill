@@ -1,0 +1,66 @@
+:root {
+  color-scheme: dark;
+  --paper: #faf8ef;
+  --ink: #101715;
+  --accent: #f4ba7f;
+  --muted: #b1c1b8;
+  --gutter: 5%;
+}
+* {box-sizing:border-box; letter-spacing:0}
+body {margin:0; font: 16px/1.6 system-ui, sans-serif; color:var(--paper); background:var(--ink)}
+h1,h2,p,figure {margin:0}
+h1,h2 {font:normal 36px/1.18 Georgia, "Songti SC", serif; text-wrap:balance}
+h2 {font-size:50px}
+h1 i, b {color:var(--accent)}
+h1 span,h2 span {font-size:17px; color:var(--muted)}
+h1 span {margin-left:12px}
+h2 span {display:block; margin-top:14px; font-size:21px}
+header,nav,figcaption {display:flex; align-items:center; flex-wrap:wrap}
+header {justify-content:space-between; padding:20px var(--gutter); gap:16px}
+nav {gap:10px 26px; font-size:15px}
+a {color:inherit; text-underline-offset:5px; text-decoration-color:#70827b}
+header a {text-decoration:none}
+a:hover,a:focus-visible {color:var(--accent); text-decoration:underline}
+figure a {display:block; cursor:zoom-in}
+img {width:100%; height:auto; display:block}
+figcaption {gap:6px 14px; font-size:16px; padding:15px 0 0}
+figcaption b {font:14px ui-monospace, monospace}
+figcaption span,small,p[lang] {color:var(--muted)}
+figcaption span,small {font-size:14px}
+small {margin-left:auto}
+.cover figcaption {padding:16px var(--gutter); border-bottom:1px solid #42524c}
+section,aside,footer {max-width:1620px; margin:auto; padding:0 var(--gutter)}
+.intro {display:grid; grid-template-columns: 45fr 55fr; column-gap:30px; align-items:start; padding:70px 0 44px}
+.intro p {max-width:65ch; font-size:18px}
+.intro p[lang] {font-size:16px; margin-top:12px}
+.pair {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px}
+.pair img {aspect-ratio:1.75; object-fit:cover}
+section>figure,.pair {margin-bottom:40px}
+section + section,footer {border-top:1px solid #42524c}
+aside {padding-block:54px; text-align:center}
+aside p {max-width:63ch; margin:22px auto}
+aside nav {justify-content:center; color:var(--accent)}
+footer {padding-block:30px; font-size:14px; color:var(--muted)}
+footer a {display:inline-block; margin-top:10px}
+@media (max-width: 880px) {
+  h1 {font-size:31px}
+  h2 {font-size:36px}
+  header {padding-block:16px}
+  nav {font-size:14px; gap:8px 16px}
+  .intro {display:block; padding:36px 0 24px}
+  .intro p {font-size:16px}
+  h2 span {margin:8px 0 18px; font-size:19px}
+  .pair {display:block; margin-bottom:0}
+  .pair img {aspect-ratio:auto}
+  .pair figure, section>figure {margin-bottom:25px}
+  figcaption {font-size:14px; gap:4px 10px; padding-top:10px}
+  aside {padding-block:32px}
+}
+@media (max-width: 580px) {
+  h1 {font-size:27px}
+  h1 span {font-size:15px; margin-left:6px}
+  nav {font-size:13px; gap:8px 12px}
+  small {margin-left:0; flex-basis:100%}
+  h2 {font-size:32px}
+  .cover figcaption {padding-block:10px}
+}

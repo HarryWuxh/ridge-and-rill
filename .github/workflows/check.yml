@@ -1,0 +1,24 @@
+name: Offline checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  portable:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Verify the distribution
+        run: |
+          cmp LICENSE minecraft-build/LICENSE
+          cmp docs/island-home.html minecraft-build/assets/island-home.html
+          python3 -I -S -B minecraft-build/scripts/bundle.py verify
+          python3 -I -S -B minecraft-build/scripts/build.py check
+      - name: Exercise the layout kit and simulated Bedrock runtime
+        run: python3 -B minecraft-build/scripts/harness.py --core --runtime
+      - name: Export a rotated market outside the checkout
+        run: |
+          python3 -I -S -B minecraft-build/scripts/layers.py market --turn 90 --out "$RUNNER_TEMP/market.html"
+          test -s "$RUNNER_TEMP/market.html"

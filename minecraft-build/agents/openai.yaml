@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft 建筑与巡检"
+  short_description: "规划生存基地、街区与山路，用方块图鉴试排、验收和修复"
+  default_prompt: "使用 $minecraft-build 从我的用途、地形和动线出发，挑选或新建合适的样段，给出离线方案、搭法与验收结果，不要连接游戏。"

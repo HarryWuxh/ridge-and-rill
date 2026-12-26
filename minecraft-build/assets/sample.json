@@ -1,0 +1,12 @@
+{
+  "id": "bench",
+  "cells": [
+    [-1,0,0,"spruce_stairs [\"weirdo_direction\"=0,\"upside_down_bit\"=false]"],
+    [-1,0,1,"spruce_stairs [\"weirdo_direction\"=0,\"upside_down_bit\"=false]"],
+    [-1,0,2,"spruce_stairs [\"weirdo_direction\"=0,\"upside_down_bit\"=false]"],
+    [-1,0,-1,"polished_andesite_slab [\"minecraft:vertical_half\"=\"bottom\"]"],
+    [-1,0,3,"polished_andesite_slab [\"minecraft:vertical_half\"=\"bottom\"]"],
+    [-1,-1,-1,-2],[-1,-1,0,-2],[-1,-1,1,-2],[-1,-1,2,-2],[-1,-1,3,-2],
+    [-1,1,0,-1],[-1,1,1,-1],[-1,1,2,-1]
+  ]
+}

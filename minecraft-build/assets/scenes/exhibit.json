@@ -1,0 +1,62 @@
+{
+  "palette": "metro",
+  "parts": [
+    {
+      "key": "court",
+      "part": "rosette",
+      "at": [
+        -4,
+        0,
+        -4
+      ]
+    },
+    {
+      "key": "hall",
+      "part": "pavilion",
+      "join": [
+        "court.south",
+        "front"
+      ]
+    },
+    {
+      "key": "dock",
+      "part": "pier",
+      "join": [
+        "hall.back",
+        "shore"
+      ]
+    }
+  ],
+  "ground": [
+    [
+      -4,
+      -1,
+      -4,
+      4,
+      -1,
+      4
+    ],
+    [
+      -5,
+      -1,
+      5,
+      5,
+      -1,
+      13
+    ],
+    [
+      -2,
+      -5,
+      15,
+      2,
+      -5,
+      21
+    ]
+  ],
+  "routes": [
+    [
+      "court.north",
+      "dock.end"
+    ]
+  ]
+}

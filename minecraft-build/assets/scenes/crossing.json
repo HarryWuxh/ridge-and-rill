@@ -1,0 +1,105 @@
+{
+  "palette": "coastal",
+  "bounds": [
+    -1,
+    -1,
+    -1,
+    31,
+    16,
+    17
+  ],
+  "parts": [
+    {
+      "key": "bank",
+      "part": "ramp",
+      "at": [
+        0,
+        4,
+        0
+      ]
+    },
+    {
+      "key": "turn",
+      "part": "bend",
+      "join": [
+        "bank.high",
+        "in"
+      ]
+    },
+    {
+      "key": "span",
+      "part": "viaduct",
+      "join": [
+        "turn.out",
+        "west"
+      ]
+    },
+    {
+      "key": "walk",
+      "part": "promenade",
+      "turn": 270,
+      "join": [
+        "span.east",
+        "in"
+      ]
+    }
+  ],
+  "ground": [
+    [
+      0,
+      3,
+      0,
+      4,
+      3,
+      8
+    ],
+    [
+      0,
+      6,
+      9,
+      4,
+      6,
+      13
+    ],
+    [
+      5,
+      -1,
+      9,
+      6,
+      -1,
+      13
+    ],
+    [
+      18,
+      -1,
+      9,
+      19,
+      -1,
+      13
+    ],
+    [
+      20,
+      6,
+      10,
+      30,
+      6,
+      15
+    ]
+  ],
+  "keep": [
+    [
+      7,
+      0,
+      7,
+      17,
+      0,
+      7
+    ]
+  ],
+  "routes": [
+    [
+      "bank.low",
+      "walk.out"
+    ]
+  ]
+}

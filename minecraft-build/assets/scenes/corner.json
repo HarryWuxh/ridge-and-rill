@@ -1,0 +1,61 @@
+{
+  "palette": "highland",
+  "parts": [
+    {
+      "key": "west",
+      "part": "screen",
+      "at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "key": "corner",
+      "part": "watch",
+      "join": [
+        "west.loE",
+        "loW"
+      ]
+    },
+    {
+      "key": "south",
+      "part": "screen",
+      "turn": 90,
+      "join": [
+        "corner.loS",
+        "loW"
+      ]
+    }
+  ],
+  "routes": [
+    [
+      "west.hiW",
+      "south.hiE"
+    ],
+    [
+      "west.loW",
+      "south.loE"
+    ]
+  ],
+  "ground": [
+    [
+      0,
+      -1,
+      0,
+      17,
+      -1,
+      17
+    ]
+  ],
+  "links": [
+    [
+      "west.hiE",
+      "corner.hiW"
+    ],
+    [
+      "corner.hiS",
+      "south.hiW"
+    ]
+  ]
+}

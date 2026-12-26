@@ -1,0 +1,2776 @@
+[
+  {
+    "id": "citadel",
+    "title": "低翼主堡与采光塔",
+    "kind": "建筑",
+    "ref": "hall",
+    "note": "双层单梯、库房、内院、炉台、寝间与书厅。正门接前庭，楼上两处接桥。先核对地库标高。",
+    "size": [
+      51,
+      74,
+      45
+    ],
+    "anchor": [
+      49,
+      10,
+      34
+    ],
+    "view": [
+      56,
+      21
+    ],
+    "blocks": 25218,
+    "states": 123,
+    "lights": 8,
+    "clear": 44234,
+    "bearing": 1903,
+    "sha256": "1cf1f8d4d32c9d1b486aafb1cd6944ae25ca7e60e8e98c5eff7fe1dac7b3bf0e",
+    "ports": [
+      {
+        "name": "court",
+        "point": [
+          49,
+          10,
+          34
+        ],
+        "outward": "east",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "north",
+        "point": [
+          23,
+          24,
+          0
+        ],
+        "outward": "north",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "upper",
+        "point": [
+          49,
+          24,
+          5
+        ],
+        "outward": "east",
+        "state": "polished_andesite"
+      },
+      {
+        "name": "garden",
+        "point": [
+          25,
+          10,
+          42
+        ],
+        "outward": "south",
+        "state": "stone_bricks"
+      }
+    ]
+  },
+  {
+    "id": "cathedral",
+    "title": "双廊高堂",
+    "kind": "建筑",
+    "ref": "vault",
+    "note": "保留侧廊、双侧飞扶壁、礼拜席、彩窗与钟楼。正门之外另接台阶。",
+    "size": [
+      29,
+      66,
+      55
+    ],
+    "anchor": [
+      14,
+      0,
+      50
+    ],
+    "view": [
+      37,
+      16
+    ],
+    "blocks": 15712,
+    "states": 106,
+    "lights": 37,
+    "clear": 22746,
+    "bearing": 1237,
+    "sha256": "823cc9c85583e853876127aa9863d5a29046fa2ced41d9974c0009132997c9f1",
+    "ports": [
+      {
+        "name": "portal",
+        "point": [
+          14,
+          0,
+          52
+        ],
+        "outward": "south",
+        "state": "polished_andesite"
+      }
+    ]
+  },
+  {
+    "id": "garrison",
+    "title": "四塔兵营",
+    "kind": "建筑",
+    "ref": "barracks",
+    "note": "主厅与四座角塔围合操场。东西翼地板高差保留，露天训练场保留草坪，按新址补支承。",
+    "size": [
+      87,
+      69,
+      58
+    ],
+    "anchor": [
+      43,
+      3,
+      53
+    ],
+    "view": [
+      22,
+      18
+    ],
+    "blocks": 47376,
+    "states": 114,
+    "lights": 75,
+    "clear": 81720,
+    "bearing": 4127,
+    "sha256": "bf7c2bf719196649418e6a4c0421adf86e74246985343e25ad8629025e472f31",
+    "ports": [
+      {
+        "name": "portal",
+        "point": [
+          43,
+          3,
+          57
+        ],
+        "outward": "south",
+        "state": "polished_andesite"
+      }
+    ]
+  },
+  {
+    "id": "inn",
+    "title": "双山墙旅馆",
+    "kind": "建筑",
+    "ref": "inn",
+    "note": "迎客窗廊、长桌、柜台、客房和折返梯一起迁移。保留嵌入花槽，门外通道另接。",
+    "size": [
+      53,
+      49,
+      38
+    ],
+    "anchor": [
+      10,
+      0,
+      7
+    ],
+    "view": [
+      -160,
+      18
+    ],
+    "blocks": 17413,
+    "states": 118,
+    "lights": 70,
+    "clear": 28182,
+    "bearing": 1231,
+    "sha256": "6e530336cd14755958ff1c775b070fdc00613cee55412095b68a5b228d3a3cdd",
+    "ports": [
+      {
+        "name": "porch",
+        "point": [
+          10,
+          0,
+          3
+        ],
+        "outward": "north",
+        "state": "stone_brick_stairs [\"weirdo_direction\"=2,\"upside_down_bit\"=false]"
+      }
+    ]
+  },
+  {
+    "id": "gatehouse",
+    "title": "三联窗城门楼",
+    "kind": "建筑",
+    "ref": "wall",
+    "note": "车马门洞、两翼塔身与上层长厅。两端为接墙断面，不是独立封头。",
+    "size": [
+      59,
+      54,
+      20
+    ],
+    "anchor": [
+      29,
+      0,
+      9
+    ],
+    "view": [
+      24,
+      17
+    ],
+    "blocks": 16594,
+    "states": 101,
+    "lights": 22,
+    "clear": 15462,
+    "bearing": 833,
+    "sha256": "2e885e4d23f38612cbf3af186e2d323f7ff24f7c33f11437032d44db9f3949ad",
+    "ports": [
+      {
+        "name": "west-wall",
+        "point": [
+          0,
+          18,
+          9
+        ],
+        "outward": "west",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "east-wall",
+        "point": [
+          58,
+          18,
+          9
+        ],
+        "outward": "east",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "passage",
+        "point": [
+          29,
+          0,
+          9
+        ],
+        "outward": "south",
+        "state": "polished_andesite"
+      }
+    ]
+  },
+  {
+    "id": "spire",
+    "title": "八角白石高塔",
+    "kind": "建筑",
+    "ref": "tower",
+    "note": "塔身、内部楼梯、敞廊及角尖塔。两侧留接墙口，塔脚以下按新址做山基。",
+    "size": [
+      19,
+      75,
+      19
+    ],
+    "anchor": [
+      8,
+      0,
+      8
+    ],
+    "view": [
+      41,
+      13
+    ],
+    "blocks": 7099,
+    "states": 45,
+    "lights": 5,
+    "clear": 8654,
+    "bearing": 287,
+    "sha256": "7500e5a6a9b540844a16db726142b49e65407bea2235f43bc1c3e5f5e4e1a6e5",
+    "ports": [
+      {
+        "name": "steps",
+        "point": [
+          3,
+          0,
+          1
+        ],
+        "outward": "north",
+        "state": "polished_andesite"
+      }
+    ]
+  },
+  {
+    "id": "watch",
+    "title": "石廊坡顶箭塔",
+    "kind": "建筑",
+    "ref": "watch",
+    "note": "石柱承木檐，保留塔内双层巡道及登楼梯。与平墙成对取用，沿接口向相邻格拼接。",
+    "size": [
+      19,
+      49,
+      19
+    ],
+    "anchor": [
+      9,
+      0,
+      9
+    ],
+    "view": [
+      -139,
+      18
+    ],
+    "blocks": 4869,
+    "states": 78,
+    "lights": 8,
+    "clear": 4489,
+    "bearing": 296,
+    "sha256": "f66df01efa4b7a3c4421a45737a9a71c0b77f92c34d87d3cbfdba2bd63ec0b7b",
+    "ports": [
+      {
+        "name": "left-low",
+        "point": [
+          0,
+          2,
+          9
+        ],
+        "outward": "west",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "left-high",
+        "point": [
+          0,
+          15,
+          9
+        ],
+        "outward": "west",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "right-low",
+        "point": [
+          18,
+          2,
+          8
+        ],
+        "outward": "east",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "right-high",
+        "point": [
+          18,
+          15,
+          7
+        ],
+        "outward": "east",
+        "state": "stone_bricks"
+      }
+    ]
+  },
+  {
+    "id": "twin",
+    "title": "双塔桥门",
+    "kind": "建筑",
+    "ref": "tower",
+    "note": "保留连廊、拱门、厚墙内梯及两座塔顶。以门洞中轴接桥。",
+    "size": [
+      16,
+      43,
+      37
+    ],
+    "anchor": [
+      7,
+      0,
+      18
+    ],
+    "view": [
+      62,
+      17
+    ],
+    "blocks": 9270,
+    "states": 60,
+    "lights": 21,
+    "clear": 11228,
+    "bearing": 400,
+    "sha256": "4a1612ba68691c5ab6d40ca5eb0676b785bf58a2ae55f235b136dbab51b8aa7d",
+    "ports": [
+      {
+        "name": "square",
+        "point": [
+          0,
+          0,
+          18
+        ],
+        "outward": "west",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "bridge",
+        "point": [
+          15,
+          5,
+          18
+        ],
+        "outward": "east",
+        "state": "stone_bricks"
+      }
+    ]
+  },
+  {
+    "id": "stable",
+    "title": "长檐马厩",
+    "kind": "建筑",
+    "ref": "stable",
+    "note": "保留柱架、槽位、草料和整片屋架，围场与引道不随附。",
+    "size": [
+      19,
+      12,
+      15
+    ],
+    "anchor": [
+      9,
+      0,
+      7
+    ],
+    "view": [
+      37,
+      24
+    ],
+    "blocks": 1180,
+    "states": 24,
+    "lights": 1,
+    "clear": 848,
+    "bearing": 217,
+    "sha256": "971763372adbab9f7520fec69a14e388f13fc5152909d5349705d1541cee4d72",
+    "ports": [
+      {
+        "name": "yard",
+        "point": [
+          9,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "spruce_planks"
+      }
+    ]
+  },
+  {
+    "id": "townhouse",
+    "title": "木构街屋",
+    "kind": "建筑",
+    "ref": "living",
+    "note": "双坡屋面与临街立面。门槛外接市街，避免挤占檐下宽度。",
+    "size": [
+      15,
+      19,
+      15
+    ],
+    "anchor": [
+      7,
+      0,
+      7
+    ],
+    "view": [
+      -49,
+      24
+    ],
+    "blocks": 1208,
+    "states": 19,
+    "lights": 2,
+    "clear": 1602,
+    "bearing": 188,
+    "sha256": "3b79791cf2de8c1a6aa6e48a19f6ec588795d45a43b33f4bfac05597333fb14e",
+    "ports": []
+  },
+  {
+    "id": "lodge",
+    "title": "挑檐湖居",
+    "kind": "建筑",
+    "ref": "living",
+    "note": "带老虎窗、外挑木檐与石边烟囱。山坡及岸线不带入。",
+    "size": [
+      13,
+      18,
+      13
+    ],
+    "anchor": [
+      6,
+      0,
+      6
+    ],
+    "view": [
+      153,
+      24
+    ],
+    "blocks": 982,
+    "states": 26,
+    "lights": 0,
+    "clear": 958,
+    "bearing": 134,
+    "sha256": "e07e10a91aa4b8a596e68aeb49bad7f4ed4a12af77b801797fe02dd2e9eb2bb1",
+    "ports": []
+  },
+  {
+    "id": "cottage",
+    "title": "浅墙渔舍",
+    "kind": "建筑",
+    "ref": "living",
+    "note": "窄面山墙与门廊。给门前留出步道，不包含果园与岸坡。",
+    "size": [
+      12,
+      15,
+      13
+    ],
+    "anchor": [
+      5,
+      0,
+      6
+    ],
+    "view": [
+      31,
+      23
+    ],
+    "blocks": 742,
+    "states": 23,
+    "lights": 0,
+    "clear": 573,
+    "bearing": 106,
+    "sha256": "7c89a69ba3d124c48666a6cbdd656eb8f9708af7d592ca83d537aae51783c77d",
+    "ports": []
+  },
+  {
+    "id": "span",
+    "title": "双跨石拱长桥",
+    "kind": "构筑",
+    "ref": "bridge",
+    "note": "两岸与中墩三处须复核承台高程。拱下留空，不向下整面填石。",
+    "size": [
+      34,
+      31,
+      15
+    ],
+    "anchor": [
+      16,
+      0,
+      7
+    ],
+    "view": [
+      8,
+      13
+    ],
+    "blocks": 2472,
+    "states": 22,
+    "lights": 10,
+    "clear": 8851,
+    "bearing": 189,
+    "sha256": "d0510ef5355c4bad5aedf3b3100bd048f31cab1958f7ee31a053964254960412",
+    "ports": [
+      {
+        "name": "higher",
+        "point": [
+          0,
+          16,
+          7
+        ],
+        "outward": "west",
+        "state": "stone_brick_stairs [\"weirdo_direction\"=0,\"upside_down_bit\"=false]"
+      },
+      {
+        "name": "lower",
+        "point": [
+          33,
+          13,
+          7
+        ],
+        "outward": "east",
+        "state": "stone_brick_stairs [\"weirdo_direction\"=1,\"upside_down_bit\"=false]"
+      }
+    ]
+  },
+  {
+    "id": "bracket",
+    "title": "三肋双券托台",
+    "kind": "构筑",
+    "ref": "support",
+    "note": "保留三道出挑石肋与两孔横券。背后两排及肋脚须咬入新山体。",
+    "size": [
+      12,
+      12,
+      10
+    ],
+    "anchor": [
+      5,
+      0,
+      4
+    ],
+    "view": [
+      29,
+      10
+    ],
+    "blocks": 734,
+    "states": 7,
+    "lights": 0,
+    "clear": 680,
+    "bearing": 16,
+    "sha256": "34cbf6636aed88b7c6cf2435d0a136ddc7c71c179f3909a412b7770db0ca633f",
+    "ports": []
+  },
+  {
+    "id": "soffit",
+    "title": "浅弧回券",
+    "kind": "构筑",
+    "ref": "arch",
+    "note": "倒台阶起拱、上半砖接平拱顶。左右券脚另配承台。",
+    "size": [
+      13,
+      7,
+      4
+    ],
+    "anchor": [
+      6,
+      0,
+      1
+    ],
+    "view": [
+      14,
+      8
+    ],
+    "blocks": 236,
+    "states": 9,
+    "lights": 0,
+    "clear": 128,
+    "bearing": 8,
+    "sha256": "fd04b5cd96f6e0b0d3c0dcd0084ae6e30ab2025a0c5ad0f3036898e372458b48",
+    "ports": []
+  },
+  {
+    "id": "curtain",
+    "title": "带折台的双层窗廊墙",
+    "kind": "构筑",
+    "ref": "wall",
+    "note": "中段出挑，南端比北端高四格。上下层要同时对齐，南端可接露天巡台。",
+    "size": [
+      14,
+      22,
+      26
+    ],
+    "anchor": [
+      6,
+      0,
+      12
+    ],
+    "view": [
+      -116,
+      20
+    ],
+    "blocks": 2679,
+    "states": 23,
+    "lights": 4,
+    "clear": 1626,
+    "bearing": 252,
+    "sha256": "030d8076f8c58cff182ff7b0291e4d344e9c563c0c136fb5d357806c4b358567",
+    "ports": [
+      {
+        "name": "low-n",
+        "point": [
+          8,
+          1,
+          0
+        ],
+        "outward": "north",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "low-s",
+        "point": [
+          8,
+          5,
+          25
+        ],
+        "outward": "south",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "high-n",
+        "point": [
+          8,
+          14,
+          0
+        ],
+        "outward": "north",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "high-s",
+        "point": [
+          8,
+          18,
+          25
+        ],
+        "outward": "south",
+        "state": "stone_bricks"
+      }
+    ]
+  },
+  {
+    "id": "tree",
+    "title": "银冠古树与沉水树座",
+    "kind": "景观",
+    "ref": "tree",
+    "note": "树冠、浅色分枝、吊灯和树池整体保留。池壁接缝及水位另做验证。",
+    "size": [
+      23,
+      35,
+      43
+    ],
+    "anchor": [
+      12,
+      2,
+      21
+    ],
+    "view": [
+      65,
+      19
+    ],
+    "blocks": 4239,
+    "states": 33,
+    "lights": 4,
+    "clear": 891,
+    "bearing": 192,
+    "sha256": "365d776b4bf0908684c841e495ae7c9089333437cfbd30fef6e860a3d4ad4c3b",
+    "ports": []
+  },
+  {
+    "id": "cascade",
+    "title": "阶座高喷泉",
+    "kind": "景观",
+    "ref": "water",
+    "note": "保留中心出水与跌水造型。水为设计帧，不代表放置后流态。",
+    "size": [
+      17,
+      18,
+      17
+    ],
+    "anchor": [
+      8,
+      0,
+      8
+    ],
+    "view": [
+      34,
+      29
+    ],
+    "blocks": 774,
+    "states": 18,
+    "lights": 2,
+    "clear": 288,
+    "bearing": 241,
+    "sha256": "5d6b3d18935eaf074ff3978d11811603806f7447cc761ddb4fd0e6e0a1498730",
+    "ports": []
+  },
+  {
+    "id": "rill",
+    "title": "四向小喷泉",
+    "kind": "景观",
+    "ref": "water",
+    "note": "单独保留池底、四向跌水与收边，复用前封池试水。",
+    "size": [
+      11,
+      7,
+      11
+    ],
+    "anchor": [
+      5,
+      0,
+      5
+    ],
+    "view": [
+      32,
+      30
+    ],
+    "blocks": 211,
+    "states": 7,
+    "lights": 0,
+    "clear": 20,
+    "bearing": 97,
+    "sha256": "ce48ddb31641ad948f3682c1673517567970ebfb3f3c15a6207fd2f174f1bf59",
+    "ports": []
+  },
+  {
+    "id": "pier",
+    "title": "丁字木码头",
+    "kind": "构筑",
+    "ref": "route",
+    "note": "保留木平台和桩头。下桩深度由新水深决定，不含湖水。",
+    "size": [
+      20,
+      12,
+      11
+    ],
+    "anchor": [
+      9,
+      0,
+      5
+    ],
+    "view": [
+      54,
+      26
+    ],
+    "blocks": 213,
+    "states": 6,
+    "lights": 0,
+    "clear": 13,
+    "bearing": 10,
+    "sha256": "e354ec2cc6e2cfbadfe4a20efde05bcf39d8fc07adbb5507385d0fafa4c42a81",
+    "ports": [
+      {
+        "name": "shore",
+        "point": [
+          0,
+          5,
+          5
+        ],
+        "outward": "west",
+        "state": "spruce_planks"
+      }
+    ]
+  },
+  {
+    "id": "inlay",
+    "title": "铜石菱花地坪",
+    "kind": "景观",
+    "ref": "court",
+    "note": "原铺装整片取用，中心露铜与外围石材全部同标高。",
+    "size": [
+      9,
+      1,
+      7
+    ],
+    "anchor": [
+      4,
+      0,
+      3
+    ],
+    "view": [
+      0,
+      90
+    ],
+    "blocks": 63,
+    "states": 5,
+    "lights": 0,
+    "clear": 0,
+    "bearing": 63,
+    "sha256": "74aaa101901bc915ce9a1c4386149ff6cc22561a7db6f63e91863a6d75237145",
+    "ports": []
+  },
+  {
+    "id": "buttress",
+    "title": "飞扶壁与侧廊彩窗",
+    "kind": "构件",
+    "ref": "vault",
+    "note": "侧廊横断样段。内侧接高墙，外侧独立墩脚；保留券下负空间。",
+    "size": [
+      9,
+      27,
+      9
+    ],
+    "anchor": [
+      4,
+      0,
+      4
+    ],
+    "view": [
+      21,
+      15
+    ],
+    "blocks": 689,
+    "states": 52,
+    "lights": 1,
+    "clear": 884,
+    "bearing": 73,
+    "sha256": "4cdd13260dec9821962464fe1955b5532af747a9397cb6d966e9e22195994a38",
+    "ports": []
+  },
+  {
+    "id": "bay",
+    "title": "旅馆迎客山墙",
+    "kind": "构件",
+    "ref": "inn",
+    "note": "原旅馆临街进深截面，含窗盒、层间木带与屋檐；背后接室内。",
+    "size": [
+      21,
+      41,
+      10
+    ],
+    "anchor": [
+      10,
+      0,
+      4
+    ],
+    "view": [
+      -163,
+      15
+    ],
+    "blocks": 2150,
+    "states": 68,
+    "lights": 7,
+    "clear": 3300,
+    "bearing": 122,
+    "sha256": "ea98db3a44907ce57971edbc6a99fd52e0ffeffd56743f53d7b0fcea4d5f9754",
+    "ports": []
+  },
+  {
+    "id": "arcade",
+    "title": "军厅旗帜门券",
+    "kind": "构件",
+    "ref": "arch",
+    "note": "主券与两侧小券一组，门内留空，门楣上接二层。",
+    "size": [
+      25,
+      14,
+      4
+    ],
+    "anchor": [
+      12,
+      0,
+      1
+    ],
+    "view": [
+      15,
+      12
+    ],
+    "blocks": 493,
+    "states": 26,
+    "lights": 1,
+    "clear": 905,
+    "bearing": 95,
+    "sha256": "568b8f5a61edb7dbc7e53a29db5137f39143620cc3644fca417b3fcabafeb149",
+    "ports": []
+  },
+  {
+    "id": "crown",
+    "title": "白塔上层敞廊与尖顶",
+    "kind": "构件",
+    "ref": "tower",
+    "note": "独立截出敞廊、挑角与八角收顶。楼梯孔需与下层对应。",
+    "size": [
+      15,
+      25,
+      15
+    ],
+    "anchor": [
+      7,
+      0,
+      7
+    ],
+    "view": [
+      31,
+      18
+    ],
+    "blocks": 1536,
+    "states": 24,
+    "lights": 0,
+    "clear": 1163,
+    "bearing": 219,
+    "sha256": "a723852a58b10bf382d0b1abcd30530adc79b2cfaaf0f0bfc9973f2e96ad3909",
+    "ports": []
+  },
+  {
+    "id": "stacks",
+    "title": "两层书廊与登廊梯",
+    "kind": "室内",
+    "ref": "books",
+    "note": "书架、夹廊、木柱托座和登廊梯一并保留。背面接内隔墙。",
+    "size": [
+      16,
+      11,
+      4
+    ],
+    "anchor": [
+      7,
+      0,
+      1
+    ],
+    "view": [
+      154,
+      25
+    ],
+    "blocks": 284,
+    "states": 14,
+    "lights": 0,
+    "clear": 420,
+    "bearing": 64,
+    "sha256": "344fdc572efc0851145ca4fb833e73730b04fc9e4d186e4433c5a2528db7a648",
+    "ports": [
+      {
+        "name": "step",
+        "point": [
+          15,
+          1,
+          1
+        ],
+        "outward": "east",
+        "state": "spruce_stairs [\"weirdo_direction\"=1,\"upside_down_bit\"=false]"
+      }
+    ]
+  },
+  {
+    "id": "council",
+    "title": "对坐会客席",
+    "kind": "室内",
+    "ref": "hall",
+    "note": "双侧高背椅、地毯、嵌桌与烛台，四周保留服务通道。",
+    "size": [
+      9,
+      4,
+      6
+    ],
+    "anchor": [
+      4,
+      0,
+      2
+    ],
+    "view": [
+      36,
+      37
+    ],
+    "blocks": 118,
+    "states": 19,
+    "lights": 0,
+    "clear": 98,
+    "bearing": 54,
+    "sha256": "6158facf31388244e9f8cf7eed3381417b3f30083170cdb3c26776886b2da83d",
+    "ports": []
+  },
+  {
+    "id": "chandelier",
+    "title": "双链吊梁灯",
+    "kind": "室内",
+    "ref": "hall",
+    "note": "顶端两条链必须接到实梁。链长可调，不在灯底加柱。",
+    "size": [
+      7,
+      7,
+      3
+    ],
+    "anchor": [
+      3,
+      0,
+      1
+    ],
+    "view": [
+      33,
+      16
+    ],
+    "blocks": 31,
+    "states": 6,
+    "lights": 0,
+    "clear": 116,
+    "bearing": 0,
+    "sha256": "455a00da1e68c8e0986632de6847b6ad30176f3c59035f9e25373be6f16f6f93",
+    "ports": []
+  },
+  {
+    "id": "bedchamber",
+    "title": "寝间与双人床",
+    "kind": "室内",
+    "ref": "living",
+    "note": "保留寝具两半、床头灯、衣柜、书案和地毯；取下上盖展示布局。",
+    "size": [
+      7,
+      4,
+      13
+    ],
+    "anchor": [
+      3,
+      0,
+      6
+    ],
+    "view": [
+      -58,
+      49
+    ],
+    "blocks": 141,
+    "states": 18,
+    "lights": 0,
+    "clear": 223,
+    "bearing": 91,
+    "sha256": "9b5534742f910a6cb67c91c797ee3669e5d88959c3ae98723df3edc47d7bc99b",
+    "ports": []
+  },
+  {
+    "id": "reception",
+    "title": "旅馆接待柜与背架",
+    "kind": "室内",
+    "ref": "inn",
+    "note": "登记台、木桶与后架整组，留出柜后工作带；不含容器内容。",
+    "size": [
+      6,
+      7,
+      4
+    ],
+    "anchor": [
+      2,
+      0,
+      1
+    ],
+    "view": [
+      157,
+      27
+    ],
+    "blocks": 82,
+    "states": 14,
+    "lights": 0,
+    "clear": 86,
+    "bearing": 24,
+    "sha256": "fb1ac317c49fe9cb7bd77e214312f65ecee7a0fe94f101bde20aba291c5afe53",
+    "ports": []
+  },
+  {
+    "id": "table",
+    "title": "烛台长桌",
+    "kind": "室内",
+    "ref": "inn",
+    "note": "两侧对座、交替桌旗和嵌地边带。按真实楼板顶面接入。",
+    "size": [
+      5,
+      3,
+      9
+    ],
+    "anchor": [
+      2,
+      0,
+      4
+    ],
+    "view": [
+      53,
+      34
+    ],
+    "blocks": 68,
+    "states": 8,
+    "lights": 0,
+    "clear": 67,
+    "bearing": 45,
+    "sha256": "b3aec7ca3e1c8ba6b05b29621d8a111405d9e0b031a5f85cc1daea400d262d11",
+    "ports": []
+  },
+  {
+    "id": "hearth",
+    "title": "石罩炉台",
+    "kind": "室内",
+    "ref": "inn",
+    "note": "炉口与阶形排烟罩整体；上方另接烟道，侧柜为空容器。",
+    "size": [
+      10,
+      7,
+      2
+    ],
+    "anchor": [
+      4,
+      0,
+      0
+    ],
+    "view": [
+      -152,
+      18
+    ],
+    "blocks": 101,
+    "states": 14,
+    "lights": 0,
+    "clear": 39,
+    "bearing": 20,
+    "sha256": "b8991df06f30e856b934917c5d847ea56a3c352638003cb9318b651c9cf66ea4",
+    "ports": []
+  },
+  {
+    "id": "portal",
+    "title": "双环高券与穿门台阶",
+    "kind": "构筑",
+    "ref": "arch",
+    "note": "入廊高券、双重券带和悬链灯。下口按台阶两端标高接平台。",
+    "size": [
+      15,
+      23,
+      6
+    ],
+    "anchor": [
+      7,
+      0,
+      2
+    ],
+    "view": [
+      20,
+      13
+    ],
+    "blocks": 946,
+    "states": 22,
+    "lights": 2,
+    "clear": 847,
+    "bearing": 84,
+    "sha256": "1a189a8bad8ce50018af3fe4fa7e6bfbaf8a612a9eea9122eefbeb3fdffea7a5",
+    "ports": [
+      {
+        "name": "top",
+        "point": [
+          7,
+          4,
+          0
+        ],
+        "outward": "north",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "bottom",
+        "point": [
+          7,
+          1,
+          5
+        ],
+        "outward": "south",
+        "state": "stone_brick_stairs [\"weirdo_direction\"=3,\"upside_down_bit\"=false]"
+      }
+    ]
+  },
+  {
+    "id": "corbel",
+    "title": "挑台与收口城垛",
+    "kind": "构件",
+    "ref": "wall",
+    "note": "短出台收口，保留承托和垛口间隙。下部接墙芯。",
+    "size": [
+      20,
+      8,
+      6
+    ],
+    "anchor": [
+      9,
+      0,
+      2
+    ],
+    "view": [
+      20,
+      12
+    ],
+    "blocks": 360,
+    "states": 9,
+    "lights": 0,
+    "clear": 1,
+    "bearing": 45,
+    "sha256": "829024d25c84e6da928e4c6f38ae1dadb5438d968968642fc44d3ac088910214",
+    "ports": []
+  },
+  {
+    "id": "ramp",
+    "title": "五级升坡垛墙",
+    "kind": "构件",
+    "ref": "wall",
+    "note": "保留步道一侧与端部收口。沿坡接续，不能当作平地连续贴片。",
+    "size": [
+      24,
+      11,
+      5
+    ],
+    "anchor": [
+      11,
+      0,
+      2
+    ],
+    "view": [
+      -157,
+      18
+    ],
+    "blocks": 438,
+    "states": 17,
+    "lights": 0,
+    "clear": 61,
+    "bearing": 58,
+    "sha256": "f6171d05c8aca62f30fad06ea0395fb58407e9273970533b51a5a8c457fdbcaf",
+    "ports": []
+  },
+  {
+    "id": "footbridge",
+    "title": "园渠小拱桥",
+    "kind": "构筑",
+    "ref": "bridge",
+    "note": "抽出桥跨、上半砖券心和石栏；水道、引坡及两端接地另配。",
+    "size": [
+      7,
+      7,
+      5
+    ],
+    "anchor": [
+      3,
+      0,
+      2
+    ],
+    "view": [
+      -15,
+      9
+    ],
+    "blocks": 110,
+    "states": 13,
+    "lights": 0,
+    "clear": 6,
+    "bearing": 20,
+    "sha256": "b91165818bcdabf6fe3c1ffd09c51d98b6fc32733791aff7acfd1f9ae22fec8a",
+    "ports": []
+  },
+  {
+    "id": "parterre",
+    "title": "双花池与嵌石小径",
+    "kind": "景观",
+    "ref": "court",
+    "note": "两座低矮修剪式花池，留出双行通道。以铺装层为落位基准。",
+    "size": [
+      7,
+      2,
+      14
+    ],
+    "anchor": [
+      3,
+      0,
+      6
+    ],
+    "view": [
+      66,
+      41
+    ],
+    "blocks": 168,
+    "states": 7,
+    "lights": 0,
+    "clear": 0,
+    "bearing": 98,
+    "sha256": "61d60e705cc12fc6c4bb116041833032e5ec2771d295cf2c5092e495715687e5",
+    "ports": []
+  },
+  {
+    "id": "aperture",
+    "title": "白石小门与登塔阶",
+    "kind": "构件",
+    "ref": "arch",
+    "note": "阶上留灯，内侧预留门后平台；窗框与墙身接齐。",
+    "size": [
+      5,
+      14,
+      7
+    ],
+    "anchor": [
+      2,
+      0,
+      3
+    ],
+    "view": [
+      159,
+      25
+    ],
+    "blocks": 200,
+    "states": 20,
+    "lights": 1,
+    "clear": 62,
+    "bearing": 35,
+    "sha256": "68d117339d277bc662dd38a35009949762410092a7691d56e6a636b2adc3be8a",
+    "ports": []
+  },
+  {
+    "id": "rose",
+    "title": "钟楼玫瑰窗",
+    "kind": "构件",
+    "ref": "vault",
+    "note": "截取整段花窗与石边。背面朝中殿，留空保证透光。",
+    "size": [
+      15,
+      20,
+      5
+    ],
+    "anchor": [
+      7,
+      0,
+      2
+    ],
+    "view": [
+      12,
+      9
+    ],
+    "blocks": 671,
+    "states": 37,
+    "lights": 5,
+    "clear": 132,
+    "bearing": 47,
+    "sha256": "47a0bb66ab860388c7f80c1d75efb09fd6611c97f9e547ffad43e5dd9e597c2a",
+    "ports": []
+  },
+  {
+    "id": "turret",
+    "title": "兵营临庭角塔",
+    "kind": "构件",
+    "ref": "tower",
+    "note": "角塔、木冠与楼梯整段，两面为接翼楼的切面。",
+    "size": [
+      19,
+      67,
+      18
+    ],
+    "anchor": [
+      9,
+      0,
+      8
+    ],
+    "view": [
+      38,
+      16
+    ],
+    "blocks": 6262,
+    "states": 73,
+    "lights": 5,
+    "clear": 6802,
+    "bearing": 284,
+    "sha256": "5d9ca4714a25b7c6b71953499b37b46ba08b9fcdbbb0832e677a413a5c0c1c92",
+    "ports": []
+  },
+  {
+    "id": "return-stair",
+    "title": "旅馆双跑楼梯",
+    "kind": "室内",
+    "ref": "inn",
+    "note": "双跑木梯、扶栏与转身平台。断面上端接阁楼板、下端接客房层。",
+    "size": [
+      10,
+      17,
+      6
+    ],
+    "anchor": [
+      4,
+      0,
+      2
+    ],
+    "view": [
+      30,
+      24
+    ],
+    "blocks": 285,
+    "states": 8,
+    "lights": 2,
+    "clear": 735,
+    "bearing": 60,
+    "sha256": "9030a962818c5757c153228cd211baa41066f09667c9afa66cc0ce4d8920825e",
+    "ports": [
+      {
+        "name": "lower",
+        "point": [
+          9,
+          0,
+          4
+        ],
+        "outward": "east",
+        "state": "spruce_planks"
+      },
+      {
+        "name": "upper",
+        "point": [
+          9,
+          15,
+          1
+        ],
+        "outward": "east",
+        "state": "spruce_stairs [\"weirdo_direction\"=0,\"upside_down_bit\"=false]"
+      }
+    ]
+  },
+  {
+    "id": "dorm",
+    "title": "成对寝铺与柱间挂毯",
+    "kind": "室内",
+    "ref": "barracks",
+    "note": "按真实双排寝铺留出中通道。上部保留一榀木架与支托。",
+    "size": [
+      9,
+      8,
+      13
+    ],
+    "anchor": [
+      4,
+      0,
+      6
+    ],
+    "view": [
+      30,
+      33
+    ],
+    "blocks": 324,
+    "states": 32,
+    "lights": 0,
+    "clear": 612,
+    "bearing": 117,
+    "sha256": "f2f56d0e2bf1ab44e3967f245c62ae617390b4b94de7caff8841b79715cadb4b",
+    "ports": []
+  },
+  {
+    "id": "reading",
+    "title": "高书架与阅读席",
+    "kind": "室内",
+    "ref": "books",
+    "note": "窗下阅读位、通高书架与木构分格。与夹廊相向布置。",
+    "size": [
+      16,
+      9,
+      5
+    ],
+    "anchor": [
+      7,
+      0,
+      2
+    ],
+    "view": [
+      29,
+      25
+    ],
+    "blocks": 186,
+    "states": 12,
+    "lights": 1,
+    "clear": 530,
+    "bearing": 80,
+    "sha256": "33a46d56513a8f22421a18b67ca5691d657ceb8bdd300746d9e425134300746c",
+    "ports": []
+  },
+  {
+    "id": "map-room",
+    "title": "军议图桌与档案格",
+    "kind": "室内",
+    "ref": "barracks",
+    "note": "保留桌旁红毯、存档架与交通带，背面接军议厅。",
+    "size": [
+      10,
+      5,
+      7
+    ],
+    "anchor": [
+      4,
+      0,
+      3
+    ],
+    "view": [
+      -150,
+      36
+    ],
+    "blocks": 125,
+    "states": 15,
+    "lights": 0,
+    "clear": 225,
+    "bearing": 70,
+    "sha256": "06e5557463c99950c66025edcc7b4e204cd60c01a9cd010bd7285e808b77afb6",
+    "ports": []
+  },
+  {
+    "id": "tall-bay",
+    "title": "白塔高窗与石肋",
+    "kind": "构件",
+    "ref": "tower",
+    "note": "保留多层竖向窗肋、蓝灰玻璃与檐下托石。背后是楼板接面。",
+    "size": [
+      13,
+      25,
+      5
+    ],
+    "anchor": [
+      6,
+      0,
+      2
+    ],
+    "view": [
+      14,
+      12
+    ],
+    "blocks": 719,
+    "states": 17,
+    "lights": 0,
+    "clear": 300,
+    "bearing": 60,
+    "sha256": "bf0c5e8380e5d1bd115eb5c9e157123cb6e5d7589aeef6ea2b4aa02743ed6c20",
+    "ports": []
+  },
+  {
+    "id": "loggia",
+    "title": "沿墙连拱步廊",
+    "kind": "构筑",
+    "ref": "arch",
+    "note": "保留连续开口、壁柱和巡道，前后端另接墙段。",
+    "size": [
+      5,
+      14,
+      21
+    ],
+    "anchor": [
+      2,
+      0,
+      10
+    ],
+    "view": [
+      -65,
+      16
+    ],
+    "blocks": 669,
+    "states": 36,
+    "lights": 1,
+    "clear": 174,
+    "bearing": 86,
+    "sha256": "70a070055d33b630dd8167a5ba428512a85fcdfdf066f17917231ef8faa7d787",
+    "ports": []
+  },
+  {
+    "id": "tree-court",
+    "title": "银冠古树与嵌石轴路",
+    "kind": "景观",
+    "ref": "court",
+    "note": "古树与下沉树池、嵌石前庭和门前宽路组合。暗渠接口设在树池侧，另接承水结构。",
+    "size": [
+      35,
+      35,
+      43
+    ],
+    "anchor": [
+      17,
+      0,
+      21
+    ],
+    "view": [
+      55,
+      32
+    ],
+    "blocks": 4509,
+    "states": 34,
+    "lights": 4,
+    "clear": 891,
+    "bearing": 261,
+    "sha256": "fe259b7838b20c0ba8776cb819c5a7a0568f625548fc1e6ed4354266461169b9",
+    "ports": []
+  },
+  {
+    "id": "wall-corner",
+    "title": "巡塔转角与双向墙道",
+    "kind": "构筑",
+    "ref": "wall",
+    "note": "双层巡道的九十度接口。先量两段标高，塔后留转身空间。",
+    "size": [
+      36,
+      45,
+      23
+    ],
+    "anchor": [
+      17,
+      0,
+      11
+    ],
+    "view": [
+      53,
+      30
+    ],
+    "blocks": 6109,
+    "states": 79,
+    "lights": 11,
+    "clear": 5252,
+    "bearing": 471,
+    "sha256": "e6818e3623eb8680b2527dcaf2eff99b6f4ac139abd0e823080c4b50a2cd8e75",
+    "ports": [
+      {
+        "name": "low-east",
+        "point": [
+          35,
+          1,
+          6
+        ],
+        "outward": "east",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "high-east",
+        "point": [
+          35,
+          14,
+          5
+        ],
+        "outward": "east",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "low-south",
+        "point": [
+          7,
+          1,
+          22
+        ],
+        "outward": "south",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "high-south",
+        "point": [
+          7,
+          14,
+          22
+        ],
+        "outward": "south",
+        "state": "stone_bricks"
+      }
+    ]
+  },
+  {
+    "id": "orchard",
+    "title": "内院樱树与根台",
+    "kind": "景观",
+    "ref": "tree",
+    "note": "内院树冠与树干按原形提取，地面截到天井线；外圈可接回廊。",
+    "size": [
+      17,
+      23,
+      12
+    ],
+    "anchor": [
+      8,
+      0,
+      5
+    ],
+    "view": [
+      41,
+      28
+    ],
+    "blocks": 1277,
+    "states": 19,
+    "lights": 0,
+    "clear": 180,
+    "bearing": 187,
+    "sha256": "f312a2cc2636df9e800c28b881e87e3f49bac64a959fd4b3fe3489623af13f3e",
+    "ports": []
+  },
+  {
+    "id": "nave",
+    "title": "中殿祭台与席列",
+    "kind": "室内",
+    "ref": "vault",
+    "note": "沿中轴保留礼台、红毯及成排座席，去除高位屋架。两侧接柱廊，后墙为剖切面。",
+    "size": [
+      11,
+      9,
+      27
+    ],
+    "anchor": [
+      5,
+      0,
+      13
+    ],
+    "view": [
+      32,
+      34
+    ],
+    "blocks": 638,
+    "states": 23,
+    "lights": 3,
+    "clear": 2035,
+    "bearing": 297,
+    "sha256": "7533f8afc620265cc517be0519f13f4fb668cb98978ba424e95c989a612321a2",
+    "ports": []
+  },
+  {
+    "id": "court-keep",
+    "title": "高塔庭院堡 · 备选",
+    "kind": "建筑",
+    "ref": "hall",
+    "note": "多层回廊、书阁与寝间；适合纵深充足的场地。和低翼主堡二选一。",
+    "size": [
+      55,
+      97,
+      47
+    ],
+    "anchor": [
+      50,
+      10,
+      34
+    ],
+    "view": [
+      60,
+      19
+    ],
+    "blocks": 38747,
+    "states": 136,
+    "lights": 120,
+    "clear": 66060,
+    "bearing": 1925,
+    "sha256": "bda93ff39f10401df78496116938f947b8669e460ad60fadc0801803061c4b67",
+    "ports": [
+      {
+        "name": "court",
+        "point": [
+          51,
+          10,
+          34
+        ],
+        "outward": "east",
+        "state": "stone_bricks"
+      }
+    ]
+  },
+  {
+    "id": "wall-bay",
+    "title": "平墙与内退射孔",
+    "kind": "构筑",
+    "ref": "wall",
+    "note": "外侧为北，内侧为玻璃窗。墙身留白、檐线连续，东西两端按上下层接入。",
+    "size": [
+      14,
+      19,
+      14
+    ],
+    "anchor": [
+      6,
+      0,
+      6
+    ],
+    "view": [
+      -156,
+      18
+    ],
+    "blocks": 1492,
+    "states": 32,
+    "lights": 2,
+    "clear": 803,
+    "bearing": 152,
+    "sha256": "f21929bc5733daf35dd1650446afea7061409dcfb6fca7d03b1de629b6ab087a",
+    "ports": [
+      {
+        "name": "left-low",
+        "point": [
+          0,
+          2,
+          8
+        ],
+        "outward": "west",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "left-high",
+        "point": [
+          0,
+          15,
+          7
+        ],
+        "outward": "west",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "right-low",
+        "point": [
+          13,
+          2,
+          8
+        ],
+        "outward": "east",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "right-high",
+        "point": [
+          13,
+          15,
+          7
+        ],
+        "outward": "east",
+        "state": "stone_bricks"
+      }
+    ]
+  },
+  {
+    "id": "lookout",
+    "title": "露天转接巡台",
+    "kind": "构筑",
+    "ref": "wall",
+    "note": "低轮廓巡台，实梯登顶。上下巡道穿塔直行，北侧檐口留整段托阶。",
+    "size": [
+      18,
+      26,
+      15
+    ],
+    "anchor": [
+      8,
+      0,
+      7
+    ],
+    "view": [
+      -107,
+      31
+    ],
+    "blocks": 2745,
+    "states": 58,
+    "lights": 5,
+    "clear": 2397,
+    "bearing": 244,
+    "sha256": "ce9c079949b157f4e207d7ca4f65bae96024fbdd84cff3c5d0aa984be4b9d572",
+    "ports": [
+      {
+        "name": "low-n",
+        "point": [
+          8,
+          2,
+          0
+        ],
+        "outward": "north",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "low-s",
+        "point": [
+          8,
+          2,
+          14
+        ],
+        "outward": "south",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "high-n",
+        "point": [
+          8,
+          15,
+          0
+        ],
+        "outward": "north",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "high-s",
+        "point": [
+          8,
+          15,
+          14
+        ],
+        "outward": "south",
+        "state": "stone_bricks"
+      }
+    ]
+  },
+  {
+    "id": "forecourt",
+    "title": "四圃十字前庭",
+    "kind": "景观",
+    "ref": "court",
+    "note": "四个花池围绕十字主路，留足门前缓冲。树池、相向座椅和盆景以同一地坪为准。",
+    "size": [
+      15,
+      6,
+      21
+    ],
+    "anchor": [
+      7,
+      0,
+      10
+    ],
+    "view": [
+      26,
+      54
+    ],
+    "blocks": 413,
+    "states": 16,
+    "lights": 0,
+    "clear": 20,
+    "bearing": 315,
+    "sha256": "a2efa74762f6d68205551abe5f7a154b121fecfddf52ab1c5d484bd77c3c618d",
+    "ports": [
+      {
+        "name": "entry",
+        "point": [
+          0,
+          0,
+          10
+        ],
+        "outward": "west",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "opposite",
+        "point": [
+          14,
+          0,
+          10
+        ],
+        "outward": "east",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "north",
+        "point": [
+          7,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "south",
+        "point": [
+          7,
+          0,
+          20
+        ],
+        "outward": "south",
+        "state": "stone_bricks"
+      }
+    ]
+  },
+  {
+    "id": "sluice",
+    "title": "格栅跌水暗渠",
+    "kind": "构筑",
+    "ref": "water",
+    "note": "七格铜格栅下的阶形渠床。两端为水口，需先封底、接池、试流。水仅作保留空间。",
+    "size": [
+      5,
+      7,
+      8
+    ],
+    "anchor": [
+      2,
+      0,
+      3
+    ],
+    "view": [
+      -42,
+      36
+    ],
+    "blocks": 187,
+    "states": 13,
+    "lights": 0,
+    "clear": 29,
+    "bearing": 40,
+    "sha256": "36f83c407b08cc07d88aa6b84144e2fe154bd01567258293e74d7fa31560ec7c",
+    "ports": [
+      {
+        "name": "upper",
+        "point": [
+          2,
+          5,
+          0
+        ],
+        "outward": "north",
+        "state": "waxed_copper_grate"
+      },
+      {
+        "name": "lower",
+        "point": [
+          2,
+          5,
+          6
+        ],
+        "outward": "south",
+        "state": "waxed_copper_grate"
+      }
+    ]
+  },
+  {
+    "id": "bridge-return",
+    "title": "回折巡桥与穿行大券",
+    "kind": "构筑",
+    "ref": "arch",
+    "note": "跨过台阶的高架步桥。上层绕开大券转向，两端同高；下层有四格高差。保留拱下穿行净空。",
+    "size": [
+      17,
+      23,
+      13
+    ],
+    "anchor": [
+      8,
+      0,
+      6
+    ],
+    "view": [
+      -158,
+      21
+    ],
+    "blocks": 1674,
+    "states": 32,
+    "lights": 0,
+    "clear": 1584,
+    "bearing": 218,
+    "sha256": "9e26a49df525e175563f0ac5c7a54fdc56db72023c9193b10545241e16ffef99",
+    "ports": [
+      {
+        "name": "upper-west",
+        "point": [
+          0,
+          18,
+          2
+        ],
+        "outward": "west",
+        "state": "polished_andesite"
+      },
+      {
+        "name": "upper-east",
+        "point": [
+          16,
+          18,
+          2
+        ],
+        "outward": "east",
+        "state": "polished_andesite_stairs [\"weirdo_direction\"=1,\"upside_down_bit\"=false]"
+      },
+      {
+        "name": "lower-n",
+        "point": [
+          8,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "lower-s",
+        "point": [
+          8,
+          4,
+          12
+        ],
+        "outward": "south",
+        "state": "stone_bricks"
+      }
+    ]
+  },
+  {
+    "id": "hearth-wall",
+    "title": "双烟道与高侧窗",
+    "kind": "构件",
+    "ref": "hall",
+    "note": "烟道背后留实墙，两侧窄窗让光线进入炉台上方。上接独立排烟段；侧边接厅墙。",
+    "size": [
+      12,
+      14,
+      4
+    ],
+    "anchor": [
+      5,
+      0,
+      1
+    ],
+    "view": [
+      33,
+      16
+    ],
+    "blocks": 401,
+    "states": 24,
+    "lights": 0,
+    "clear": 68,
+    "bearing": 48,
+    "sha256": "6f5e1a195a377ada75c6fe74068efdaf6cdc769d123f4248964945c8c0205851",
+    "ports": []
+  },
+  {
+    "id": "court-arch",
+    "title": "内庭 · 双进深柱拱",
+    "kind": "构件",
+    "ref": "arch",
+    "note": "净开八格，背面木托收进檐下。一排多跨共用端柱；先合柱再排拱，不重复贴墙。",
+    "size": [
+      10,
+      14,
+      2
+    ],
+    "anchor": [
+      4,
+      0,
+      1
+    ],
+    "view": [
+      23,
+      15
+    ],
+    "blocks": 114,
+    "states": 17,
+    "lights": 0,
+    "clear": 166,
+    "bearing": 20,
+    "ports": [
+      {
+        "name": "院侧",
+        "point": [
+          4,
+          0,
+          1
+        ],
+        "outward": "south",
+        "state": "polished_andesite"
+      },
+      {
+        "name": "廊侧",
+        "point": [
+          4,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "stone_bricks"
+      }
+    ],
+    "sha256": "e6644a819023e487a54d3189046e7decd5bdf8d01850e34a9ee7cb2555289976"
+  },
+  {
+    "id": "court-axis",
+    "title": "回廊 · 中缝双地灯",
+    "kind": "景观",
+    "ref": "route",
+    "note": "十格宽的双列中缝，灰三、浅四、灰三。成对灯位随廊转向，不跟外广场偏移。",
+    "size": [
+      15,
+      4,
+      10
+    ],
+    "anchor": [
+      0,
+      0,
+      4
+    ],
+    "view": [
+      23,
+      60
+    ],
+    "blocks": 150,
+    "states": 3,
+    "lights": 0,
+    "clear": 450,
+    "bearing": 150,
+    "ports": [
+      {
+        "name": "西口",
+        "point": [
+          0,
+          0,
+          4
+        ],
+        "outward": "west",
+        "state": "smooth_stone"
+      },
+      {
+        "name": "东口",
+        "point": [
+          14,
+          0,
+          4
+        ],
+        "outward": "east",
+        "state": "smooth_stone"
+      }
+    ],
+    "sha256": "82aac8edaaff5c07383dc9c0463ab119e57b216373c1ae678f2f5339fee60258"
+  },
+  {
+    "id": "stair-shop",
+    "title": "双跑直梯 · 梯下工坊",
+    "kind": "室内",
+    "ref": "hall",
+    "note": "四格踏面，两跑各升七格。中段留平台，侧进工位；高端需另接楼板和护栏。",
+    "size": [
+      6,
+      18,
+      17
+    ],
+    "anchor": [
+      2,
+      0,
+      0
+    ],
+    "view": [
+      116,
+      23
+    ],
+    "blocks": 414,
+    "states": 34,
+    "lights": 5,
+    "clear": 1422,
+    "bearing": 102,
+    "ports": [
+      {
+        "name": "下口",
+        "point": [
+          2,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "上口",
+        "point": [
+          2,
+          14,
+          16
+        ],
+        "outward": "south",
+        "state": "spruce_stairs [\"weirdo_direction\"=2,\"upside_down_bit\"=false]"
+      },
+      {
+        "name": "工坊",
+        "point": [
+          0,
+          0,
+          7
+        ],
+        "outward": "west",
+        "state": "smooth_stone"
+      }
+    ],
+    "sha256": "cb3e4f46556bc2748f2cdd992d092d0d3d448b2c8b8ca84ebdb09f79a2e0ed32"
+  },
+  {
+    "id": "water-niche",
+    "title": "水岸 · 三层退进跌水龛",
+    "kind": "构筑",
+    "ref": "water",
+    "note": "七格面宽，拱口、内券、喉口逐层退后。水位仅示意；先接上下池、封底和两侧，再试流。",
+    "size": [
+      3,
+      7,
+      7
+    ],
+    "anchor": [
+      1,
+      0,
+      3
+    ],
+    "view": [
+      -68,
+      21
+    ],
+    "blocks": 100,
+    "states": 18,
+    "lights": 0,
+    "clear": 47,
+    "bearing": 21,
+    "ports": [],
+    "sha256": "e1d526f7b79f765203a186bb1a7547e6d959d76037ff6605c59e9dd454e96922"
+  },
+  {
+    "id": "upper-walk",
+    "title": "巡道 · 石端柱与浅木栏",
+    "kind": "构筑",
+    "ref": "wall",
+    "note": "双边石柱夹浅木短栏，倒置台阶挑边。复用时共用端柱，先补下方承重层再接巡道。",
+    "size": [
+      11,
+      5,
+      9
+    ],
+    "anchor": [
+      5,
+      0,
+      0
+    ],
+    "view": [
+      34,
+      32
+    ],
+    "blocks": 107,
+    "states": 11,
+    "lights": 0,
+    "clear": 302,
+    "bearing": 81,
+    "ports": [
+      {
+        "name": "北口",
+        "point": [
+          5,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "smooth_stone"
+      },
+      {
+        "name": "南口",
+        "point": [
+          5,
+          0,
+          8
+        ],
+        "outward": "south",
+        "state": "waxed_exposed_chiseled_copper"
+      }
+    ],
+    "sha256": "4c18d2ab0af9a892dd13ec34a30400f1752eafb82dbb086163c76f71bc61b0cf"
+  },
+  {
+    "id": "market",
+    "title": "双开间 · 果蔬敞棚",
+    "kind": "建筑",
+    "ref": "stable",
+    "note": "前排双档，中柱共用，后侧留装卸位。柜台和摊货退到檐下，不压街道中线。",
+    "size": [
+      11,
+      8,
+      5
+    ],
+    "anchor": [
+      3,
+      0,
+      0
+    ],
+    "view": [
+      159,
+      21
+    ],
+    "blocks": 201,
+    "states": 24,
+    "lights": 0,
+    "clear": 239,
+    "bearing": 55,
+    "ports": [
+      {
+        "name": "西档",
+        "point": [
+          3,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "polished_andesite"
+      },
+      {
+        "name": "东档",
+        "point": [
+          7,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "polished_andesite"
+      },
+      {
+        "name": "后场",
+        "point": [
+          5,
+          0,
+          4
+        ],
+        "outward": "south",
+        "state": "polished_andesite"
+      }
+    ],
+    "sha256": "75977892b1c32dcf0140ae6e21c0cb8f8c40c0e372df2c7caa7fe4353cafa212"
+  },
+  {
+    "id": "orchard-seat",
+    "title": "果园 · 夹灯长凳",
+    "kind": "景观",
+    "ref": "tree",
+    "note": "四席木凳靠低篱，灯退到坐席两端。前沿留白，临路另留通行带。",
+    "size": [
+      10,
+      5,
+      3
+    ],
+    "anchor": [
+      4,
+      0,
+      0
+    ],
+    "view": [
+      155,
+      24
+    ],
+    "blocks": 56,
+    "states": 10,
+    "lights": 0,
+    "clear": 94,
+    "bearing": 30,
+    "ports": [
+      {
+        "name": "凳前",
+        "point": [
+          4,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "polished_tuff"
+      }
+    ],
+    "sha256": "1be559c64e40f704e276eab5f930b7a3bb2d85be8e767ec0465fc1ce750caafb"
+  },
+  {
+    "id": "field-step",
+    "title": "田埂 · 夹灯半阶",
+    "kind": "景观",
+    "ref": "route",
+    "note": "三格净宽分两次升半格。矮篱收住台阶侧面，两盏低灯给田埂入口定位。",
+    "size": [
+      5,
+      5,
+      5
+    ],
+    "anchor": [
+      2,
+      0,
+      0
+    ],
+    "view": [
+      148,
+      32
+    ],
+    "blocks": 39,
+    "states": 8,
+    "lights": 0,
+    "clear": 86,
+    "bearing": 25,
+    "ports": [
+      {
+        "name": "街口",
+        "point": [
+          2,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "polished_andesite"
+      },
+      {
+        "name": "田埂",
+        "point": [
+          2,
+          1,
+          4
+        ],
+        "outward": "south",
+        "state": "polished_andesite"
+      }
+    ],
+    "sha256": "13308ad7cd63e337842cc3fecf1e1b628da1a946cad4027195760f02270c6e1a"
+  },
+  {
+    "id": "cart-bay",
+    "title": "场边 · 草捆货位",
+    "kind": "景观",
+    "ref": "stable",
+    "note": "小货位只占边角，木桶朝向与灯座同时取样。别占用车道和开门空间。",
+    "size": [
+      3,
+      4,
+      3
+    ],
+    "anchor": [
+      1,
+      0,
+      0
+    ],
+    "view": [
+      145,
+      27
+    ],
+    "blocks": 15,
+    "states": 6,
+    "lights": 0,
+    "clear": 21,
+    "bearing": 9,
+    "ports": [
+      {
+        "name": "装卸",
+        "point": [
+          1,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "polished_tuff"
+      }
+    ],
+    "sha256": "ba9a2f34556235445b2f124fccfb653702f2586c7771b86bb0024228e378699c"
+  },
+  {
+    "id": "turn-inlay",
+    "title": "街心 · 菱纹路标",
+    "kind": "景观",
+    "ref": "court",
+    "note": "四边均可接街。只在交点做一次铜心菱纹，路带延续原铺面，不把全街铺成图案。",
+    "size": [
+      9,
+      4,
+      7
+    ],
+    "anchor": [
+      4,
+      0,
+      0
+    ],
+    "view": [
+      19,
+      61
+    ],
+    "blocks": 63,
+    "states": 6,
+    "lights": 0,
+    "clear": 189,
+    "bearing": 63,
+    "ports": [
+      {
+        "name": "北",
+        "point": [
+          4,
+          0,
+          0
+        ],
+        "outward": "north",
+        "state": "polished_tuff"
+      },
+      {
+        "name": "南",
+        "point": [
+          4,
+          0,
+          6
+        ],
+        "outward": "south",
+        "state": "polished_tuff"
+      },
+      {
+        "name": "西",
+        "point": [
+          0,
+          0,
+          3
+        ],
+        "outward": "west",
+        "state": "polished_andesite"
+      },
+      {
+        "name": "东",
+        "point": [
+          8,
+          0,
+          3
+        ],
+        "outward": "east",
+        "state": "polished_andesite"
+      }
+    ],
+    "sha256": "f3dd72a778ab75ff67300bed58fc3df4da0f53501988f45951a12671adac261a"
+  },
+  {
+    "id": "half-link",
+    "title": "街口 · 三格顺坡接头",
+    "kind": "构筑",
+    "ref": "route",
+    "note": "旧面到新面相差一格。底半砖过渡，边石退至净宽外，先核对脚下表面高程。",
+    "size": [
+      6,
+      5,
+      3
+    ],
+    "anchor": [
+      0,
+      0,
+      1
+    ],
+    "view": [
+      22,
+      30
+    ],
+    "blocks": 30,
+    "states": 5,
+    "lights": 0,
+    "clear": 60,
+    "bearing": 18,
+    "ports": [
+      {
+        "name": "下口",
+        "point": [
+          0,
+          0,
+          1
+        ],
+        "outward": "west",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "上口",
+        "point": [
+          5,
+          1,
+          1
+        ],
+        "outward": "east",
+        "state": "polished_diorite"
+      }
+    ],
+    "sha256": "cb82f05441d234164c9ecc2524a42562a7d5ae98e0108f0ebd0d65dac5f4a423"
+  },
+  {
+    "id": "island-home",
+    "title": "湖岛 · 木骨山墙小屋",
+    "kind": "建筑",
+    "ref": "living",
+    "note": "双灯门廊朝水，屋脊、烟囱、工作台和储物成组。仅带房基，落岛后另测岸坡与桩脚。",
+    "size": [
+      11,
+      14,
+      11
+    ],
+    "anchor": [
+      5,
+      0,
+      10
+    ],
+    "view": [
+      31,
+      19
+    ],
+    "blocks": 600,
+    "states": 23,
+    "lights": 1,
+    "clear": 1094,
+    "bearing": 88,
+    "ports": [
+      {
+        "name": "门廊",
+        "point": [
+          5,
+          0,
+          10
+        ],
+        "outward": "south",
+        "state": "spruce_planks"
+      }
+    ],
+    "sha256": "a82d6d6e3cf1b6d6ea2df12230ea2d8f76f534a70be37e53927f9e3132ea56d7"
+  },
+  {
+    "id": "trail-rest",
+    "title": "山路 · 错步林下歇脚处",
+    "kind": "景观",
+    "ref": "route",
+    "note": "顺坡错开一格，以半砖消化两格高差。座椅让到石径外侧；示例路基要按当地地面重算。",
+    "size": [
+      11,
+      6,
+      6
+    ],
+    "anchor": [
+      0,
+      2,
+      3
+    ],
+    "view": [
+      27,
+      32
+    ],
+    "blocks": 105,
+    "states": 11,
+    "lights": 0,
+    "clear": 153,
+    "bearing": 43,
+    "ports": [
+      {
+        "name": "上口",
+        "point": [
+          0,
+          2,
+          3
+        ],
+        "outward": "west",
+        "state": "stone_bricks"
+      },
+      {
+        "name": "下口",
+        "point": [
+          10,
+          0,
+          4
+        ],
+        "outward": "east",
+        "state": "polished_andesite"
+      }
+    ],
+    "sha256": "9a83afbd6a069a0e85571d504cec84d73f705f34e2308302374c67419b44eb3c"
+  }
+]
