@@ -6,6 +6,19 @@ route and two views from the same position before and after. For a bug, include
 the smallest synthetic layout that shows it, the expected result and the first
 failing check. Use local coordinates. See [SECURITY.md](SECURITY.md).
 
+## Teach a decision · 留下判断方法
+
+A useful contribution survives a different site. Tell us what the player
+couldn't do, what must stay, the smallest change that helped and one way
+to break it again. Try a second style or a tighter footprint. For example,
+a corner can pass a centerline walk and still lose its outside block.
+Show the failing three-wide turn, then rerun the same check on the fix.
+A blueprint is optional evidence. See the [showcase](SHOWCASE.md)
+and [evaluation prompts](minecraft-build/evals/evals.json).
+
+优先提交一条可以复查、换场地也能用的判断。写清玩家遇到什么、保留什么、
+最小改动、失败反例以及何时不适用。附图纸是为了说明做法，不要求提交作品。
+
 - Keep the folder portable. Do not rely on a private save, credentials or chat.
 - Use original work you can contribute under the [MIT license](LICENSE).
   Link design references rather than redistributing other people's builds,

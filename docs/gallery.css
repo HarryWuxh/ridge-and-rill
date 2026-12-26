@@ -12,9 +12,9 @@ h1,h2,h3,p,figure {margin:0}
 .brand,h1,h2 {font:normal 36px/1.18 Georgia, "Songti SC", serif; text-wrap:balance}
 h2 {font-size:50px}
 .brand i, b {color:var(--accent)}
-.brand span,h2 span {font-size:17px; color:var(--muted)}
+.brand span,body:not(.home) h2 span {font-size:17px; color:var(--muted)}
 .brand span {margin-left:12px}
-h2 span {display:block; margin-top:14px; font-size:21px}
+body:not(.home) h2 span {display:block; margin-top:14px; font-size:21px}
 header,nav,figcaption {display:flex; align-items:center; flex-wrap:wrap}
 header {justify-content:space-between; padding:20px var(--gutter); gap:16px}
 nav {gap:10px 26px; font-size:15px}
@@ -25,23 +25,35 @@ figure a:has(img) {display:block; cursor:zoom-in}
 img {width:100%; height:auto; display:block}
 figcaption {gap:6px 14px; font-size:16px; padding:15px 0 0}
 figcaption b {font:14px ui-monospace, monospace}
-figcaption span,small,p[lang] {color:var(--muted)}
-figcaption span,small {font-size:14px}
+body:not(.home) figcaption span,small,p[lang=zh-CN] {color:var(--muted)}
+body:not(.home) figcaption span,small {font-size:14px}
 small {margin-left:auto}
 .panorama {position:relative; isolation:isolate}
-.panorama img {height:clamp(610px,76svh,1000px); object-fit:cover; object-position:50% 39%}
+.panorama img {height:clamp(470px,70svh,1000px); object-fit:cover; object-position:50% 39%}
 .headline {position:absolute; inset:auto auto 0 0; padding:0 var(--gutter) 42px; color:white; text-shadow:0 2px 6px #000,0 2px 15px #000}
 .panorama::after {position:absolute; content:""; inset:0; pointer-events:none; box-shadow:inset 190px -210px 160px -85px #081510bf; z-index:1}
 .headline {z-index:2}
 h1 {font-size:64px; line-height:1.02}
-.headline p {max-width:525px; font-size:18px; margin-top:16px; font-weight:500}
-.headline p[lang] {font-size:15px; color:inherit; margin-top:6px}
+.headline p {text-wrap:pretty; max-width:525px; font-size:18px; margin-top:16px; font-weight:500}
+.headline p[lang] {color:inherit}
+.headline p.kicker {margin:0 0 13px; font-family:inherit; font-size:15px; color:#ffe5c9}
+html[lang=zh-CN] .headline h1 {line-height:1.13}
+html[lang=zh-CN] .headline p {max-width:490px}
+.home .intro a {display:inline-block; margin-top:20px; color:var(--accent)}
+.home .intro p[lang] {color:var(--muted); margin:0; text-wrap:pretty}
+.home .guide h2 {font-size:36px}
+.home .guide nav+h3 {margin-top:24px}
+.home #connect .prompt {margin-top:18px}
+.home .guide nav {color:var(--accent)}
+html[lang=en] .home [lang=zh-CN], html[lang=zh-CN] .home [lang=en] {display:none}
+.visually-hidden {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+.credits {max-width:76ch; color:var(--muted); margin-bottom:40px}
 .headline nav {margin-top:24px; font-weight:600}
 .primary {text-decoration:none; text-shadow:none; padding:11px 16px; background:var(--accent); color:var(--ink); border-radius:4px}
 .primary:is(:hover,:focus-visible) {color:var(--ink); background:#ffd6a6}
 #start {padding-block:48px}
 .guide {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5%; margin-top:34px}
-.guide h3 {font-size:19px; color:var(--accent)}
+.guide h3,.checks h3 {font-size:19px; color:var(--accent)}
 .guide p {margin-top:10px}
 .guide nav {margin-top:10px}
 .guide code {font:14px/1.65 ui-monospace,monospace; overflow-wrap:anywhere}
@@ -57,28 +69,62 @@ h1 {font-size:64px; line-height:1.02}
 section,aside,footer {max-width:1620px; margin:auto; padding:0 var(--gutter)}
 .intro {display:grid; grid-template-columns: 45fr 55fr; column-gap:30px; align-items:start; padding:70px 0 44px}
 .intro p {max-width:65ch; font-size:18px}
-.intro p[lang] {font-size:16px; margin-top:12px}
+.intro p[lang=zh-CN] {font-size:17px; margin-top:12px}
 .pair {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px}
-.pair img {aspect-ratio:1.75; object-fit:cover}
+.pair img {aspect-ratio:1.65; object-fit:cover}
 section>figure,.pair {margin-bottom:40px}
 section + section,footer {border-top:1px solid #42524c}
-aside {padding-block:54px; text-align:center}
-aside p {max-width:63ch; margin:22px auto}
+aside {border-top:1px solid #42524c; padding-block:36px; text-align:center}
 aside nav {justify-content:center; color:var(--accent)}
 footer {padding-block:30px; font-size:14px; color:var(--muted)}
 footer a {display:inline-block; margin-top:10px}
+a:focus-visible,button:focus-visible {outline:2px solid currentColor; outline-offset:4px}
+p.kicker {font:14px/1.4 ui-monospace,monospace; color:var(--accent); margin-bottom:15px}
+#connect {padding-top:30px; border-top:1px solid #42524c}
+.checks {display:grid; grid-template-columns:repeat(3,1fr); gap:36px; margin:0 0 50px}
+.checks p {margin-top:8px}
+#bays {background:#e3eee7; color:#152f29; padding-bottom:64px; max-width:none}
+#bays>div {max-width:1458px; margin:auto}
+#bays p[lang], #bays h2 span, #bays .kicker {color:#38594e}
+.study {display:grid; grid-template-columns:minmax(0,1.8fr) minmax(315px,1fr); gap:5%; align-items:center}
+.drawing {color:#e6f3ec; background:#153f39; padding:20px 4%}
+.ruler {display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; font:13px/1.5 ui-monospace,monospace}
+#elevation {display:grid; grid-template-columns:repeat(var(--columns),1fr); grid-template-rows:repeat(9,1fr); aspect-ratio:30/9; margin:20px 0; gap:1px; background:#315750}
+#elevation:empty {display:none}
+#elevation span {display:grid; place-content:center; background:#153f39; color:#183f38; font:600 12px/1 ui-monospace,monospace; min-width:0}
+#elevation .pier {background:#f4ba7f}
+#elevation .stone {background:#e4e5d1}
+#elevation .soffit {background:#97b7aa}
+#elevation .unpaired {background:#ee7859}
+#elevation .margin {background:#53756e}
+fieldset {border:none; padding:0; margin:0 0 18px}
+legend {padding:0; margin-bottom:10px; font-weight:600; font-size:15px}
+.choices {display:flex; max-width:300px; border:1px solid #46645b}
+.choices label {flex:1; position:relative; cursor:pointer}
+.choices input {position:absolute; inset:0; margin:0; opacity:0; width:100%; height:100%; cursor:pointer}
+.choices label+label {border-left:1px solid #46645b}
+.choices span {display:block; text-align:center; line-height:44px; font-weight:600}
+.choices label:hover span {background:#c1dacf}
+.choices input:checked+span {background:#153f39; color:#fff}
+.choices input:focus-visible+span {outline:3px solid #b4492d; outline-offset:2px}
+.controls [role=status] {min-height:190px}
+.controls p {margin-top:8px; font-size:16px}
 @media (max-width: 880px) {
   .brand {font-size:31px}
+  .study,.checks {grid-template-columns:1fr; gap:24px}
+  #bays {padding-bottom:24px}
+  .controls [role=status] {min-height:165px}
+  .checks {margin-bottom:32px}
   h1 {font-size:48px}
   .guide {grid-template-columns:minmax(0,1fr); gap:26px}
-  .panorama img {height:570px}
+  .panorama img {height:clamp(440px,66svh,620px)}
   .panorama::after {box-shadow:inset 0 -310px 205px -80px #081510ed}
   h2 {font-size:36px}
   header {padding-block:16px}
   nav {font-size:14px; gap:8px 16px}
   .intro {display:block; padding:36px 0 24px}
   .intro p {font-size:16px}
-  h2 span {margin:8px 0 18px; font-size:19px}
+  body:not(.home) h2 span {margin:8px 0 18px; font-size:19px}
   .pair {display:block; margin-bottom:0}
   .pair img {aspect-ratio:auto}
   .pair figure, section>figure {margin-bottom:25px}
@@ -87,16 +133,35 @@ footer a {display:inline-block; margin-top:10px}
 }
 @media (max-width: 580px) {
   .brand {font-size:27px}
+  p.kicker {font-size:13px}
+  .ruler {font-size:11px}
+  .drawing {padding:16px 10px}
+  #elevation span {font-size:0}
+  .controls [role=status] {min-height:195px}
   h1 {font-size:34px}
-  .panorama img {height:auto; object-fit:contain}
-  .panorama::after {content:none}
-  .headline {position:static; padding:24px var(--gutter); text-shadow:none}
+  .panorama img {height:clamp(410px,65svh,610px); object-position:57% 40%}
+  .headline {padding:0 var(--gutter) 24px}
+  .headline nav {margin-top:16px}
+  .panorama::after {box-shadow:inset 0 -290px 140px -70px #081510ef}
   .headline p {font-size:16px}
-  .headline p[lang] {font-size:14px; color:var(--muted)}
+  .headline p[lang],.intro p[lang=zh-CN] {font-size:15px}
+  .headline p.kicker {font-size:13px}
+  .home .guide h2 {font-size:29px}
   #start {padding-block:30px}
   .brand span {font-size:15px; margin-left:6px}
   nav {font-size:13px; gap:8px 12px}
   small {margin-left:0; flex-basis:100%}
   h2 {font-size:32px}
   .cover figcaption {padding-block:10px}
+}
+
+@media (min-width:881px) and (max-width:1140px) {
+  #elevation span {font-size:0}
+}
+@media (max-width:360px), (max-height:570px) {
+  h1 {font-size:28px}
+  .headline p {font-size:14px}
+  .headline nav {font-size:12px}
+  .primary {padding:10px}
+  .panorama img {height:390px}
 }

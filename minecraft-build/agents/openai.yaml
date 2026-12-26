@@ -1,4 +1,4 @@
 interface:
   display_name: "山城营造录 · Minecraft 建筑 Skill"
-  short_description: "让 Agent 设计建筑、出分层图，或授权接入基岩版世界试建与复查"
-  default_prompt: "使用 $minecraft-build 从我的用途、地形和动线出发，挑选或新建合适的样段，给出离线方案、搭法与验收结果，不要连接游戏。"
+  short_description: "告诉 Agent 想建什么，让它完成设计、出图、检查和获准的游戏内试建"
+  default_prompt: "用 $minecraft-build 帮我在湖边建一座适合生存的聚落，保留岸边的老树。请你决定布局和风格，做好并检查离线方案，先给我看整体效果，不要连接游戏。"

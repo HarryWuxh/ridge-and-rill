@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Showcase · Ridge &amp; Rill | 山城营造录作品集</title>
+  <meta name="description" content="A Minecraft building skill for Codex and other AI agents. Plan player routes, shape a facade, test a difficult turn and verify the build. 山城营造录 · 从动线、构造到实机复验。">
+  <meta property="og:title" content="Ridge &amp; Rill | An AI agent skill for building in Minecraft">
+  <meta property="og:description" content="Follow a landing to the hall, try three equal arches and see how an agent checks a finished Minecraft build.">
+  <meta property="og:url" content="https://harrywuxh.github.io/ridge-and-rill/showcase.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://harrywuxh.github.io/ridge-and-rill/images/ridge.jpg">
+  <meta property="og:image:alt" content="The mountain city towers above a market at dusk.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="gallery.css?v=110">
+  <script defer src="showcase.js?v=110"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="./">Ridge <i>&amp;</i> Rill <span lang="zh-CN">山城营造录</span></a>
+  <nav aria-label="Showcase">
+    <a href="./">Home · 主页</a><a href="#ferry">Ferry · 麦帆渡</a>
+    <a href="#city-title">City · 山城</a><a href="./#start">Codex · 安装</a>
+  </nav>
+</header>
+<main>
+  <h1 class="visually-hidden">Showcase · 山城营造录作品集</h1>
+  <section id="ferry" aria-labelledby="ferry-title">
+    <div class="intro">
+      <div>
+        <p class="kicker">01 / Wheatsail Ferry · 麦帆渡</p>
+        <h2 id="ferry-title">Find the door from the water<span lang="zh-CN">从船上，怎么看出该往哪里走？</span></h2>
+      </div>
+      <div>
+        <p>From the lake you can pick out a green bell tower. On foot, the gap between the awnings frames the hall. Draw the trip from boat to workshop before setting down houses. The gap is part of the plan.</p>
+        <p lang="zh-CN">湖上先认青顶钟楼，走上码头，棚檐之间正好露出公共厅。先画卸货到工坊的路线，让去农田的路另过溪桥。两间房之间留多宽，取决于人要走到哪里、看见什么。</p>
+      </div>
+    </div>
+    <div class="pair">
+      <figure><a href="images/lake.jpg"><img loading="lazy" width="1920" height="1215" src="images/lake.jpg" alt="A red-sailed boat approaches a village of timber gables, wheat fields and a windmill."></a><figcaption>On approach · a landmark <span lang="zh-CN">远看轮廓</span></figcaption></figure>
+      <figure><a href="images/arrival.jpg"><img loading="lazy" width="1280" height="775" src="images/arrival.jpg" alt="At walking height, two canvas awnings frame the doors to the hall."></a><figcaption>At eye level · a clear doorway <span lang="zh-CN">近看门前留白</span></figcaption></figure>
+    </div>
+    <p class="credits">Wheatsail Ferry began in a fresh agent session, without the city project. The final images include custom modeling and rendering.<br><span lang="zh-CN">麦帆渡从独立会话起步，未提供山城工程。成图经过额外建模与渲染。</span></p>
+  </section>
+  <section id="bays" aria-labelledby="bay-title">
+    <div class="intro">
+      <div>
+        <p class="kicker">02 / Span study · 开间推演</p>
+        <h2 id="bay-title">One block too many<span lang="zh-CN">多出来的一格，放在哪里？</span></h2>
+      </div>
+      <div>
+        <p>Three equal openings, each at least eight blocks clear. Four one-block piers. Both ends must match. Work out the empty space before choosing the stone.</p>
+        <p lang="zh-CN">三跨等宽，每跨至少净宽八格，共用四根单格柱，两端整格对称。先把空的地方算明白，再挑石材。</p>
+      </div>
+    </div>
+    <div class="study">
+      <div class="drawing">
+        <div class="ruler"><span>Elevation · 立面示意</span><span id="measure">28 blocks · 28 格</span></div>
+        <div id="elevation" aria-hidden="true"></div>
+        <div class="ruler"><span>1 grid unit · 一格一方块</span><span id="sum">4 + 3 × 8 = 28</span></div>
+      </div>
+      <div class="controls">
+        <fieldset hidden>
+          <legend>Frontage · 总长（格）</legend>
+          <div class="choices">
+            <label><input type="radio" name="length" value="28" checked><span>28</span></label>
+            <label><input type="radio" name="length" value="29"><span>29</span></label>
+            <label><input type="radio" name="length" value="30"><span>30</span></label>
+          </div>
+        </fieldset>
+        <div role="status" aria-atomic="true">
+          <h3 id="verdict">Equal spans · 三跨等宽</h3>
+          <p id="result">Piers at 0, 9, 18 and 27. Eight clear blocks between each pair.</p>
+          <p id="result-zh" lang="zh-CN">从零起算，柱位在 0、9、18、27。三跨各空八格，端部没有余量。</p>
+        </div>
+        <noscript>29 leaves one unpaired block. At 30, reserve one at each end. 29 格无法平分余量，30 格两端各留一格。</noscript>
+      </div>
+    </div>
+  </section>
+  <section aria-labelledby="city-title">
+    <div class="intro">
+      <div>
+        <p class="kicker">03 / The mountain city · 山城</p>
+        <h2 id="city-title">Build the turn first<span lang="zh-CN">先搭一跨，再拐一个弯</span></h2>
+      </div>
+      <div>
+        <p>Share the corner pier. Recess the inner face for shadow and finish the back. Look up from both approaches before repeating a bay. At the threshold, the lights leave the street axis and follow the corridor.</p>
+        <p lang="zh-CN">转角只立一根共用柱。外圈定轮廓，拱腹退一格留阴影，背面也收口。从两个方向仰看檐底，再延伸整排。进了门槛，灯位就改按走廊自身的中线排布。</p>
+      </div>
+    </div>
+    <figure><a href="images/ridge.jpg"><img loading="lazy" src="images/ridge.jpg" width="2880" height="1462" alt="The mountain city gate and towers above the market."></a><figcaption>South gate at dusk <span lang="zh-CN">正门暮色</span></figcaption></figure>
+    <div class="pair">
+      <figure><a href="images/market.jpg"><img loading="lazy" width="1920" height="1079" src="images/market.jpg" alt="A tiered stone fountain among striped awnings and rows of crops."></a><figcaption>The approach · keep stalls off the path <span lang="zh-CN">摊位让出转角</span></figcaption></figure>
+      <figure><a href="images/arcade.jpg"><img loading="lazy" width="1920" height="1097" src="images/arcade.jpg" alt="A line of amber lanterns leads through the stone arches."></a><figcaption>Under the arch · follow the axis <span lang="zh-CN">廊内自成一轴</span></figcaption></figure>
+    </div>
+    <figure><a href="images/terraces.jpg"><img loading="lazy" width="2880" height="1508" src="images/terraces.jpg" alt="White towers and a silver tree above a descending chain of courtyard pools."></a><figcaption>Water court · trace the bank from end to end <span lang="zh-CN">白塔水院，沿岸查看接头和落差</span></figcaption></figure>
+  </section>
+  <section aria-labelledby="check-title">
+    <div class="intro">
+      <div>
+        <p class="kicker">04 / Field checks · 完工巡检</p>
+        <h2 id="check-title">Walk it both ways<span lang="zh-CN">去时看路，回来查漏</span></h2>
+      </div>
+      <div>
+        <p>A perfect centerline can hide a missing corner. In a scratch model, remove the outer block of a three-wide turn. Does the check catch it? Fix it, then test the whole width on both approaches.</p>
+        <p lang="zh-CN">三格宽的路，中线能走，转角外沿却可能是坑。在离线副本里故意挖掉外角一格，确认检查能发现它。修好后从两头重走，连路肩一起查。</p>
+      </div>
+    </div>
+    <div class="pair">
+      <figure><a href="images/bridge.jpg"><img loading="lazy" width="1280" height="731" src="images/bridge.jpg" alt="A low stone arch spans the stream by the mill."></a><figcaption>At the bank · clearance and support <span lang="zh-CN">桥下看水，桥头查落脚</span></figcaption></figure>
+      <figure><a href="images/evening.jpg"><img loading="lazy" width="1280" height="790" src="images/evening.jpg" alt="Cottage windows and lanterns mark the route from the docks after sunset."></a><figcaption>After dark · light the next turn <span lang="zh-CN">夜间找下一处转向</span></figcaption></figure>
+    </div>
+    <div class="checks">
+      <div><h3>Offline · 离线</h3><p>Test the full width, stair directions and protected edges.</p><p lang="zh-CN">重读合稿，检查全宽、楼梯朝向和保护区。</p></div>
+      <div><h3>In game · 实机</h3><p>Read back the work and its neighbors after updates settle.</p><p lang="zh-CN">等水流稳定，复核目标与周边拼角、栏墙及照明。</p></div>
+      <div><h3>Reopen · 重载</h3><p>Save and reopen, then compare the same footprint again.</p><p lang="zh-CN">存盘重开后复测相同范围。只重连不能证明已重载。</p></div>
+    </div>
+  </section>
+  <aside><nav aria-label="Start here"><a href="./#start">Install in Codex · 安装技能</a><a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/SHOWCASE.md">Field notes · 幕后取舍 ↗</a></nav></aside>
+</main>
+<footer>
+  <p>Offline renders © 2026 HarryWuxh. All rights reserved. No game captures, worlds or shaders included. 宣传图保留版权，非实机截图。</p>
+  <p>Independent community project, not affiliated with or approved by Mojang or Microsoft.</p>
+  <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/SHOWCASE.md">Field notes &amp; credits</a> · <a href="lucide/LICENSE">Lucide icons</a>
+</footer>
+</body>
+</html>

@@ -1,31 +1,42 @@
-# Ridge & Rill | Building in Minecraft with an AI agent skill
+# Reading a build · 看图学营造
 
-[Full gallery / 在线图册](https://harrywuxh.github.io/ridge-and-rill/) · [Skill / 技能](https://github.com/HarryWuxh/ridge-and-rill/releases/latest) · [中文入门](README.zh-CN.md)
+[Interactive study / 试排三跨](https://harrywuxh.github.io/ridge-and-rill/showcase.html#bays) · [Skill / 技能](minecraft-build/SKILL.md) · [English](README.md) · [中文入门](README.zh-CN.md)
 
-Ask Codex to plan a lakeside workshop around the tree you want to keep. Get a layer guide to follow by hand, or let your agent join a compatible Bedrock world, check the site and build with your approval. [Connect your agent](minecraft-build/references/connect.md).
+Use each view to ask one question. An image can show a sightline. You still need geometry to prove clearance, and a loaded game to verify water and neighbor updates.
 
-山城营造录是一款用 Codex 等 Agent 建造 Minecraft 建筑的开源 Skill。让它沿着湖岸为你设计工坊，保留门前的大树。可以拿逐层图自己搭，也可以让它在兼容的基岩版世界中先查场地，经你确认再施工。[从安装到第一块地坪](minecraft-build/references/connect.zh-CN.md)。
-
-## The mountain city · 第一期山城
-
-[![The market at the foot of the mountain](docs/images/market.jpg)](docs/images/market.jpg)
-
-[01 正门暮色](docs/images/ridge.jpg) · [02 山脚集市](docs/images/market.jpg) · [03 廊下灯火](docs/images/arcade.jpg) · [04 白塔水院](docs/images/terraces.jpg)
-
-The gate is visible from the market. At the keep the view changes scale:
-even bays and lights follow the corridor's own axis. Four new camera views of
-the phase-one offline model, rendered with custom lighting and atmospheric haze.
+每个视角只回答一个问题。效果图能说明视线，不能替代净空检查、水流稳定后的回读或存盘重开复验。
 
 ## Wheatsail Ferry · 麦帆渡
 
 [![Looking from the landing between the market awnings](docs/images/arrival.jpg)](docs/images/arrival.jpg)
 
-[05 湖上远望](docs/images/lake.jpg) · [06 从码头上岸](docs/images/arrival.jpg) · [07 溪桥](docs/images/bridge.jpg) · [08 暮色归航](docs/images/evening.jpg)
+A separate agent started from a fresh brief without the mountain city project or chat. The settlement then went through additional modeling, rendering and review. 麦帆渡从独立会话起步，之后经过建模、渲染与复核。
 
-A separate agent started with the skill and a fresh brief. It had no access to
-the mountain city conversation or project. The offline settlement and its
-renders involved additional custom modeling, rendering and review. A green
-bell tower guides arrivals; the bridge carries a separate route to the fields.
+| View / 机位 | Decision / 取舍 | Check / 换个条件再看 |
+| --- | --- | --- |
+| [Lake 湖心](docs/images/lake.jpg) | Let one tower break the skyline. 钟塔露出屋脊。 | Can you still steer by the silhouette alone? 去掉颜色，还认得方向吗？ |
+| [Landing 码头](docs/images/arrival.jpg) | Frame the hall with the gap between awnings. 棚檐之间留出公共厅。 | Lower the camera to walking height. 人眼高度，摊位挡不挡门？ |
+| [Bridge 溪桥](docs/images/bridge.jpg) | Give the fields their own route. 农路分流。 | Trace a harvest trip without crossing a bedroom. 收成入库是否绕进民居？ |
+| [Return 归航](docs/images/evening.jpg) | Mark the landing with light. 夜里先认出落脚处。 | Can you find the next turn without lighting the entire shore? 不照亮整岸，还能找出下个转向吗？ |
+
+## The mountain city · 第一期山城
+
+[![The market at the foot of the mountain](docs/images/market.jpg)](docs/images/market.jpg)
+
+| View / 机位 | Decision / 取舍 | Check / 换个条件再看 |
+| --- | --- | --- |
+| [Gate 城门](docs/images/ridge.jpg) | Give the approach a destination. 用轮廓交代去向。 | Does a secondary tower compete with the entrance? 次塔是否抢过主入口？ |
+| [Market 山脚](docs/images/market.jpg) | Keep stalls beside the route. 让摊位留在路肩。 | Test the outside of the turn, not only its center. 检查弯外侧净宽和落脚。 |
+| [Arcade 廊下](docs/images/arcade.jpg) | Light each corridor on its own axis. 地灯按廊内中轴布置。 | Check paired positions across the threshold. 走过门槛再看灯带是否跑偏。 |
+| [Water court 水院](docs/images/terraces.jpg) | Keep a continuous edge to the water. 岸线避开突出平台。 | Look back from downstream and check support under the lip. 从下游回看跌水和承托。 |
+
+## A closer look · 幕后推演
+
+In the [interactive span study](https://harrywuxh.github.io/ridge-and-rill/showcase.html#bays), four shared piers leave three eight-block openings on a frontage of 28. One more block breaks the symmetry. These are illustrative dimensions, not a survey or a rule for every build.
+
+在[开间试排](https://harrywuxh.github.io/ridge-and-rill/showcase.html#bays)里，一跨样段要兼顾两面和转角。用同一根角柱，外圈定轮廓，拱腹退一格接阴影，背面收口。示例尺寸用来说明取舍，不是每个项目必须照抄的规格。
+
+[From observation to a test / 从观察到检验](minecraft-build/references/regression.md) · [Record a decision / 记录决策](minecraft-build/assets/build-record.md)
 
 **Image credits:** Offline block-model renders, © 2026 HarryWuxh. All rights
 reserved. Share the gallery link; permission is required to reuse the artwork.
