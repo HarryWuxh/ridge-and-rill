@@ -1,58 +1,73 @@
-# Ridge & Rill · 山城营造录
+# 山城营造录 · 用 Codex 等 AI Agent 建造 Minecraft 建筑的 Skill
 
-一个面向 Minecraft 建造的开源 Agent 技能。先想清楚玩家从哪里来、要走到哪里，再决定山路怎么转弯、拱廊在哪里共柱、夜里哪一级台阶需要照亮。
+**告诉 Agent 你想建什么。** `minecraft-build` 能把一句需求变成选址方案、逐层蓝图和方块清单。在兼容的 **Minecraft 基岩版**世界里，本机上的 Codex 还能通过局域网加入游戏，检查场地，经你确认后放置方块，再核对成品。
 
-[English](README.md) · [下载完整技能包](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip) · [八幅作品图](https://harrywuxh.github.io/ridge-and-rill/) · [在线试读逐层图](https://harrywuxh.github.io/ridge-and-rill/island-home.html)
+[English](README.md) · [安装到 Codex](#安装到-codex) · [接入游戏](#接入游戏) · [下载完整包](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip) · [八幅作品图](https://harrywuxh.github.io/ridge-and-rill/)
 
-[![山城暮景：从正门镇望向城门、主堡与白塔](docs/images/ridge.jpg)](https://harrywuxh.github.io/ridge-and-rill/)
+[![从正门镇看山城，第一期方块模型离线渲染](docs/images/ridge.jpg)](https://harrywuxh.github.io/ridge-and-rill/)
 
-*第一期山城，从正门镇回看。按离线方块模型渲染，并非 Switch 实拍。*
+> “给我建一座临湖生存基地。保留东边的大树，工坊放在码头旁边，让我看看晚上从船上回家的路线。先出设计，等我确认再动工。”
 
-**非官方项目，未获 Mojang 或 Microsoft 批准，也与二者无关联。**
+## 安装到 Codex
 
-## 从一座小屋开始
+在电脑上用 Codex 打开一个本地项目，把这句话发到 **Codex 对话框**，不用打开终端：
 
-**自己搭。** 打开[湖边小屋逐层图](https://harrywuxh.github.io/ridge-and-rill/island-home.html)，以门廊地板中心为基准，先核对 88 个承托位置，再从地板搭到屋脊。看图不需要登录、连接游戏或安装开发工具。
-
-**让 Agent 协助。** 解压[完整包](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)，将整个 `minecraft-build/` 文件夹放入 Agent 的技能目录，或直接让它读取 [SKILL.md](minecraft-build/SKILL.md)。在 Codex 中可放到 `$HOME/.codex/skills/minecraft-build/`，再开一个新会话。不要只复制单个 Markdown 文件。
-
-> 用 $minecraft-build 帮我设计一座湖边生存小屋。可用 13 × 17 格，门朝南，保住东边的大树。给我码头到工坊的路线、顺坡剖面和前三层搭法。没有测过的地形标成假设，只做离线设计。
-
-**导出自己的图纸。** 在解压目录的上一级运行，Python 3.9+ 标准库即可：
-
-```sh
-cd minecraft-build
-python3 -I -S -B scripts/bundle.py verify
-python3 -I -S -B scripts/build.py check
-python3 -I -S -B scripts/build.py list
-python3 -I -S -B scripts/layers.py market --turn 90 --out ../market.html
+```text
+$skill-installer 请安装 https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build 中的 minecraft-build 技能。
 ```
 
-打开 `market.html` 看转过 90 度的集市敞棚。换件时从 `list` 选 ID，或在本地打开 `assets/details/index.html` 看图鉴。每次导出使用新文件名。
+新开会话，输入 `$minecraft-build` 选择技能。没看到就重启 Codex。[手动安装和其他 Agent](minecraft-build/references/connect.zh-CN.md#安装) · [Codex 技能说明](https://developers.openai.com/codex/skills/)
 
-## 选一项工作
+## 接入游戏
 
-| 想解决的问题 | 从这里开始 |
-| --- | --- |
-| 道路如何绕山、广场怎么留白 | [尺度与设计](minecraft-build/references/design.md) · [实例与取舍](minecraft-build/references/place.md) |
-| 如何复用整栋、拱门和室内细节 | [70 件蓝图、105 张技术图](minecraft-build/references/details.md) · [逐层图工具](minecraft-build/scripts/layers.py) |
-| 拱廊转角、楼梯、灯位有没有冲突 | [17 个白模构件](minecraft-build/references/kit.md) · [巡检矩阵](minecraft-build/references/regression.md) |
-| 拆路后怎么恢复山体与植被 | [建造记录](minecraft-build/assets/build-record.md) · [测绘、回滚与重载](minecraft-build/references/field.md) |
+装好技能后，Agent 就能设计建筑。要在游戏里放方块，按自己的设备选一条路：
 
-## 从山城到麦帆渡
+| 你手上的环境 | 谁来放方块 | 下一步 |
+| --- | --- | --- |
+| 本机 Codex 和兼容的基岩版局域网世界 | Agent 以 `LocalBuilder` 身份进服，无需行为包 | [局域网直连](#局域网直连) |
+| 基岩版支持导入行为包和使用命令 | Agent 出包，你在游戏里执行，无需直连 | [行为包施工](#行为包施工) |
+| Java 版、无法接入的主机或还没打开游戏 | Agent 出图，你照图搭建 | [试读小屋逐层图](https://harrywuxh.github.io/ridge-and-rill/island-home.html) |
 
-[![麦帆渡：从水面看码头、市集、钟楼和风磨](docs/images/lake.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ferry)
+### 局域网直连
 
-**麦帆渡**是一次独立试用。新 Agent 没有拿到山城工程或历史对话，只从技能起步。沿栈桥上岸，两顶棚之间就是公厅；从石桥去农田也不需要穿过民居。
+1. **游戏里**：先备份，在测试副本的主世界中操作。在多人游戏设置中打开多人游戏和对局域网玩家可见的选项。保持世界开启，电脑与开世界的设备使用同一个可信局域网，记下**开世界那台设备**的内网 IPv4 和实际游戏端口。
+2. **电脑上**：使用能运行本地命令并访问局域网的 Agent，准备 Python 3.9+ 和 Go 1.25+。随包客户端匹配协议 `2259`（`1.26.70`），目标要允许本地访客。[怎么看地址、端口和兼容条件](minecraft-build/references/connect.zh-CN.md#开世界)。
+3. **回到 Codex**：在自己的私密会话里将 `HOST:PORT` 换成上面的地址和端口，再发这句话：
 
-两组作品都使用了额外的设计和离线渲染工作。公开包提供可复用构件，不包含整个世界存档、宣传渲染器、游戏材质或光影包。[查看取景说明](SHOWCASE.md)。
+```text
+$minecraft-build 用随包的局域网客户端连接我的基岩版测试世界 HOST:PORT。需要时先在本机编译。只授权 identify，返回世界名、指纹和权限就停下，不检查场地、不放方块。
+```
 
-## 可选的游戏施工
+**怎么知道连上了？** 看到 `world=... fingerprint=... permission=...` 后，先和游戏里的世界名对照。客户端每次执行完都会离开，不需要一直挂在世界里。[连不上时按现象排查](minecraft-build/references/connect.zh-CN.md#排查)。
 
-[首发下载](https://github.com/HarryWuxh/ridge-and-rill/releases/latest)提供完整包，也可单独获取包内的 `Builder.mcpack`。行为包清单声明最低版本 `1.21.130`、`@minecraft/server 2.3.0`，不代表已在所有设备实测，也不是 Switch 直装工具。Java 版可以参考设计，命令和状态需另行适配。
+### 第一次试建：9 × 7 铜石地坪
 
-只在能恢复的**测试副本**中启用一份行为包。获授权的管理员可先用 `/scriptevent mb:list 1` 查看清单，再按[入门指南](minecraft-build/START.md)检查 `inlay` 小地坪。自定义模型和可选局域网客户端见[施工手册](minecraft-build/references/portable.md)。只在有承托的空位新增，不自动挖地、搬物品或放水。认可方案不等于授权施工；中断后先复测，保存重开后再巡检。
+<img src="minecraft-build/assets/details/views/inlay-main.webp" width="300" alt="63 格铜石地坪俯视图">
 
-[如何贡献](CONTRIBUTING.md) · [反馈问题](https://github.com/HarryWuxh/ridge-and-rill/issues) · [安全说明](SECURITY.md)
+选一片远离出生点的平整石地，锚点取**地面中心上方第一格空气**。把示例坐标换成你的位置，保持区块加载，玩家和其他实体都退到施工范围及外围两格之外。
 
-原创代码、文档与蓝图采用 [MIT](LICENSE)；宣传图由 HarryWuxh 保留版权，第三方依赖沿用各自许可。[授权范围](minecraft-build/NOTICE.md)。
+```text
+$minecraft-build 世界名已核对。使用刚才的指纹，在 100 65 100 预排 inlay，旋转 0 度，地基是 stone。只运行 check，告诉我施工边界和冲突，等我确认。
+```
+
+示例会检查 63 格地基和 63 格空位。出现 `Clear.` 表示预检通过，这时还没有放置方块。[如何授权操作员、确认施工、保存重开后复查](minecraft-build/references/connect.zh-CN.md#试建)。
+
+### 行为包施工
+
+在支持导入的设备上用基岩版打开 [Builder.mcpack](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/Builder.mcpack)。进入测试副本的设置，激活行为包并启用命令。以主世界操作员身份在游戏聊天栏输入 `/scriptevent mb:list 1`，看到蓝图 ID 列表就说明行为包可用了。[用同一块地坪做预检和施工](minecraft-build/references/connect.zh-CN.md#行为包)。
+
+公开工具只在有承托的空位新增，不拆旧、不搬运物品、不自动放水。请使用可恢复的测试副本，两种方式都不保证能在任意 Switch 世界直连或导入。
+
+## 从一座小屋到一整个聚落
+
+[![麦帆渡，从湖面望向钟楼、磨坊和农田](docs/images/lake.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ferry)
+
+**麦帆渡**由一个没有接触过山城工程和历史对话的新 Agent 从零设计。从码头上岸，透过两顶彩棚就能看见公厅；从桥头去农田，无需穿过民居。[八幅离线渲染图和取景说明](SHOWCASE.md)。下载包不含完整世界或宣传渲染器。
+
+- [70 件蓝图、105 张技术图](minecraft-build/references/details.md)：本地打开 `assets/details/index.html` 选件，或[导出旋转后的逐层图](minecraft-build/references/connect.zh-CN.md#离线)。
+- [动线规划](minecraft-build/references/place.md) · [转角试排](minecraft-build/references/kit.md) · [楼梯、照明和水系巡检](minecraft-build/references/regression.md) · [回滚记录](minecraft-build/assets/build-record.md)。
+- [参与贡献](CONTRIBUTING.md) · [反馈问题](https://github.com/HarryWuxh/ridge-and-rill/issues) · [安全说明](SECURITY.md)。
+
+原创代码、文档与蓝图采用 [MIT](LICENSE)，宣传图由 HarryWuxh 保留版权。[第三方许可](minecraft-build/NOTICE.md)。
+
+独立社区项目，与 Mojang 或 Microsoft 无关联，未经两者批准。

@@ -8,12 +8,12 @@
 }
 * {box-sizing:border-box; letter-spacing:0}
 body {margin:0; font: 16px/1.6 system-ui, sans-serif; color:var(--paper); background:var(--ink)}
-h1,h2,p,figure {margin:0}
-h1,h2 {font:normal 36px/1.18 Georgia, "Songti SC", serif; text-wrap:balance}
+h1,h2,h3,p,figure {margin:0}
+.brand,h1,h2 {font:normal 36px/1.18 Georgia, "Songti SC", serif; text-wrap:balance}
 h2 {font-size:50px}
-h1 i, b {color:var(--accent)}
-h1 span,h2 span {font-size:17px; color:var(--muted)}
-h1 span {margin-left:12px}
+.brand i, b {color:var(--accent)}
+.brand span,h2 span {font-size:17px; color:var(--muted)}
+.brand span {margin-left:12px}
 h2 span {display:block; margin-top:14px; font-size:21px}
 header,nav,figcaption {display:flex; align-items:center; flex-wrap:wrap}
 header {justify-content:space-between; padding:20px var(--gutter); gap:16px}
@@ -21,13 +21,38 @@ nav {gap:10px 26px; font-size:15px}
 a {color:inherit; text-underline-offset:5px; text-decoration-color:#70827b}
 header a {text-decoration:none}
 a:hover,a:focus-visible {color:var(--accent); text-decoration:underline}
-figure a {display:block; cursor:zoom-in}
+figure a:has(img) {display:block; cursor:zoom-in}
 img {width:100%; height:auto; display:block}
 figcaption {gap:6px 14px; font-size:16px; padding:15px 0 0}
 figcaption b {font:14px ui-monospace, monospace}
 figcaption span,small,p[lang] {color:var(--muted)}
 figcaption span,small {font-size:14px}
 small {margin-left:auto}
+.panorama {position:relative; isolation:isolate}
+.panorama img {height:clamp(610px,76svh,1000px); object-fit:cover; object-position:50% 39%}
+.headline {position:absolute; inset:auto auto 0 0; padding:0 var(--gutter) 42px; color:white; text-shadow:0 2px 6px #000,0 2px 15px #000}
+.panorama::after {position:absolute; content:""; inset:0; pointer-events:none; box-shadow:inset 190px -210px 160px -85px #081510bf; z-index:1}
+.headline {z-index:2}
+h1 {font-size:64px; line-height:1.02}
+.headline p {max-width:525px; font-size:18px; margin-top:16px; font-weight:500}
+.headline p[lang] {font-size:15px; color:inherit; margin-top:6px}
+.headline nav {margin-top:24px; font-weight:600}
+.primary {text-decoration:none; text-shadow:none; padding:11px 16px; background:var(--accent); color:var(--ink); border-radius:4px}
+.primary:is(:hover,:focus-visible) {color:var(--ink); background:#ffd6a6}
+#start {padding-block:48px}
+.guide {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5%; margin-top:34px}
+.guide h3 {font-size:19px; color:var(--accent)}
+.guide p {margin-top:10px}
+.guide nav {margin-top:10px}
+.guide code {font:14px/1.65 ui-monospace,monospace; overflow-wrap:anywhere}
+.prompt {position:relative; background:#202e29; margin:18px 0; padding:14px 58px 14px 16px; border-left:2px solid var(--accent)}
+.prompt code {user-select:all}
+.prompt button {position:absolute; right:4px; top:4px; width:42px; height:42px; cursor:pointer; border:0; background:center / 20px no-repeat url(lucide/icons/copy.svg); filter:invert(1)}
+.prompt button.copied {background-image:url(lucide/icons/check.svg)}
+.prompt button:hover {background-color:#0001}
+.feedback:not(:empty) {position:fixed; bottom:12px; right:12px; max-width:90%; padding:10px 16px; background:var(--paper); color:var(--ink); z-index:3}
+.alternatives {margin-top:32px; border-top:1px solid #42524c; padding-top:20px}
+.alternatives span {display:block; color:var(--muted); margin-top:6px}
 .cover figcaption {padding:16px var(--gutter); border-bottom:1px solid #42524c}
 section,aside,footer {max-width:1620px; margin:auto; padding:0 var(--gutter)}
 .intro {display:grid; grid-template-columns: 45fr 55fr; column-gap:30px; align-items:start; padding:70px 0 44px}
@@ -43,7 +68,11 @@ aside nav {justify-content:center; color:var(--accent)}
 footer {padding-block:30px; font-size:14px; color:var(--muted)}
 footer a {display:inline-block; margin-top:10px}
 @media (max-width: 880px) {
-  h1 {font-size:31px}
+  .brand {font-size:31px}
+  h1 {font-size:48px}
+  .guide {grid-template-columns:minmax(0,1fr); gap:26px}
+  .panorama img {height:570px}
+  .panorama::after {box-shadow:inset 0 -310px 205px -80px #081510ed}
   h2 {font-size:36px}
   header {padding-block:16px}
   nav {font-size:14px; gap:8px 16px}
@@ -57,8 +86,15 @@ footer a {display:inline-block; margin-top:10px}
   aside {padding-block:32px}
 }
 @media (max-width: 580px) {
-  h1 {font-size:27px}
-  h1 span {font-size:15px; margin-left:6px}
+  .brand {font-size:27px}
+  h1 {font-size:34px}
+  .panorama img {height:auto; object-fit:contain}
+  .panorama::after {content:none}
+  .headline {position:static; padding:24px var(--gutter); text-shadow:none}
+  .headline p {font-size:16px}
+  .headline p[lang] {font-size:14px; color:var(--muted)}
+  #start {padding-block:30px}
+  .brand span {font-size:15px; margin-left:6px}
   nav {font-size:13px; gap:8px 12px}
   small {margin-left:0; flex-basis:100%}
   h2 {font-size:32px}

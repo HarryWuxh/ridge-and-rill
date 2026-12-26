@@ -1,6 +1,12 @@
-# Ridge & Rill · 建造指南
+# 山城营造录 · 用 Codex 等 AI Agent 建造 Minecraft 建筑的 Skill
 
-非官方 Minecraft 建造技能。NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+让 Agent 规划场地、输出逐层蓝图，或在兼容的基岩版局域网中检查场地，经你授权后施工和复查。
+
+[中文接入指南](references/connect.zh-CN.md) · [English: connect your agent](references/connect.md) · [手搭小屋](assets/island-home.html)
+
+装好技能后，可直接发给 Codex：
+
+> 使用 $minecraft-build 读接入指南，先问我游戏版本、开世界的设备和希望由谁放方块。检查本机条件，推荐直连、行为包或离线图纸中的一条。先别进服。
 
 [项目主页](https://github.com/HarryWuxh/ridge-and-rill) · [MIT 许可](LICENSE) · [授权范围与第三方声明](NOTICE.md)
 
@@ -48,3 +54,5 @@ python3 -I -S -B scripts/build.py list
 ```
 
 `verify` 对照正式压缩包中的文件校验表；不是电子签名。开发目录没有发布校验表时只执行后两条。完整资产、预览与客户端源码都在包内，日常生成清单不用安装 pip 包。
+
+独立社区项目，与 Mojang 或 Microsoft 无关联，未经两者批准。

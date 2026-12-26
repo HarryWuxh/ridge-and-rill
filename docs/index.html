@@ -3,31 +3,69 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ridge &amp; Rill · 山城营造录</title>
-  <meta name="description" content="Eight offline renders from two builds. Explore a mountain city and Wheatsail Ferry, then try the open-source building skill for Minecraft.">
-  <meta property="og:title" content="Ridge &amp; Rill · 山城营造录">
-  <meta property="og:description" content="Two settlements, eight views, 70 reusable blueprints. An unofficial building skill for Minecraft.">
+  <title>Ridge &amp; Rill | An AI agent skill for building in Minecraft with Codex · 山城营造录</title>
+  <meta name="description" content="Install the minecraft-build skill in Codex. Design with 70 blueprints or let a local agent join a compatible Minecraft Bedrock world and build with your approval.">
+  <meta property="og:title" content="Ridge &amp; Rill | An AI agent skill for building in Minecraft">
+  <meta property="og:description" content="Tell Codex what to build. Get a layer guide or connect to Bedrock and check the site before placing blocks.">
   <meta property="og:url" content="https://harrywuxh.github.io/ridge-and-rill/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://harrywuxh.github.io/ridge-and-rill/images/ridge.jpg">
   <meta property="og:image:alt" content="The mountain city towers above a market at dusk.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="gallery.css">
+  <script defer src="guide.js"></script>
 </head>
 <body>
 <header>
-  <h1>Ridge <i>&amp;</i> Rill <span lang="zh-CN">山城营造录</span></h1>
-  <nav aria-label="Gallery">
-    <a href="#ridge">Mountain city</a><a href="#ferry">Wheatsail Ferry</a>
-    <a href="island-home.html">Layer guide</a>
+  <a class="brand" href="#ridge">Ridge <i>&amp;</i> Rill <span lang="zh-CN">山城营造录</span></a>
+  <nav aria-label="Project">
+    <a href="#start">Connect Codex</a><a href="#ferry">Wheatsail Ferry</a>
+    <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/README.zh-CN.md" lang="zh-CN">中文入门</a>
     <a href="https://github.com/HarryWuxh/ridge-and-rill">GitHub ↗</a>
   </nav>
 </header>
 <main>
   <figure class="cover" id="ridge">
-    <a href="images/ridge.jpg"><img src="images/ridge.jpg" width="2880" height="1462" fetchpriority="high" alt="Behind the gate market, a dark timber gatehouse and four illuminated towers rise from the cliff at dusk."></a>
+    <div class="panorama">
+      <a href="images/ridge.jpg"><img src="images/ridge.jpg" width="2880" height="1462" fetchpriority="high" alt="Behind the gate market, a dark timber gatehouse and four illuminated towers rise from the cliff at dusk."></a>
+      <div class="headline">
+        <h1>An AI agent skill for<br>building in Minecraft</h1>
+        <p>Tell Codex what to build. Get a blueprint or let your agent join a compatible Bedrock world and build with your approval.</p>
+        <p lang="zh-CN">用 Codex 设计建筑、生成蓝图，也能接入基岩版世界，经你确认后施工。</p>
+        <nav aria-label="Start here">
+          <a class="primary" href="#start">Connect Codex · 接入游戏</a>
+          <a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip">Download ZIP</a>
+        </nav>
+      </div>
+    </div>
     <figcaption><b>01</b> South gate at dusk <span lang="zh-CN">正门暮色</span><small>Offline block render · 离线渲染</small></figcaption>
   </figure>
+  <section id="start" aria-labelledby="start-title">
+    <h2 id="start-title">Your first build <span lang="zh-CN">用 Agent 试建第一块地坪</span></h2>
+    <div class="guide">
+      <div>
+        <h3>01 &nbsp; Install in Codex · 安装</h3>
+        <p>Open a local project and send this in Codex chat.</p>
+        <p lang="zh-CN">打开本地项目，在 Codex 对话框里发送以下内容。</p>
+        <div class="prompt"><code>$skill-installer Install the minecraft-build skill from https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build</code></div>
+        <p>Start a new chat and select <code>$minecraft-build</code>. <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#installation">Other agents</a></p>
+        <p lang="zh-CN">新开会话选择技能。<a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#安装">其他 Agent 和手动安装</a></p>
+      </div>
+      <div>
+        <h3>02 &nbsp; Connect to Bedrock · 直连</h3>
+        <p>Open a test copy on your LAN. Use local Codex with Python 3.9+ and Go 1.25+. Replace <code>HOST:PORT</code> with the host’s private IPv4 and port.</p>
+        <p lang="zh-CN">打开局域网测试副本，替换房主设备的内网地址和端口。先核对世界名，不放方块。</p>
+        <div class="prompt"><code>$minecraft-build Connect to my Bedrock test world at HOST:PORT using the bundled LAN client. Build the client locally if needed. I authorize identify only. Show me the world name, fingerprint and permission, then stop. Do not check or place blocks.</code></div>
+        <p>Check the returned world name. Then try the 9 × 7 tile.</p>
+        <nav aria-label="Connection manual">
+          <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#host">LAN setup &amp; first build ↗</a>
+          <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#开世界" lang="zh-CN">地址、权限与试建 ↗</a>
+        </nav>
+      </div>
+    </div>
+    <p class="alternatives">No compatible LAN? <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#pack">Import a Bedrock pack</a> or <a href="island-home.html">build by hand</a>. <span lang="zh-CN">无法直连时，<a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#行为包">导入行为包</a>或<a href="island-home.html">照图搭建</a>。</span></p>
+    <p role="status" class="feedback"></p>
+  </section>
   <section aria-labelledby="city-title">
     <div class="intro">
       <h2 id="city-title">The mountain city <span lang="zh-CN">山城</span></h2>
@@ -55,7 +93,7 @@
   </section>
   <aside>
     <h2>Build the lakeside house <span lang="zh-CN">从一座小屋开始</span></h2>
-    <p>Ridge &amp; Rill is an unofficial, open-source building skill for Minecraft. Explore 70 blueprints, or start with one illustrated layer guide.</p>
+    <p>Try a 15-layer house plan, then ask your agent to adapt one of 70 blueprints to your terrain.</p>
     <nav aria-label="Downloads">
       <a href="island-home.html">Layer guide · 逐层图</a>
       <a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip">Download ZIP · 下载技能</a>
@@ -65,8 +103,8 @@
 </main>
 <footer>
   <p>Offline renders © 2026 HarryWuxh. All rights reserved. No game captures, worlds or shaders included. 宣传图保留版权，非实机截图。</p>
-  <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
-  <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/SHOWCASE.md">Field notes &amp; credits</a>
+  <p>Independent community project, not affiliated with or approved by Mojang or Microsoft.</p>
+  <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/SHOWCASE.md">Field notes &amp; credits</a> · <a href="lucide/LICENSE">Lucide icons</a>
 </footer>
 </body>
 </html>

@@ -1,13 +1,10 @@
-# Ridge & Rill · Field notes / 作品取景
+# Ridge & Rill | Building in Minecraft with an AI agent skill
 
 [Full gallery / 在线图册](https://harrywuxh.github.io/ridge-and-rill/) · [Skill / 技能](https://github.com/HarryWuxh/ridge-and-rill/releases/latest) · [中文入门](README.zh-CN.md)
 
-**From a mountain gate to a lakeside landing.** Ridge & Rill is an open-source
-agent skill for planning and building in Minecraft. Try the process on one
-house, inspect the walk to the door, then adapt one of 70 blueprints.
+Ask Codex to plan a lakeside workshop around the tree you want to keep. Get a layer guide to follow by hand, or let your agent join a compatible Bedrock world, check the site and build with your approval. [Connect your agent](minecraft-build/references/connect.md).
 
-**从山门到渡口。** 山城营造录把地形、动线、构造和完工复查放在同一套建造流程里。
-从一座临湖小屋开始，沿着玩家每天会走的那条路，逐层搭出自己的聚落。
+山城营造录是一款用 Codex 等 Agent 建造 Minecraft 建筑的开源 Skill。让它沿着湖岸为你设计工坊，保留门前的大树。可以拿逐层图自己搭，也可以让它在兼容的基岩版世界中先查场地，经你确认再施工。[从安装到第一块地坪](minecraft-build/references/connect.zh-CN.md)。
 
 ## The mountain city · 第一期山城
 
@@ -35,4 +32,4 @@ reserved. Share the gallery link; permission is required to reuse the artwork.
 These are not Switch captures or a promise of in-game graphics. Neither
 complete world is in the download. 宣传图保留版权，欢迎分享图册链接。
 
-NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+Independent community project, not affiliated with or approved by Mojang or Microsoft.

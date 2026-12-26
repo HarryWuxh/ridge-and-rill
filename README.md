@@ -1,58 +1,73 @@
-# Ridge & Rill · 山城营造录
+# Ridge & Rill | An AI agent skill for building in Minecraft
 
-An open-source agent skill for planning and building in Minecraft. Start with the route a player will walk, then work down to the last stair, light and waterline.
+**Tell Codex what you want to build.** The `minecraft-build` skill turns a brief into a site plan, layer-by-layer blueprints and a block list. On a compatible **Minecraft Bedrock** world, your local agent can join over LAN, check the site, place blocks with your approval and verify the result.
 
-[中文说明](README.zh-CN.md) · [Download the skill](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip) · [Gallery](https://harrywuxh.github.io/ridge-and-rill/) · [Try a layer guide](https://harrywuxh.github.io/ridge-and-rill/island-home.html)
+[中文说明](README.zh-CN.md) · [Install in Codex](#install-in-codex) · [Connect to Minecraft](#connect-to-minecraft) · [Download ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip) · [Gallery](https://harrywuxh.github.io/ridge-and-rill/)
 
-[![From the gate market to the illuminated ridge, an offline block-model render](docs/images/ridge.jpg)](https://harrywuxh.github.io/ridge-and-rill/)
+[![From the market to the mountain gate: an offline render of the original city](docs/images/ridge.jpg)](https://harrywuxh.github.io/ridge-and-rill/)
 
-*The mountain city at dusk. Offline render of a long-running build, not a console screenshot.*
+> “Build a lakeside survival base. Keep the oak, put the workshop by the dock and show me the route home at night. Let me review the design before placing anything.”
 
-**Unofficial.** Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+## Install in Codex
 
-## Start small
+Open a local project in Codex. Paste this into **Codex chat**, not the terminal:
 
-**By hand.** Open the [lakeside house](https://harrywuxh.github.io/ridge-and-rill/island-home.html) in a browser. Start at the porch, check the 88 support positions, and build from the floor to the ridge. No login, game connection or Python required to view the plans.
-
-**With an agent.** Extract [minecraft-build.zip](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip). Keep the whole `minecraft-build/` folder together. Place it in your agent's skills directory or point the agent at [SKILL.md](minecraft-build/SKILL.md). For Codex, use `$HOME/.codex/skills/minecraft-build/` and start a new session. The skill and detailed guides are written in Chinese; ask for the response in your language.
-
-> Use $minecraft-build. I have a 13 × 17 lakeshore site, a south entrance and an oak to protect on the east. Show me the walk from dock to workshop, a section through the slope, and the first three layers. State terrain assumptions. Answer in English. Stay offline.
-
-**With Python 3.9+** (standard library, from the extracted folder's parent):
-
-```sh
-cd minecraft-build
-python3 -I -S -B scripts/bundle.py verify
-python3 -I -S -B scripts/build.py check
-python3 -I -S -B scripts/build.py list
-python3 -I -S -B scripts/layers.py market --turn 90 --out ../market.html
+```text
+$skill-installer Install the minecraft-build skill from https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build
 ```
 
-Open `market.html` locally. Pick another ID from `list` or browse `assets/details/index.html` after extracting. Use a new output filename for each plan.
+Start a new chat and select `$minecraft-build`. If it isn't listed, restart Codex. [Manual install or another agent](minecraft-build/references/connect.md#installation) · [Codex skills](https://developers.openai.com/codex/skills/)
 
-## What you get
+## Connect to Minecraft
 
-| Goal | Starting point |
-| --- | --- |
-| Plan a route before choosing a facade | [Space and scale](minecraft-build/references/design.md) · [Examples](minecraft-build/references/place.md) |
-| Choose a build or adapt a detail | [70 local-coordinate blueprints](minecraft-build/assets/details/catalog.json), 105 illustrated views and [layer sheets](minecraft-build/scripts/layers.py) |
-| Test a junction, doorway or stair before committing | [17 study modules](minecraft-build/references/kit.md) · [Inspection matrix](minecraft-build/references/regression.md) |
-| Keep track of a change and its rollback boundary | [Build log](minecraft-build/assets/build-record.md) · [Survey and reload checks](minecraft-build/references/field.md) |
+Choose **one** route. Installing the skill gives the agent the tools; it does not open your world.
 
-## Two field studies
+| What you have | Who places blocks? | Start here |
+| --- | --- | --- |
+| Local Codex + compatible private Bedrock LAN | The agent joins as `LocalBuilder`. No pack needed. | [Connect directly](#direct-lan) |
+| Bedrock with local pack import and commands | You run the agent's plan in game. No direct connection needed. | [Use a behavior pack](#behavior-pack) |
+| Java Edition, an unsupported console, or no game open | You build from the plans. | [Try a house plan](https://harrywuxh.github.io/ridge-and-rill/island-home.html) |
 
-[![Wheatsail Ferry: landing, market, bell tower and windmill](docs/images/lake.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ferry)
+### Direct LAN
 
-**Wheatsail Ferry · 麦帆渡** was designed in a fresh agent session with the skill, without the mountain city project or its conversation. Two market awnings frame the hall from the dock. The field path crosses the stream without passing through a house.
+1. **In Minecraft:** open a backed-up Overworld test copy. Under Multiplayer, enable multiplayer and LAN visibility where supported. Keep it open on the same trusted network as your computer. Find the **host device's** private IPv4 address and actual game port.
+2. **On your computer:** use a local agent with terminal and LAN access, Python 3.9+ and Go 1.25+. The bundled client targets protocol `2259` (`1.26.70`) with local guest access. [Check compatibility and find the address](minecraft-build/references/connect.md#host).
+3. **In Codex:** replace `HOST:PORT` privately with that address and port, then paste:
 
-Both studies use custom design and rendering work on offline block models. The public kit contains reusable components, **not** the complete worlds, promotional renderer, game textures or a shader pack. [See all eight views and how they were made.](SHOWCASE.md)
+```text
+$minecraft-build Connect to my Bedrock test world at HOST:PORT using the bundled LAN client. Build the client locally if needed. I authorize identify only. Show me the world name, fingerprint and permission, then stop. Do not check or place blocks.
+```
 
-## Optional Bedrock tools
+**Connected?** You should get `world=... fingerprint=... permission=...`. The client exits after each request. Compare the world name with your game. If you don't see it, use the [connection checklist](minecraft-build/references/connect.md#troubleshooting).
 
-The [release](https://github.com/HarryWuxh/ridge-and-rill/releases/latest) includes `Builder.mcpack` inside the ZIP and separately. The manifest targets version `1.21.130` or later with `@minecraft/server` `2.3.0`. This is not a device compatibility guarantee or a direct Switch installer. Java players can adapt the designs, not the runtime.
+### First build: a 9 × 7 courtyard tile
 
-On a compatible **disposable copy**, enable just this pack. As an authorized operator, try `/scriptevent mb:list 1`. See the [walkthrough](minecraft-build/START.md) for the small `inlay` preflight and [manual](minecraft-build/references/portable.md) for the optional LAN client. Only use an empty, supported site with a restorable backup and explicit approval. No automatic demolition, inventory transfer or water placement. An interrupted job may be partial. Check it again after saving and reopening.
+<img src="minecraft-build/assets/details/views/inlay-main.webp" width="300" alt="Top view of the 63-block stone and copper inlay">
 
-[Contributing](CONTRIBUTING.md) · [Report a problem](https://github.com/HarryWuxh/ridge-and-rill/issues) · [Security](SECURITY.md)
+Pick an empty site on flat stone, away from spawn. The anchor is the **first air block** above the center. Replace the example coordinates below. Keep the site loaded and players and other entities outside the footprint plus two blocks.
 
-Original code, documentation and blueprints: [MIT](LICENSE). Promotional images: © 2026 HarryWuxh, all rights reserved. Third-party software retains its original licenses. [Notices](minecraft-build/NOTICE.md).
+```text
+$minecraft-build The world name matches. Prepare inlay, rotation 0, at 100 65 100 on stone. Use the fingerprint you just showed me. Run check only. Report the bounds and conflicts, then wait.
+```
+
+At these example coordinates the plan checks 63 supports and 63 empty positions. A passing preflight ends in `Clear.` Nothing has been placed. [Grant operator access, approve placement and verify after reopening](minecraft-build/references/connect.md#build).
+
+### Behavior pack
+
+Open [Builder.mcpack](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/Builder.mcpack) on a compatible Bedrock device, activate it on the test copy and enable commands. As the Overworld operator, type `/scriptevent mb:list 1` in game. A list of blueprint IDs means the pack is listening. [Check and place the same tile](minecraft-build/references/connect.md#pack).
+
+The public tools add blocks on supported, empty sites. They don't demolish existing builds, transfer inventories or place water automatically. Test on a recoverable copy. Neither route is a universal Switch installer.
+
+## From one house to a settlement
+
+[![Wheatsail Ferry, a lakeside settlement with market, mill, farm and timber houses](docs/images/lake.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ferry)
+
+**Wheatsail Ferry** started in a fresh agent session without the original city project or its chat. From the landing you can see the hall between two awnings. A separate bridge takes you straight to the fields. [Eight offline renders and field notes](SHOWCASE.md). The full worlds and cinematic renderer aren't bundled.
+
+- [70 blueprints, 105 views](minecraft-build/assets/details/catalog.json): open `assets/details/index.html` locally or [export a rotated layer guide](minecraft-build/references/connect.md#offline).
+- [Plan a route](minecraft-build/references/place.md) · [Prototype a junction](minecraft-build/references/kit.md) · [Inspect stairs, light and water](minecraft-build/references/regression.md) · [Record a rollback boundary](minecraft-build/assets/build-record.md).
+- [Contribute](CONTRIBUTING.md) · [Issues](https://github.com/HarryWuxh/ridge-and-rill/issues) · [Security](SECURITY.md).
+
+[MIT](LICENSE) for original code, documents and blueprints. Promotional renders © 2026 HarryWuxh, all rights reserved. [Third-party notices](minecraft-build/NOTICE.md).
+
+Independent community project, not affiliated with or approved by Mojang or Microsoft.
