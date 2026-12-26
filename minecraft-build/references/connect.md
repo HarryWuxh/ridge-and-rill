@@ -19,7 +19,7 @@ The agent follows the [setup guide](https://github.com/HarryWuxh/ridge-and-rill/
 
 > Read minecraft-build/SKILL.md in this project and use that skill for my Minecraft builds.
 
-> Build me a two-story lakeside cabin with a workshop downstairs and a lake view upstairs.
+> I’d like to build the included Island Cottage (island-home). Show me the preview and layer guide first.
 
 Once loaded, use plain language. Your agent can design with file access alone. To join a game it also needs to run local commands on the same trusted LAN as the host. Otherwise, use offline plans. Ask for answers in your language; most reference material is Chinese. Keep project files outside the skill directory.
 

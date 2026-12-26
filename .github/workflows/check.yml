@@ -14,6 +14,9 @@ jobs:
         run: |
           cmp LICENSE minecraft-build/LICENSE
           cmp docs/island-home.html minecraft-build/assets/island-home.html
+          for view in {island-home,garrison}-{main,section}.webp; do
+            cmp "docs/images/$view" "minecraft-build/assets/details/views/$view"
+          done
           python3 -I -S -B minecraft-build/scripts/bundle.py verify
           python3 -I -S -B minecraft-build/scripts/build.py check
       - name: Exercise project-local installation and consent gates without a game

@@ -37,13 +37,23 @@ $skill-installer 请安装 https://github.com/HarryWuxh/ridge-and-rill/tree/main
 
 </details>
 
-### 试试这两句话
+### 选一座，试着建起来
 
-> 帮我在湖边建一栋两层木屋，一楼做工坊，二楼能看湖。
+这两套蓝图都在技能包里。把喜欢的那句发给 Agent，不开游戏也能先看原图。
 
-> 帮我建一座中世纪渔村，用小路把码头、集市和住家连起来。
+<a href="minecraft-build/assets/details/views/island-home-main.webp"><img src="minecraft-build/assets/details/views/island-home-main.webp" alt="湖岛木屋: 双灯门廊、木骨山墙和烟囱" width="34%"></a> <a href="minecraft-build/assets/details/views/garrison-main.webp"><img src="minecraft-build/assets/details/views/garrison-main.webp" alt="四塔兵营: 主厅、两翼和四座角塔围合的营区" width="34%"></a>
 
-想改就接着说：“把码头加宽一点。” 不用重新描述整座村庄。
+**湖岛木屋** · 11 × 11 格 · [外观](minecraft-build/assets/details/views/island-home-main.webp) · [剖面](minecraft-build/assets/details/views/island-home-section.webp) · [逐层图](https://harrywuxh.github.io/ridge-and-rill/island-home.html)
+
+```text
+我想建内置的湖岛木屋（island-home）。先给我看原版效果图和逐层搭建图。
+```
+
+**四塔兵营** · 87 × 58 格 · [外观](minecraft-build/assets/details/views/garrison-main.webp) · [剖面](minecraft-build/assets/details/views/garrison-section.webp)
+
+```text
+我想建内置的四塔兵营（garrison）。先给我看整个营区的外观和剖面，告诉我需要多大场地。
+```
 
 <a name="接入游戏"></a>
 <a name="connect"></a>

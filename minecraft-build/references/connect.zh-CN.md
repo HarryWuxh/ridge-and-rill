@@ -19,7 +19,7 @@ Agent 按[接入流程](https://github.com/HarryWuxh/ridge-and-rill/blob/main/AG
 
 > 请读取项目里的 minecraft-build/SKILL.md，接下来用这个技能帮我建造。
 
-> 帮我在湖边建一栋两层木屋，一楼做工坊，二楼能看湖。
+> 我想建内置的湖岛木屋（island-home）。先给我看原版效果图和逐层搭建图。
 
 加载后直接用日常语言交流。设计只需读取文件。直连游戏还需要 Agent 能在同一可信局域网的电脑上执行命令。不能运行本地工具时，先做设计和图纸。新项目文件放在技能目录外。
 

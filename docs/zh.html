@@ -22,7 +22,7 @@
     <link rel="alternate" hreflang="en" href="https://harrywuxh.github.io/ridge-and-rill/" />
     <link rel="alternate" hreflang="zh-CN" href="https://harrywuxh.github.io/ridge-and-rill/zh.html" />
 
-    <link rel="stylesheet" href="gallery.css?v=130" />
+    <link rel="stylesheet" href="gallery.css?v=131" />
     <script defer src="guide.js?v=130"></script>
   </head>
   <body>
@@ -106,23 +106,55 @@
             </div>
           </div>
           <div class="steps" id="example">
-            <p class="tag">试试这两句</p>
-            <h2>想建点什么？</h2>
-            <p class="desc">用一句话描述你想建的地方，不需要先画图、选方块或输入游戏指令。</p>
-            <div>
-              <h3>一栋房子</h3>
+            <p class="tag">内置蓝图</p>
+            <h2>选一座，试着建起来</h2>
+            <p class="desc">这两套蓝图都在技能包里。把喜欢的那句发给 Agent，不开游戏也能先看原图。</p>
+            <div class="starter">
+              <a class="model" href="images/island-home-main.webp" aria-label="查看湖岛木屋原图">
+                <img
+                  loading="lazy"
+                  width="1560"
+                  height="1320"
+                  src="images/island-home-main.webp"
+                  alt="双灯门廊、木骨山墙和烟囱"
+                />
+              </a>
+              <div>
+                <h3>湖岛木屋</h3>
+                <div class="meta">
+                  11 × 11 格 ·
+                  <a href="images/island-home-section.webp">剖面 ↗</a>
+                  ·
+                  <a href="island-home.html">逐层图 ↗</a>
+                </div>
+              </div>
               <div class="cmd">
-                <pre>帮我在湖边建一栋两层木屋，一楼做工坊，二楼能看湖。</pre>
-                <button data-text="复制到剪贴板" aria-label="复制一栋房子示例">
+                <pre>我想建内置的湖岛木屋（island-home）。先给我看原版效果图和逐层搭建图。</pre>
+                <button data-text="复制提示词" aria-label="复制湖岛木屋提示词">
                   <img src="lucide/icons/copy.svg" alt="" />
                 </button>
               </div>
             </div>
-            <div>
-              <h3>一整座村庄</h3>
+            <div class="starter">
+              <a class="model" href="images/garrison-main.webp" aria-label="查看四塔兵营原图">
+                <img
+                  loading="lazy"
+                  width="1560"
+                  height="1320"
+                  src="images/garrison-main.webp"
+                  alt="主厅、两翼和四座角塔围合的营区"
+                />
+              </a>
+              <div>
+                <h3>四塔兵营</h3>
+                <div class="meta">
+                  87 × 58 格 ·
+                  <a href="images/garrison-section.webp">剖面 ↗</a>
+                </div>
+              </div>
               <div class="cmd">
-                <pre>帮我建一座中世纪渔村，用小路把码头、集市和住家连起来。</pre>
-                <button data-text="复制到剪贴板" aria-label="复制一整座村庄示例">
+                <pre>我想建内置的四塔兵营（garrison）。先给我看整个营区的外观和剖面，告诉我需要多大场地。</pre>
+                <button data-text="复制提示词" aria-label="复制四塔兵营提示词">
                   <img src="lucide/icons/copy.svg" alt="" />
                 </button>
               </div>
@@ -172,7 +204,7 @@
           <details>
             <summary>Java 版或只想自己搭 · 按图施工</summary>
             <p>让 Agent 按你的版本整理每层搭法和用料，核对方块名称与朝向。不需要向它开放世界。</p>
-            <a href="island-home.html">试读湖畔小屋逐层图 ↗</a>
+            <a href="island-home.html">试读湖岛木屋逐层图 ↗</a>
           </details>
           <p class="fine">
             随包工具只在兼容的基岩版空地新建，不会替换旧建筑。具体能否直连取决于游戏版本、设备和权限。

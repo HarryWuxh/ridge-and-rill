@@ -6,6 +6,15 @@
 
 直接建造请看[内置行为包和局域网清单](portable.md)。它们已包含定稿的可执行表示，无需原项目或 NumPy。下述 `details.py` 仅用于需要原始数组的高级离线处理。
 
+## 点名蓝图时
+
+按玩家的语言答复，直接展示或链接对应的本地文件，不用近似重画。首次看图无需坐标、联网或进入游戏。
+
+- `island-home`（湖岛木屋 / Island Cottage）：给[外观](../assets/details/views/island-home-main.webp)和[逐层搭建图](../assets/island-home.html)，占地 11 × 11 格。图纸为中文，可用玩家的语言解释图例与各层。
+- `garrison`（四塔兵营 / Four-Tower Garrison）：给[全景](../assets/details/views/garrison-main.webp)和[剖面](../assets/details/views/garrison-section.webp)，说明主厅、两翼、四座角塔和操场都包含在内。原朝向宽 87、深 58 格，转 90° 后宽深互换。分层地坪要结合现场高差校核。
+
+上述尺寸是原模型水平范围，不含场地外的引路和边坡。看图不代表授权施工。
+
 ## 找件
 
 | 需要解决的设计问题 | 整体和局部 ID | 取用前先看 |

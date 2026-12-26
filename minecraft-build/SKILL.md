@@ -23,7 +23,7 @@ description: Design, build, improve and inspect Minecraft places on the player's
 3. **如何落到方块？** 按[构造与调研](references/design.md)从最难的实尺样段反推尺度，先验证接口和剖面，再定材料、光与细节。需要调研时查证原作、解释取舍、附链接。按需用[几何校验](references/axis.md)或[白模](references/kit.md)试排，不以白模代替成品。
 4. **合起来还成立吗？** 按[回归检查](references/regression.md)保留基线、独立输出并重读，复看新旧关系，走通实际用途，再验结构和邻域。在离线副本验证能发现故障，修复后按同一标准复查。未测不是空气，目标清单一致不等于整体验收。
 
-不从素材清单出发。仅为对照或明确复用时查[参考项目](references/projects.md)、[图鉴](assets/details/index.html)和[落位](references/details.md)。不把示例题材、尺寸、坐标带进新项目。
+不从素材清单出发。仅为对照或明确复用时查[参考项目](references/projects.md)、[图鉴](assets/details/index.html)和[落位](references/details.md)。玩家[点名蓝图](references/details.md#点名蓝图时)时，先按 ID 交付随包原图和所需资料；不把示例题材、尺寸、坐标带进新项目。
 
 ## 交付
 

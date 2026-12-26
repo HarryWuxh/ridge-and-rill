@@ -37,13 +37,23 @@ $skill-installer Install the minecraft-build skill from https://github.com/Harry
 
 </details>
 
-### Try either prompt, or write your own
+### Pick your first build
 
-> Build me a two-story lakeside cabin with a workshop downstairs and a lake view upstairs.
+Both blueprints come with the skill. Send either prompt to your agent for a preview before opening Minecraft.
 
-> Build a medieval fishing village with paths connecting the docks, market and homes.
+<a href="minecraft-build/assets/details/views/island-home-main.webp"><img src="minecraft-build/assets/details/views/island-home-main.webp" alt="Island Cottage: Timber cottage with a lantern-lit porch and chimney" width="34%"></a> <a href="minecraft-build/assets/details/views/garrison-main.webp"><img src="minecraft-build/assets/details/views/garrison-main.webp" alt="Four-Tower Garrison: The main hall and two wings flanked by four corner towers" width="34%"></a>
 
-Want a change? Just say “Make the dock a little wider.” No need to describe the village again.
+**Island Cottage** · 11 × 11 blocks · [Preview](minecraft-build/assets/details/views/island-home-main.webp) · [Cutaway](minecraft-build/assets/details/views/island-home-section.webp) · [Layer guide (中文)](https://harrywuxh.github.io/ridge-and-rill/island-home.html)
+
+```text
+I’d like to build the included Island Cottage (island-home). Show me the preview and layer guide first.
+```
+
+**Four-Tower Garrison** · 87 × 58 blocks · [Preview](minecraft-build/assets/details/views/garrison-main.webp) · [Cutaway](minecraft-build/assets/details/views/garrison-section.webp)
+
+```text
+Show me the included Four-Tower Garrison (garrison) and its cutaway. How much space do I need for the whole complex?
+```
 
 <a name="connect-to-minecraft"></a>
 <a name="connect"></a>

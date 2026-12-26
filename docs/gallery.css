@@ -232,15 +232,44 @@ h3 {
 .steps > .desc {
   margin-bottom: 18px;
 }
-.steps > div {
+.starter {
+  display: grid;
+  grid-template-columns: minmax(120px, 28%) 1fr;
+  column-gap: 18px;
+  align-items: center;
   border-top: 1px solid #b9cdc4;
-  padding: 20px 0;
+  padding: 18px 0;
 }
-.steps > div:last-child {
+.starter:last-child {
   padding-bottom: 0;
 }
-.steps h3 {
-  font-size: 17px;
+.starter .model {
+  grid-row: span 2;
+}
+.starter .meta {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--muted);
+}
+@media (max-width: 1000px) {
+  .starter {
+    grid-template-columns: 105px 1fr;
+    gap: 0 14px;
+  }
+  .starter .model {
+    grid-row: auto;
+  }
+  .starter .cmd {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 385px) {
+  .starter {
+    grid-template-columns: 84px 1fr;
+  }
+  .starter h3 {
+    font-size: 18px;
+  }
 }
 pre {
   margin: 12px 0 0;
