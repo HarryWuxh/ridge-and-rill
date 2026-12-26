@@ -1,28 +1,46 @@
 # Ridge & Rill · A Minecraft building skill for AI agents
 
-**Describe a house or an entire village in one sentence. Let your agent build it in Minecraft.** Review the design and ask for changes in chat. With your approval, your agent can place and check the build on an empty site in a compatible Bedrock world.
+**From one cabin to a whole village.** Tell your AI agent what you want in Minecraft. It designs and builds it for you, from a fully furnished cabin to a village with winding lanes, market stalls and lantern-lit docks.
 
-**[Get started](#start)** · [Connect to Minecraft](#connect) · [Setup for agents](AGENTS.md) · [Showcase](#gallery) · [Website](https://harrywuxh.github.io/ridge-and-rill/?lang=en) · [简体中文](README.zh-CN.md)
+**[See examples](#example)** · [Get started](#start) · [Connect to Minecraft](#connect) · [Setup for agents](AGENTS.md) · [Showcase](#gallery) · [Website](https://harrywuxh.github.io/ridge-and-rill/?lang=en) · [简体中文](README.zh-CN.md)
+
+<a name="example"></a>
+
+## What can you build with one prompt?
+
+<a href="docs/images/cabin-island.webp"><img src="docs/images/cabin-island.webp" alt="A timber cabin with a porch facing the lake" width="29%"></a> <a href="docs/images/barracks.webp"><img src="docs/images/barracks.webp" alt="A medieval compound flanked by four watchtowers" width="26%"></a> <a href="docs/images/ferry-shore.jpg"><img src="docs/images/ferry-shore.jpg" alt="Homes, docks and fields on the lakeshore at Wheatsail Ferry" width="41%"></a>
+
+**An island cabin** · [Look inside](docs/images/cabin-entry.webp)
+
+```text
+Build me a small cabin on a lake island, with a porch facing the water and space inside for crafting and storage.
+```
+
+**Medieval barracks** · [See the training yard](docs/images/barracks-yard.webp)
+
+```text
+Build a medieval barracks with a watchtower at each corner and an open training yard in the middle.
+```
+
+**A lakeside village** · [Step onto the dock](docs/images/arrival.jpg)
+
+```text
+Build a village by the lake. I want to step off the boat, browse the market and follow a path home.
+```
+
+_Two independent agents built the cabin and barracks offline. The village example shows Wheatsail Ferry, a project refined over several rounds._
 
 <a name="install-in-codex"></a>
 <a name="start"></a>
 
-## Send this link to your agent
+## Send this to your agent
 
-Use an agent with web access, project files and a local terminal. It can install the skill and check your setup for you. No manual downloads or extraction.
-
-```text
-https://github.com/HarryWuxh/ridge-and-rill
-```
-
-If it just describes the project, send this instead:
+Your agent installs the skill and checks your setup. No manual downloads or unpacking. Use an agent that can access the web, edit project files and run local commands.
 
 ```text
 Set up this Minecraft skill for me: https://github.com/HarryWuxh/ridge-and-rill
 Install it in this project, check my setup and help me connect. Ask before joining my world. Don’t place any blocks.
 ```
-
-Installation stays out of your game. For Bedrock, open a test copy and privately confirm the host, port and permission to join. Your agent checks the world identity and disconnects. Building needs separate approval.
 
 [Setup for agents](AGENTS.md) · [Manual ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)
 
@@ -37,30 +55,12 @@ $skill-installer Install the minecraft-build skill from https://github.com/Harry
 
 </details>
 
-### Pick your first build
-
-Both blueprints come with the skill. Send either prompt to your agent for a preview before opening Minecraft.
-
-<a href="minecraft-build/assets/details/views/island-home-main.webp"><img src="minecraft-build/assets/details/views/island-home-main.webp" alt="Island Cottage: Timber cottage with a lantern-lit porch and chimney" width="34%"></a> <a href="minecraft-build/assets/details/views/garrison-main.webp"><img src="minecraft-build/assets/details/views/garrison-main.webp" alt="Four-Tower Garrison: The main hall and two wings flanked by four corner towers" width="34%"></a>
-
-**Island Cottage** · 11 × 11 blocks · [Preview](minecraft-build/assets/details/views/island-home-main.webp) · [Cutaway](minecraft-build/assets/details/views/island-home-section.webp) · [Layer guide (中文)](https://harrywuxh.github.io/ridge-and-rill/island-home.html)
-
-```text
-I’d like to build the included Island Cottage (island-home). Show me the preview and layer guide first.
-```
-
-**Four-Tower Garrison** · 87 × 58 blocks · [Preview](minecraft-build/assets/details/views/garrison-main.webp) · [Cutaway](minecraft-build/assets/details/views/garrison-section.webp)
-
-```text
-Show me the included Four-Tower Garrison (garrison) and its cutaway. How much space do I need for the whole complex?
-```
-
 <a name="connect-to-minecraft"></a>
 <a name="connect"></a>
 
-## How do I build it in my world?
+## Build in your world
 
-You can design without opening Minecraft. To connect directly, your agent needs to run commands on a computer on the same local network.
+Preview the design and ask for changes without opening Minecraft. With your approval, your agent can build and check it on an empty site in a compatible Bedrock world. A direct connection needs a local network. Setup, joining and building each require permission.
 
 ```text
 My Bedrock test copy is open. Confirm the private host and port with me. Join only to check world identity, then disconnect. No site checks or building.
@@ -76,7 +76,7 @@ My Bedrock test copy is open. Confirm the private host and port with me. Join on
 
 <a href="https://harrywuxh.github.io/ridge-and-rill/images/lake.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/lake.jpg" alt="Timber homes, a bell tower and a sailboat on the shore of Wheatsail Ferry" width="100%"></a>
 
-**Wheatsail Ferry**
+**Wheatsail Ferry from the lake**
 
 <a href="https://harrywuxh.github.io/ridge-and-rill/images/market.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/market.jpg" alt="Path through gardens and market stalls beside a fountain" width="49%"></a> <a href="https://harrywuxh.github.io/ridge-and-rill/images/arcade.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/arcade.jpg" alt="Lanterns lighting the stone arcade at night" width="49%"></a>
 
@@ -88,11 +88,11 @@ My Bedrock test copy is open. Confirm the private host and port with me. Join on
 
 [Explore the design stories →](https://harrywuxh.github.io/ridge-and-rill/showcase.html?lang=en)
 
-_Offline renders of project models. Changes to the existing mountain city used additional tools._
+_Offline renders of project models. Placing Wheatsail Ferry and renovating the mountain city also required separate surveying and construction tools._
 
 ---
 
-[Skill entry point](minecraft-build/SKILL.md) · [Optional building references](minecraft-build/references/details.md) · [Showcase](SHOWCASE.md) · [Download the skill](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)
+[Skill entry point](minecraft-build/SKILL.md) · [Optional building references](minecraft-build/references/find.md) · [Showcase](SHOWCASE.md) · [Download the skill](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)
 
 [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/HarryWuxh/ridge-and-rill/issues) · [Security](SECURITY.md) · [MIT license](LICENSE) · [Third-party notices](minecraft-build/NOTICE.md) · [Lucide icons](docs/lucide/LICENSE)
 

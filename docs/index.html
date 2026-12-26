@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Ridge &amp; Rill · A Minecraft building skill for AI agents</title>
+    <title>Ridge & Rill · Build Minecraft homes and villages with your AI agent</title>
     <meta
       name="description"
-      content="Describe a house or a whole village in one sentence. Your AI agent can design it, revise it in chat and build it on an approved empty site in Minecraft Bedrock."
+      content="Tell your AI agent what to build in Minecraft. Ridge & Rill helps it design and build everything from a furnished cabin to a whole village with connected streets, shops and docks."
     />
-    <meta property="og:title" content="Ridge &amp; Rill · A Minecraft building skill for AI agents" />
+    <meta property="og:title" content="Ridge & Rill · Build Minecraft homes and villages with your AI agent" />
     <meta
       property="og:description"
-      content="Describe a house or a whole village in one sentence. Your AI agent can design it, revise it in chat and build it on an approved empty site in Minecraft Bedrock."
+      content="Tell your AI agent what to build in Minecraft. Ridge & Rill helps it design and build everything from a furnished cabin to a whole village with connected streets, shops and docks."
     />
     <meta property="og:url" content="https://harrywuxh.github.io/ridge-and-rill/" />
     <meta property="og:type" content="website" />
@@ -27,7 +27,7 @@
         location.replace("zh.html" + location.hash);
       }
     </script>
-    <link rel="stylesheet" href="gallery.css?v=131" />
+    <link rel="stylesheet" href="gallery.css?v=134" />
     <script defer src="guide.js?v=130"></script>
   </head>
   <body>
@@ -56,47 +56,121 @@
         />
         <div class="wrap">
           <div class="lead">
-            <p class="tag">An open-source building skill for AI agents</p>
+            <p class="tag">Open-source Minecraft building skill</p>
             <h1>
-              Build in Minecraft
+              Tell your AI agent
               <br />
-              with one prompt
+              what to build
             </h1>
             <p>
-              Send the project link to your AI agent. Ask for a cabin or a whole village. Review the design in
-              chat, then let your agent build and check it on an approved, empty site in a compatible Bedrock
-              world.
+              Your agent designs and builds complete places in Minecraft, from a furnished lakeside cabin to an
+              entire village with winding lanes and lantern-lit docks.
             </p>
             <div class="row">
-              <button type="button" class="cta" data-copy-target="project-url">
+              <button type="button" class="cta" data-copy-target="setup-message">
                 <img src="lucide/icons/copy.svg" alt="" />
-                <span>Copy repo link</span>
+                <span>Copy setup message</span>
               </button>
               <a href="#try">How it works</a>
-              <a href="#gallery">Showcase</a>
+              <a href="#example">See examples</a>
             </div>
           </div>
         </div>
         <div class="credit">Mountain city　/　Offline render</div>
       </div>
-      <section class="soft" id="start">
-        <div class="wrap prompts" id="try">
-          <div>
-            <p class="tag">Quick start</p>
-            <h2>Send this link to your agent</h2>
-            <p class="desc">
-              Use an agent with web access, project files and a local terminal. It can install the skill and check
-              your setup for you. No manual downloads or extraction.
-            </p>
+
+      <section class="wrap" id="example">
+        <h2>What can you build with one prompt?</h2>
+        <p class="desc">Start with what you want to do there. Preview the build and ask for changes in chat.</p>
+        <div class="builds">
+          <article class="starter">
+            <a class="model" href="images/cabin-island.webp">
+              <img
+                loading="lazy"
+                width="1440"
+                height="1130"
+                src="images/cabin-island.webp"
+                alt="A timber cabin with a porch facing the lake"
+              />
+            </a>
+            <h3>An island cabin</h3>
             <div class="cmd">
-              <pre id="project-url">https://github.com/HarryWuxh/ridge-and-rill</pre>
-              <button data-text="Copy repo link" aria-label="Copy repo link">
+              <pre>
+Build me a small cabin on a lake island, with a porch facing the water and space inside for crafting and storage.</pre
+              >
+              <button data-text="Copy prompt" aria-label="Copy prompt: An island cabin">
                 <img src="lucide/icons/copy.svg" alt="" />
               </button>
             </div>
-            <p class="fine">If it just describes the project, send this instead:</p>
+            <p>
+              A crafting table and storage barrels flank the entrance, leaving a three-block aisle down the middle.
+            </p>
+            <a href="images/cabin-entry.webp">Look inside ↗</a>
+          </article>
+          <article class="starter">
+            <a class="model" href="images/barracks.webp">
+              <img
+                loading="lazy"
+                width="1660"
+                height="1430"
+                src="images/barracks.webp"
+                alt="A medieval compound flanked by four watchtowers"
+              />
+            </a>
+            <h3>Medieval barracks</h3>
             <div class="cmd">
               <pre>
+Build a medieval barracks with a watchtower at each corner and an open training yard in the middle.</pre
+              >
+              <button data-text="Copy prompt" aria-label="Copy prompt: Medieval barracks">
+                <img src="lucide/icons/copy.svg" alt="" />
+              </button>
+            </div>
+            <p>The hall and two wings enclose an open yard with room for drills and archery.</p>
+            <a href="images/barracks-yard.webp">See the training yard ↗</a>
+          </article>
+          <article class="starter">
+            <a class="model" href="images/ferry-shore.jpg">
+              <img
+                loading="lazy"
+                width="2560"
+                height="1414"
+                src="images/ferry-shore.jpg"
+                alt="Homes, docks and fields on the lakeshore at Wheatsail Ferry"
+              />
+            </a>
+            <h3>A lakeside village</h3>
+            <div class="cmd">
+              <pre>
+Build a village by the lake. I want to step off the boat, browse the market and follow a path home.</pre
+              >
+              <button data-text="Copy prompt" aria-label="Copy prompt: A lakeside village">
+                <img src="lucide/icons/copy.svg" alt="" />
+              </button>
+            </div>
+            <p>
+              At Wheatsail Ferry, stone steps lead from the dock to the market. Beyond the stalls, paths branch off
+              toward the homes.
+            </p>
+            <a href="images/arrival.jpg">Step onto the dock ↗</a>
+          </article>
+        </div>
+        <p class="fine">
+          Two independent agents built the cabin and barracks offline. The village example shows Wheatsail Ferry, a
+          project refined over several rounds.
+        </p>
+      </section>
+      <section class="soft" id="start">
+        <div class="wrap prompts" id="try">
+          <div>
+            <p class="tag">Get started</p>
+            <h2>Send this to your agent</h2>
+            <p class="desc">Your agent installs the skill and checks your setup. No manual downloads or unpacking.</p>
+            <p class="fine">Use an agent that can access the web, edit project files and run local commands.</p>
+          </div>
+          <div>
+            <div class="cmd">
+              <pre id="setup-message">
 Set up this Minecraft skill for me: https://github.com/HarryWuxh/ridge-and-rill
 Install it in this project, check my setup and help me connect. Ask before joining my world. Don’t place any blocks.</pre
               >
@@ -111,78 +185,15 @@ Install it in this project, check my setup and help me connect. Ask before joini
               </a>
             </div>
           </div>
-          <div class="steps" id="example">
-            <p class="tag">Included blueprints</p>
-            <h2>Pick your first build</h2>
-            <p class="desc">
-              Both blueprints come with the skill. Send either prompt to your agent for a preview before opening
-              Minecraft.
-            </p>
-            <div class="starter">
-              <a class="model" href="images/island-home-main.webp" aria-label="View Island Cottage at full size">
-                <img
-                  loading="lazy"
-                  width="1560"
-                  height="1320"
-                  src="images/island-home-main.webp"
-                  alt="Timber cottage with a lantern-lit porch and chimney"
-                />
-              </a>
-              <div>
-                <h3>Island Cottage</h3>
-                <div class="meta">
-                  11 × 11 blocks ·
-                  <a href="images/island-home-section.webp">Cutaway ↗</a>
-                  ·
-                  <a href="island-home.html">Layer guide (中文) ↗</a>
-                </div>
-              </div>
-              <div class="cmd">
-                <pre>
-I’d like to build the included Island Cottage (island-home). Show me the preview and layer guide first.</pre
-                >
-                <button data-text="Copy prompt" aria-label="Copy Island Cottage prompt">
-                  <img src="lucide/icons/copy.svg" alt="" />
-                </button>
-              </div>
-            </div>
-            <div class="starter">
-              <a class="model" href="images/garrison-main.webp" aria-label="View Four-Tower Garrison at full size">
-                <img
-                  loading="lazy"
-                  width="1560"
-                  height="1320"
-                  src="images/garrison-main.webp"
-                  alt="The main hall and two wings flanked by four corner towers"
-                />
-              </a>
-              <div>
-                <h3>Four-Tower Garrison</h3>
-                <div class="meta">
-                  87 × 58 blocks ·
-                  <a href="images/garrison-section.webp">Cutaway ↗</a>
-                </div>
-              </div>
-              <div class="cmd">
-                <pre>
-Show me the included Four-Tower Garrison (garrison) and its cutaway. How much space do I need for the whole complex?</pre
-                >
-                <button data-text="Copy prompt" aria-label="Copy Four-Tower Garrison prompt">
-                  <img src="lucide/icons/copy.svg" alt="" />
-                </button>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
       <section id="connect" class="wrap split">
         <div>
           <p class="tag">From plans to blocks</p>
-          <h2>Can it build in my world?</h2>
+          <h2>Build in your world</h2>
           <p class="desc">
-            Installation stays out of your game. For Bedrock, open a test copy and privately confirm the host, port
-            and permission to join. Your agent checks the world identity and disconnects. Building needs separate
-            approval.
+            Preview the design and ask for changes without opening Minecraft. With your approval, your agent can
+            build and check it on an empty site in a compatible Bedrock world.
           </p>
           <div class="cmd">
             <pre>
@@ -250,7 +261,7 @@ My Bedrock test copy is open. Confirm the private host and port with me. Join on
                   alt="Timber homes, a bell tower and a sailboat on the shore of Wheatsail Ferry"
                 />
               </a>
-              <figcaption>Wheatsail Ferry</figcaption>
+              <figcaption>Wheatsail Ferry from the lake</figcaption>
             </figure>
             <figure>
               <a href="images/market.jpg">
@@ -291,7 +302,8 @@ My Bedrock test copy is open. Confirm the private host and port with me. Join on
           </div>
           <a href="showcase.html?lang=en">Explore the design stories →</a>
           <p class="fine">
-            Offline renders of project models. Changes to the existing mountain city used additional tools.
+            Offline renders of project models. Placing Wheatsail Ferry and renovating the mountain city also
+            required separate surveying and construction tools.
           </p>
         </div>
       </section>

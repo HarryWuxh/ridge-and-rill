@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>山城营造录 · 面向 AI Agent 的 Minecraft 建造 Skill</title>
+    <title>山城营造录 · 让 AI Agent 为你建造 Minecraft 小屋与村庄</title>
     <meta
       name="description"
-      content="用一句话让 AI Agent 帮你在 Minecraft 里建一栋房子或一整座村庄。先看设计，再授权它在兼容的基岩版空地上建造和复查。"
+      content="告诉你的 AI Agent 想建什么。从一栋小屋到一整座村庄，山城营造录让它为你设计并建造精美、完整的 Minecraft 建筑和建筑群。"
     />
-    <meta property="og:title" content="山城营造录 · 面向 AI Agent 的 Minecraft 建造 Skill" />
+    <meta property="og:title" content="山城营造录 · 让 AI Agent 为你建造 Minecraft 小屋与村庄" />
     <meta
       property="og:description"
-      content="用一句话让 AI Agent 帮你在 Minecraft 里建一栋房子或一整座村庄。先看设计，再授权它在兼容的基岩版空地上建造和复查。"
+      content="告诉你的 AI Agent 想建什么。从一栋小屋到一整座村庄，山城营造录让它为你设计并建造精美、完整的 Minecraft 建筑和建筑群。"
     />
     <meta property="og:url" content="https://harrywuxh.github.io/ridge-and-rill/zh.html" />
     <meta property="og:type" content="website" />
@@ -22,7 +22,7 @@
     <link rel="alternate" hreflang="en" href="https://harrywuxh.github.io/ridge-and-rill/" />
     <link rel="alternate" hreflang="zh-CN" href="https://harrywuxh.github.io/ridge-and-rill/zh.html" />
 
-    <link rel="stylesheet" href="gallery.css?v=131" />
+    <link rel="stylesheet" href="gallery.css?v=134" />
     <script defer src="guide.js?v=130"></script>
   </head>
   <body>
@@ -52,49 +52,108 @@
         />
         <div class="wrap">
           <div class="lead">
-            <p class="tag">开源 Minecraft 建造 Skill · 适用于 AI Agent</p>
+            <p class="tag">开源 Minecraft 建造 Skill</p>
             <h1>
-              在 Minecraft 建造
+              告诉 AI Agent
               <br />
-              从一句话开始
+              你想建什么
             </h1>
-            <p>
-              把项目链接发给你的 AI
-              Agent。告诉它想建一栋小屋，还是一整座村庄。它会帮你设计，按你的反馈修改，并在你授权后到兼容的基岩版空地上建造和复查。
-            </p>
+            <p>从一栋布置精美的小屋，到一整座街巷相连的村庄，它都能在 Minecraft 里为你设计并建成。</p>
             <div class="row">
-              <button type="button" class="cta" data-copy-target="project-url">
+              <button type="button" class="cta" data-copy-target="setup-message">
                 <img src="lucide/icons/copy.svg" alt="" />
-                <span>复制项目链接</span>
+                <span>复制接入消息</span>
               </button>
               <a href="#try">怎么开始？</a>
-              <a href="#gallery">看作品</a>
+              <a href="#example">看建造示例</a>
             </div>
           </div>
         </div>
         <div class="credit">山城　/　离线渲染</div>
       </div>
+
+      <section class="wrap" id="example">
+        <h2>一句话能建成什么样？</h2>
+        <p class="desc">说说你想怎么住、怎么玩。先看效果，再和 Agent 一起改。</p>
+        <div class="builds">
+          <article class="starter">
+            <a class="model" href="images/cabin-island.webp">
+              <img
+                loading="lazy"
+                width="1440"
+                height="1130"
+                src="images/cabin-island.webp"
+                alt="湖心岛上的木屋，门廊朝向湖面"
+              />
+            </a>
+            <h3>湖心岛小屋</h3>
+            <div class="cmd">
+              <pre>想在湖心岛上盖间小木屋，门廊朝湖，进屋就能合成和存东西。</pre>
+              <button data-text="复制提示词" aria-label="复制湖心岛小屋提示词">
+                <img src="lucide/icons/copy.svg" alt="" />
+              </button>
+            </div>
+            <p>工作台和储物桶分列入口两侧，中间留出三格宽的过道。</p>
+            <a href="images/cabin-entry.webp">站在门口看 ↗</a>
+          </article>
+          <article class="starter">
+            <a class="model" href="images/barracks.webp">
+              <img
+                loading="lazy"
+                width="1660"
+                height="1430"
+                src="images/barracks.webp"
+                alt="主厅与高低错落的营房，四角各有一座哨塔"
+              />
+            </a>
+            <h3>中世纪兵营</h3>
+            <div class="cmd">
+              <pre>帮我建座中世纪兵营，四角有哨塔，营房围着露天训练场。</pre>
+              <button data-text="复制提示词" aria-label="复制中世纪兵营提示词">
+                <img src="lucide/icons/copy.svg" alt="" />
+              </button>
+            </div>
+            <p>营房围出一片露天训练场，给列队和练箭留足了空间。</p>
+            <a href="images/barracks-yard.webp">俯瞰训练场 ↗</a>
+          </article>
+          <article class="starter">
+            <a class="model" href="images/ferry-shore.jpg">
+              <img
+                loading="lazy"
+                width="2560"
+                height="1414"
+                src="images/ferry-shore.jpg"
+                alt="麦帆渡全景，码头连着集市、住宅与田地"
+              />
+            </a>
+            <h3>湖畔村庄</h3>
+            <div class="cmd">
+              <pre>我想在湖边建个村子。下船就能逛集市，再沿着小路走回家。</pre>
+              <button data-text="复制提示词" aria-label="复制湖畔村庄提示词">
+                <img src="lucide/icons/copy.svg" alt="" />
+              </button>
+            </div>
+            <p>麦帆渡的石阶从码头通往摊位。穿过集市，小路就分向两边的住宅。</p>
+            <a href="images/arrival.jpg">从码头上岸 ↗</a>
+          </article>
+        </div>
+        <p class="fine">小屋和兵营来自两个独立 Agent 的离线试作。村庄以经过多轮设计的麦帆渡为例。</p>
+      </section>
       <section class="soft" id="start">
         <div class="wrap prompts" id="try">
           <div>
             <p class="tag">开始使用</p>
-            <h2>把链接发给 Agent</h2>
-            <p class="desc">
-              用能联网、读写项目和运行本地命令的 Agent。它会帮你安装技能、检查环境，整个过程不用手动下载或解压。
-            </p>
+            <h2>把这条消息发给 Agent</h2>
+            <p class="desc">Agent 会帮你安装 Skill、检查环境，无需手动下载或解压。</p>
+            <p class="fine">需要能联网、读写项目文件并运行本地命令的 Agent。</p>
+          </div>
+          <div>
             <div class="cmd">
-              <pre id="project-url">https://github.com/HarryWuxh/ridge-and-rill</pre>
-              <button data-text="复制项目链接" aria-label="复制项目链接">
-                <img src="lucide/icons/copy.svg" alt="" />
-              </button>
-            </div>
-            <p class="fine">如果 Agent 只介绍了项目，直接发这条消息：</p>
-            <div class="cmd">
-              <pre>
+              <pre id="setup-message">
 帮我接入这个 Minecraft 建造技能：https://github.com/HarryWuxh/ridge-and-rill
 在当前项目安装，检查环境并帮我连接游戏。进世界前先问我，不要放置方块。</pre
               >
-              <button data-text="复制安装消息" aria-label="复制安装消息">
+              <button data-text="复制接入消息" aria-label="复制接入消息">
                 <img src="lucide/icons/copy.svg" alt="" />
               </button>
             </div>
@@ -105,70 +164,14 @@
               </a>
             </div>
           </div>
-          <div class="steps" id="example">
-            <p class="tag">内置蓝图</p>
-            <h2>选一座，试着建起来</h2>
-            <p class="desc">这两套蓝图都在技能包里。把喜欢的那句发给 Agent，不开游戏也能先看原图。</p>
-            <div class="starter">
-              <a class="model" href="images/island-home-main.webp" aria-label="查看湖岛木屋原图">
-                <img
-                  loading="lazy"
-                  width="1560"
-                  height="1320"
-                  src="images/island-home-main.webp"
-                  alt="双灯门廊、木骨山墙和烟囱"
-                />
-              </a>
-              <div>
-                <h3>湖岛木屋</h3>
-                <div class="meta">
-                  11 × 11 格 ·
-                  <a href="images/island-home-section.webp">剖面 ↗</a>
-                  ·
-                  <a href="island-home.html">逐层图 ↗</a>
-                </div>
-              </div>
-              <div class="cmd">
-                <pre>我想建内置的湖岛木屋（island-home）。先给我看原版效果图和逐层搭建图。</pre>
-                <button data-text="复制提示词" aria-label="复制湖岛木屋提示词">
-                  <img src="lucide/icons/copy.svg" alt="" />
-                </button>
-              </div>
-            </div>
-            <div class="starter">
-              <a class="model" href="images/garrison-main.webp" aria-label="查看四塔兵营原图">
-                <img
-                  loading="lazy"
-                  width="1560"
-                  height="1320"
-                  src="images/garrison-main.webp"
-                  alt="主厅、两翼和四座角塔围合的营区"
-                />
-              </a>
-              <div>
-                <h3>四塔兵营</h3>
-                <div class="meta">
-                  87 × 58 格 ·
-                  <a href="images/garrison-section.webp">剖面 ↗</a>
-                </div>
-              </div>
-              <div class="cmd">
-                <pre>我想建内置的四塔兵营（garrison）。先给我看整个营区的外观和剖面，告诉我需要多大场地。</pre>
-                <button data-text="复制提示词" aria-label="复制四塔兵营提示词">
-                  <img src="lucide/icons/copy.svg" alt="" />
-                </button>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
       <section id="connect" class="wrap split">
         <div>
           <p class="tag">从图纸到游戏</p>
-          <h2>能直接建进我的世界吗？</h2>
+          <h2>怎样建进我的世界？</h2>
           <p class="desc">
-            安装不会进游戏。要接入基岩版，请先打开测试副本，再私下确认主机地址、端口和入服权限。Agent
-            只核对世界身份就退出，施工另行授权。
+            不打开游戏也能看方案、提修改。你确认并授权后，Agent 可以在兼容的基岩版空地上建造并复查。
           </p>
           <div class="cmd">
             <pre>
@@ -227,7 +230,7 @@
                   alt="麦帆渡的湖岸村庄、钟楼和帆船"
                 />
               </a>
-              <figcaption>麦帆渡</figcaption>
+              <figcaption>麦帆渡 · 从湖面看村庄</figcaption>
             </figure>
             <figure>
               <a href="images/market.jpg">
@@ -267,7 +270,9 @@
             </figure>
           </div>
           <a href="showcase-zh.html">查看作品背后的设计过程 →</a>
-          <p class="fine">作品均为项目模型的离线渲染。山城旧建筑的改造另用了项目工具。</p>
+          <p class="fine">
+            作品均为离线模型渲染。麦帆渡的整村落地和山城旧建筑的改造还使用了额外的测绘与施工工具。
+          </p>
         </div>
       </section>
       <div class="sr-only feedback" role="status"></div>

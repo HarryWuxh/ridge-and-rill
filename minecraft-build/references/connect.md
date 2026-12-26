@@ -6,10 +6,12 @@ Pick **LAN** to let a local agent connect, **[pack](#pack)** to run an agent's b
 
 ## Installation
 
-Send the [project link](https://github.com/HarryWuxh/ridge-and-rill) to an agent with internet access, local files and a terminal. Or send this:
+Send this message to an agent that can access the web, edit project files and run local commands:
 
-> Set up this Minecraft skill for me: https://github.com/HarryWuxh/ridge-and-rill
-> Install it in this project, check my setup and help me connect. Ask before joining my world. Don’t place any blocks.
+```text
+Set up this Minecraft skill for me: https://github.com/HarryWuxh/ridge-and-rill
+Install it in this project, check my setup and help me connect. Ask before joining my world. Don’t place any blocks.
+```
 
 The agent follows the [setup guide](https://github.com/HarryWuxh/ridge-and-rill/blob/main/AGENTS.md) to fetch, verify, install and load the skill in your project. No manual download or extraction. For an existing installation run `python3 -I -S -B scripts/onboard.py doctor` instead. Offline plans do not need Go. `lan: compiled` is a local build check, not a connection. Ask before installing missing dependencies.
 
@@ -19,7 +21,7 @@ The agent follows the [setup guide](https://github.com/HarryWuxh/ridge-and-rill/
 
 > Read minecraft-build/SKILL.md in this project and use that skill for my Minecraft builds.
 
-> I’d like to build the included Island Cottage (island-home). Show me the preview and layer guide first.
+> Build me a small cabin on a lake island, with a porch facing the water and space inside for crafting and storage.
 
 Once loaded, use plain language. Your agent can design with file access alone. To join a game it also needs to run local commands on the same trusted LAN as the host. Otherwise, use offline plans. Ask for answers in your language; most reference material is Chinese. Keep project files outside the skill directory.
 

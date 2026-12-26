@@ -61,6 +61,33 @@ class BuildTests(unittest.TestCase):
             self.assertEqual(pack.read("scripts/main.js"), (build.HERE / "bedrock.js").read_bytes())
             self.assertEqual(len({m["header"]["uuid"], *[i["uuid"] for i in m["modules"]]}), 3)
 
+    def test_reference_lookup(self):
+        output = subprocess.check_output(
+            [
+                sys.executable, "-I", "-S", "-B", str(build.HERE / "build.py"),
+                "reference", "island-home", "garrison", "island-home",
+            ]
+        )
+        home, camp = json.loads(output)
+        self.assertEqual(home["size"], [11, 14, 11])
+        self.assertEqual(home["layers"], "assets/island-home.html")
+        self.assertEqual(camp["size"], [87, 69, 58])
+        self.assertNotIn("layers", camp)
+        self.assertIn("section", camp["views"])
+        with self.assertRaises(ValueError):
+            build.references(["island-home", "not-a-model"])
+
+    def test_reference_coverage(self):
+        rows = (build.ROOT / "references/find.md").read_text(encoding="utf-8").splitlines()
+        columns = [row.split("|")[2].strip() for row in rows if row.startswith("| ")]
+        ids = [name for column in columns[2:] for name in column.split(" · ")]
+        self.assertEqual(set(ids), set(self.lib))
+        for item in build.references(ids):
+            self.assertIn("main", item["views"])
+            for path in item["views"].values():
+                self.assertTrue((build.ROOT / path).is_file(), path)
+                self.assertTrue(Path(path).name.startswith(item["id"] + "-"), path)
+
     def test_hand_building(self):
         home = (build.ROOT / "assets/island-home.html").read_text(encoding="utf-8")
         self.assertEqual(home, layers.sheet("island-home"))

@@ -264,9 +264,31 @@ def custom(path):
     return {obj["id"]: compile_model(obj["id"], obj["cells"], hashlib.sha256(raw).hexdigest())}
 
 
+def references(ids):
+    """Read only the selected design notes and view paths, without loading block data."""
+    rows = {r["id"]: r for r in json.loads((SOURCE / "catalog.json").read_text(encoding="utf-8"))}
+    views = json.loads((SOURCE / "views/images.json").read_text(encoding="utf-8"))
+    result = []
+    for name in dict.fromkeys(ids):
+        check(name in rows, "unknown reference: " + name)
+        row = rows[name]
+        plate = views[name]
+        check(plate["model"] == row["sha256"], "stale preview: " + name)
+        item = {key: row[key] for key in ("id", "title", "kind", "note", "size", "anchor", "ports")}
+        item["views"] = {
+            image["role"]: "assets/details/views/" + image["file"] for image in plate["images"]
+        }
+        guide = ROOT / "assets" / (name + ".html")
+        if guide.is_file():
+            item["layers"] = guide.relative_to(ROOT).as_posix()
+        result.append(item)
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="action", required=True)
+    sub.add_parser("reference", help="offline notes and views for selected designs").add_argument("ids", nargs="+")
     sub.add_parser("list")
     sub.add_parser("check")
     pack = sub.add_parser("pack")
@@ -280,6 +302,9 @@ def main():
     pl.add_argument("--turn", type=int, default=0)
     pl.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
+    if args.action == "reference":
+        print(encode(references(args.ids)))
+        return
     if args.action == "pack" and args.recompile:
         check(not args.model, "choose one source")
         lib = dict(archive())

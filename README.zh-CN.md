@@ -1,28 +1,48 @@
 # 山城营造录 · 面向 AI Agent 的 Minecraft 建造 Skill
 
-**用一句话，让你的 Agent 在 Minecraft 里建一栋房子，或一整座村庄。** 先看方案，直接在对话里改。确认并授权后，Agent 可以在兼容的基岩版空地上建造并复查。
+**从一栋小屋到一整座村庄。** 告诉你的 AI Agent 想建什么，它就能在 Minecraft 里为你设计并建造精美、完整的建筑和建筑群。
 
-**[发给 Agent](#start)** · [接入游戏](#connect) · [给 Agent 的接入说明](AGENTS.md) · [作品展示](#gallery) · [中文网站](https://harrywuxh.github.io/ridge-and-rill/zh.html) · [English](README.md)
+从进门就能用的工作台，到连起住宅、集市和码头的街巷，它会把屋里屋外一起规划好。
+
+**[看建造示例](#example)** · [开始使用](#start) · [接入游戏](#connect) · [给 Agent 的接入说明](AGENTS.md) · [作品展示](#gallery) · [中文网站](https://harrywuxh.github.io/ridge-and-rill/zh.html) · [English](README.md)
+
+<a name="example"></a>
+
+## 一句话能建成什么样？
+
+<a href="docs/images/cabin-island.webp"><img src="docs/images/cabin-island.webp" alt="湖心岛上的木屋，门廊朝向湖面" width="29%"></a> <a href="docs/images/barracks.webp"><img src="docs/images/barracks.webp" alt="主厅与高低错落的营房，四角各有一座哨塔" width="26%"></a> <a href="docs/images/ferry-shore.jpg"><img src="docs/images/ferry-shore.jpg" alt="麦帆渡全景，码头连着集市、住宅与田地" width="41%"></a>
+
+**湖心岛小屋** · [站在门口看](docs/images/cabin-entry.webp)
+
+```text
+想在湖心岛上盖间小木屋，门廊朝湖，进屋就能合成和存东西。
+```
+
+**中世纪兵营** · [俯瞰训练场](docs/images/barracks-yard.webp)
+
+```text
+帮我建座中世纪兵营，四角有哨塔，营房围着露天训练场。
+```
+
+**湖畔村庄** · [从码头上岸](docs/images/arrival.jpg)
+
+```text
+我想在湖边建个村子。下船就能逛集市，再沿着小路走回家。
+```
+
+_小屋和兵营来自两个独立 Agent 的离线试作。村庄以经过多轮设计的麦帆渡为例。_
 
 <a name="安装到-codex"></a>
 <a name="start"></a>
 
-## 把链接发给 Agent
+## 把这条消息发给 Agent
 
-用能联网、读写项目和运行本地命令的 Agent。它会帮你安装技能、检查环境，整个过程不用手动下载或解压。
-
-```text
-https://github.com/HarryWuxh/ridge-and-rill
-```
-
-如果 Agent 只介绍了项目，直接发这条消息：
+Agent 会帮你安装 Skill、检查环境，无需手动下载或解压。需要能联网、读写项目文件并运行本地命令的 Agent。
 
 ```text
 帮我接入这个 Minecraft 建造技能：https://github.com/HarryWuxh/ridge-and-rill
 在当前项目安装，检查环境并帮我连接游戏。进世界前先问我，不要放置方块。
 ```
-
-安装不会进游戏。要接入基岩版，请先打开测试副本，再私下确认主机地址、端口和入服权限。Agent 只核对世界身份就退出，施工另行授权。
 
 [给 Agent 的接入说明](AGENTS.md) · [手动下载 ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)
 
@@ -37,30 +57,12 @@ $skill-installer 请安装 https://github.com/HarryWuxh/ridge-and-rill/tree/main
 
 </details>
 
-### 选一座，试着建起来
-
-这两套蓝图都在技能包里。把喜欢的那句发给 Agent，不开游戏也能先看原图。
-
-<a href="minecraft-build/assets/details/views/island-home-main.webp"><img src="minecraft-build/assets/details/views/island-home-main.webp" alt="湖岛木屋: 双灯门廊、木骨山墙和烟囱" width="34%"></a> <a href="minecraft-build/assets/details/views/garrison-main.webp"><img src="minecraft-build/assets/details/views/garrison-main.webp" alt="四塔兵营: 主厅、两翼和四座角塔围合的营区" width="34%"></a>
-
-**湖岛木屋** · 11 × 11 格 · [外观](minecraft-build/assets/details/views/island-home-main.webp) · [剖面](minecraft-build/assets/details/views/island-home-section.webp) · [逐层图](https://harrywuxh.github.io/ridge-and-rill/island-home.html)
-
-```text
-我想建内置的湖岛木屋（island-home）。先给我看原版效果图和逐层搭建图。
-```
-
-**四塔兵营** · 87 × 58 格 · [外观](minecraft-build/assets/details/views/garrison-main.webp) · [剖面](minecraft-build/assets/details/views/garrison-section.webp)
-
-```text
-我想建内置的四塔兵营（garrison）。先给我看整个营区的外观和剖面，告诉我需要多大场地。
-```
-
 <a name="接入游戏"></a>
 <a name="connect"></a>
 
-## 怎么建进我的世界？
+## 怎样建进我的世界？
 
-设计不需要打开游戏。直连需要 Agent 能在同一局域网的电脑上运行命令。
+不打开游戏也能看方案、提修改。你确认并授权后，Agent 可以在兼容的基岩版空地上建造并复查。直连需要同一局域网。安装、入服和施工分别确认。
 
 ```text
 我已打开基岩版测试副本。请先向我确认内网地址和端口，只核对世界身份，然后退出。不要检查场地或施工。
@@ -76,7 +78,7 @@ $skill-installer 请安装 https://github.com/HarryWuxh/ridge-and-rill/tree/main
 
 <a href="https://harrywuxh.github.io/ridge-and-rill/images/lake.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/lake.jpg" alt="麦帆渡的湖岸村庄、钟楼和帆船" width="100%"></a>
 
-**麦帆渡**
+**麦帆渡 · 从湖面看村庄**
 
 <a href="https://harrywuxh.github.io/ridge-and-rill/images/market.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/market.jpg" alt="穿过田园与喷泉的市集小路" width="49%"></a> <a href="https://harrywuxh.github.io/ridge-and-rill/images/arcade.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/arcade.jpg" alt="夜灯照亮通往主堡的石拱廊" width="49%"></a>
 
@@ -88,11 +90,11 @@ $skill-installer 请安装 https://github.com/HarryWuxh/ridge-and-rill/tree/main
 
 [查看作品背后的设计过程 →](https://harrywuxh.github.io/ridge-and-rill/showcase-zh.html)
 
-_作品均为项目模型的离线渲染。山城旧建筑的改造另用了项目工具。_
+_作品均为离线模型渲染。麦帆渡的整村落地和山城旧建筑的改造还使用了额外的测绘与施工工具。_
 
 ---
 
-[Skill 入口](minecraft-build/SKILL.md) · [可选建筑参考](minecraft-build/references/details.md) · [作品说明](SHOWCASE.md) · [下载技能包](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)
+[Skill 入口](minecraft-build/SKILL.md) · [可选建筑参考](minecraft-build/references/find.md) · [作品说明](SHOWCASE.md) · [下载技能包](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)
 
 [参与贡献](CONTRIBUTING.md) · [反馈问题](https://github.com/HarryWuxh/ridge-and-rill/issues) · [安全说明](SECURITY.md) · [MIT 许可](LICENSE) · [第三方许可](minecraft-build/NOTICE.md) · [Lucide 图标](docs/lucide/LICENSE)
 

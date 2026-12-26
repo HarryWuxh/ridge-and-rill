@@ -151,7 +151,7 @@ h1 {
   line-height: 1.7;
   font-size: 18px;
   font-weight: 500;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 .hero .row {
   margin-top: 26px;
@@ -225,50 +225,77 @@ h3 {
   grid-template-columns: 0.84fr 1.16fr;
   gap: 7%;
 }
-#project-url {
-  font-weight: 650;
-  color: var(--pine);
+#example > .desc {
+  max-width: none;
+  text-wrap: balance;
 }
-.steps > .desc {
-  margin-bottom: 18px;
+.builds {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 24px;
+  margin: 28px 0;
 }
 .starter {
   display: grid;
-  grid-template-columns: minmax(120px, 28%) 1fr;
-  column-gap: 18px;
-  align-items: center;
-  border-top: 1px solid #b9cdc4;
-  padding: 18px 0;
-}
-.starter:last-child {
-  padding-bottom: 0;
+  grid-row: span 5;
+  grid-template-rows: subgrid;
+  align-items: start;
+  gap: 10px;
+  min-width: 0;
 }
 .starter .model {
-  grid-row: span 2;
+  display: block;
+  width: 100%;
+  background: #f6f5ef;
+  margin-bottom: 6px;
 }
-.starter .meta {
-  margin-top: 4px;
-  font-size: 14px;
+.starter .model img {
+  aspect-ratio: 1.28;
+  object-fit: cover;
+}
+.starter:nth-child(2) .model img {
+  object-fit: contain;
+}
+.starter .cmd {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+  align-self: stretch;
+}
+.starter .cmd pre,
+.starter .cmd button {
+  margin: 0;
+}
+.starter .cmd pre {
+  font-size: 16px;
+  font-weight: 530;
+  text-wrap: pretty;
+}
+.starter p,
+.starter > a:not(.model) {
+  font-size: 15px;
+}
+.starter p {
+  text-wrap: balance;
   color: var(--muted);
 }
+.starter > a:not(.model) {
+  justify-self: start;
+  font-weight: 600;
+}
 @media (max-width: 1000px) {
-  .starter {
-    grid-template-columns: 105px 1fr;
-    gap: 0 14px;
-  }
-  .starter .model {
-    grid-row: auto;
-  }
-  .starter .cmd {
-    grid-column: 1 / -1;
+  .builds {
+    column-gap: 16px;
   }
 }
-@media (max-width: 385px) {
-  .starter {
-    grid-template-columns: 84px 1fr;
+@media (max-width: 780px) {
+  .builds {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    margin-top: 20px;
   }
-  .starter h3 {
-    font-size: 18px;
+  .starter {
+    grid-template-rows: auto;
+    grid-row: auto;
   }
 }
 pre {

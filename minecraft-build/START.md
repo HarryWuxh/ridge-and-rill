@@ -2,21 +2,24 @@
 
 [English](https://github.com/HarryWuxh/ridge-and-rill#readme) · [中文](https://github.com/HarryWuxh/ridge-and-rill/blob/main/README.zh-CN.md)
 
-把 [GitHub 项目链接](https://github.com/HarryWuxh/ridge-and-rill) 发给能访问本地文件和终端的 Agent，让它按[接入流程](https://github.com/HarryWuxh/ridge-and-rill/blob/main/AGENTS.md)安装并检查环境。无需手动下载、解压。已经安装就直接从 [SKILL.md](SKILL.md) 开始。安装不代表已连接游戏。
+把下面这条消息发给能联网、读写项目文件并运行本地命令的 Agent：
+
+```text
+帮我接入这个 Minecraft 建造技能：https://github.com/HarryWuxh/ridge-and-rill
+在当前项目安装，检查环境并帮我连接游戏。进世界前先问我，不要放置方块。
+```
+
+Agent 会按[接入流程](https://github.com/HarryWuxh/ridge-and-rill/blob/main/AGENTS.md)安装并检查环境。无需手动下载、解压。已经安装就直接从 [SKILL.md](SKILL.md) 开始。安装不代表已连接游戏。
 
 ## 第一次试建
 
-选一份随包蓝图，把下面的话发给 Agent。不用先打开游戏。
+直接说你想建什么、怎么用。可以从下面两句话开始，也可以换成自己的想法。
 
-**湖岛木屋** · 11 × 11 格 · [外观](assets/details/views/island-home-main.webp) · [逐层图](assets/island-home.html)
+> 想在湖心岛上盖间小木屋，门廊朝湖，进屋就能合成和存东西。
 
-> 我想建内置的湖岛木屋（island-home）。先给我看原版效果图和逐层搭建图。
+> 帮我建座中世纪兵营，四角有哨塔，营房围着露天训练场。
 
-**四塔兵营** · 87 × 58 格 · [外观](assets/details/views/garrison-main.webp) · [剖面](assets/details/views/garrison-section.webp)
-
-> 我想建内置的四塔兵营（garrison）。先给我看整个营区的外观和剖面，告诉我需要多大场地。
-
-也可以直接描述你想建的地方，让 Agent 从零设计。有场地截图就附上，没有也能先看离线方案。
+有场地截图就附上，没有也能先看离线方案。看过以后，可以接着说“门廊宽一点，屋子别往水里伸”。
 
 ## 再决定怎么建
 

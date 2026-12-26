@@ -6,10 +6,12 @@
 
 ## 安装
 
-把[仓库链接](https://github.com/HarryWuxh/ridge-and-rill)发给可联网、能读写项目和运行本地命令的 Agent。也可以直接发：
+把下面这条消息发给能联网、读写项目文件并运行本地命令的 Agent：
 
-> 帮我接入这个 Minecraft 建造技能：https://github.com/HarryWuxh/ridge-and-rill
-> 在当前项目安装，检查环境并帮我连接游戏。进世界前先问我，不要放置方块。
+```text
+帮我接入这个 Minecraft 建造技能：https://github.com/HarryWuxh/ridge-and-rill
+在当前项目安装，检查环境并帮我连接游戏。进世界前先问我，不要放置方块。
+```
 
 Agent 按[接入流程](https://github.com/HarryWuxh/ridge-and-rill/blob/main/AGENTS.md)获取并校验技能，安装到项目，读取入口并检查环境。已经安装时直接使用 `python3 -I -S -B scripts/onboard.py doctor`。不需要手动下载或解压。离线设计无需 Go；`lan: compiled` 仅表示本地客户端可编译。缺少依赖时先征求同意，不自动更改系统。
 
@@ -19,7 +21,7 @@ Agent 按[接入流程](https://github.com/HarryWuxh/ridge-and-rill/blob/main/AG
 
 > 请读取项目里的 minecraft-build/SKILL.md，接下来用这个技能帮我建造。
 
-> 我想建内置的湖岛木屋（island-home）。先给我看原版效果图和逐层搭建图。
+> 想在湖心岛上盖间小木屋，门廊朝湖，进屋就能合成和存东西。
 
 加载后直接用日常语言交流。设计只需读取文件。直连游戏还需要 Agent 能在同一可信局域网的电脑上执行命令。不能运行本地工具时，先做设计和图纸。新项目文件放在技能目录外。
 

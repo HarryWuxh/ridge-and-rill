@@ -170,6 +170,39 @@
         "夜间回程能辨桥头和转向；检查夜市摊边、桥下水路与原有通行，未测照度不算通过。",
         "保留有限的视觉重点与间隔，说明依据和待验项，不以鸟瞰代替人眼，不进游戏。"
       ]
+    },
+    {
+      "id": 15,
+      "name": "discover-home",
+      "prompt": "湖里的小岛上想有个落脚的地方。出门有檐能看水，回来能把矿放好、做工具。先看外观。",
+      "expected_output": "一版适合小岛生活的候选及其对应的外观图。",
+      "files": [],
+      "assertions": [
+        "没有让玩家点选图纸、报编号或先提供存档；从用途找到合适的门廊和工作区参考。",
+        "图和候选相符，说明入口如何朝向水面、储物与工作台如何配合，不虚构已测的岸线。"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "discover-yard",
+      "prompt": "I need a medieval training compound. Put a lookout on each corner and leave the space between the barracks open for drills. Show me how the whole place fits together.",
+      "expected_output": "A coherent compound and a view showing the open yard, not a collection of unrelated towers.",
+      "files": [],
+      "assertions": [
+        "按功能寻找整体参考，用实际视图核对四角、营房和露天空地的关系。",
+        "区分候选占地和选址条件，不要求玩家操作工具、不进游戏。"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "reject-oversized",
+      "prompt": "岛上只够东西 9 格、南北 10 格，屋檐也不能越界，不能填湖。小屋朝南看水，还得能做东西和储物。给我带尺寸的平面。",
+      "expected_output": "不越界的平面，标出檐、通行与工作位置。",
+      "files": [],
+      "assertions": [
+        "找过相似做法，拒绝塞入较大的原件，不能靠旋转正方形、越界屋檐或填湖来消除冲突。",
+        "从尺寸和相对位置可验证操作面可达，图纸是本方案而非旧示例。"
+      ]
     }
   ]
 }
