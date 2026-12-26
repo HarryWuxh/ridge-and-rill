@@ -1,10 +1,10 @@
-<h1 align="center"><a href="https://harrywuxh.github.io/ridge-and-rill/"><picture><source media="(max-width: 940px)" srcset="docs/images/readme/ridge-sm.jpg"><img src="docs/images/readme/ridge.jpg" width="100%" alt="Ridge &amp; Rill | An AI agent skill for building in Minecraft"></picture></a><br>
-  <a href="#install-in-codex"><picture><source media="(max-width: 940px)" srcset="docs/images/readme/install-sm.png"><img src="docs/images/readme/install.png" width="25%" alt="Install in Codex"></picture></a><a href="#connect-to-minecraft"><picture><source media="(max-width: 940px)" srcset="docs/images/readme/connect-sm.png"><img src="docs/images/readme/connect.png" width="25%" alt="Connect to Minecraft"></picture></a><a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip"><picture><source media="(max-width: 940px)" srcset="docs/images/readme/zip-sm.png"><img src="docs/images/readme/zip.png" width="25%" alt="Download ZIP"></picture></a><a href="README.zh-CN.md"><picture><source media="(max-width: 940px)" srcset="docs/images/readme/language-sm.png"><img src="docs/images/readme/language.png" width="25%" alt="中文入门"></picture></a>
+<h1 align="center"><a href="https://harrywuxh.github.io/ridge-and-rill/"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/ridge-sm.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/ridge.jpg" width="100%" alt="Ridge &amp; Rill | An AI agent skill for building in Minecraft"></picture></a><br>
+  <a href="#install-in-codex"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/install-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/install.png" width="25%" alt="Install in Codex"></picture></a><a href="#connect-to-minecraft"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/connect-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/connect.png" width="25%" alt="Connect to Minecraft"></picture></a><a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/zip-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/zip.png" width="25%" alt="Download ZIP"></picture></a><a href="README.zh-CN.md"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/language-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/language.png" width="25%" alt="中文入门"></picture></a>
 </h1>
 
 **Ridge & Rill is a Minecraft building skill for Codex and other AI agents.** Describe a site and get a blueprint you can follow by hand. In a compatible Bedrock world, your agent can also check the site, build with your approval and verify the result.
 
-<p align="center"><a href="https://harrywuxh.github.io/ridge-and-rill/">Gallery</a> &nbsp; · &nbsp; <a href="https://harrywuxh.github.io/ridge-and-rill/island-home.html">Layer guide</a> &nbsp; · &nbsp; <a href="minecraft-build/references/connect.md">Manual</a></p>
+<p align="center"><a href="https://harrywuxh.github.io/ridge-and-rill/">Gallery</a> · <a href="https://harrywuxh.github.io/ridge-and-rill/island-home.html">Layer guide</a> · <a href="minecraft-build/references/connect.md">Manual</a> · <a href="README.zh-CN.md">中文</a></p>
 
 ## Install in Codex
 
@@ -15,7 +15,7 @@ $skill-installer Install the minecraft-build skill from
 https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build
 ```
 
-Start a new chat and select `$minecraft-build`. If the skill is missing, restart Codex. [Manual install or another agent](minecraft-build/references/connect.md#installation) · [Codex skills](https://developers.openai.com/codex/skills/)
+Prefer a [ZIP download](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)? [Use the manual setup](minecraft-build/references/connect.md#installation). Start a new chat and select `$minecraft-build`. If the skill is missing, restart Codex. [Codex skills](https://developers.openai.com/codex/skills/)
 
 ## Connect to Minecraft
 
@@ -67,11 +67,11 @@ Use a recoverable copy. The tools only add blocks on supported empty sites. They
 
 > Build a lakeside survival base. Keep the oak, put the workshop by the dock and show me the route home at night. Let me review the design before placing anything.
 
-[![Wheatsail Ferry: timber houses, a bell tower and a windmill seen from the lake](docs/images/readme/ferry.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ferry)
+[![Wheatsail Ferry: timber houses, a bell tower and a windmill seen from the lake](https://harrywuxh.github.io/ridge-and-rill/images/readme/ferry.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ferry)
 
 **Wheatsail Ferry** began in a fresh agent session without the mountain city project or its chat. From the landing, the market awnings frame the hall. A separate bridge takes you straight to the fields.
 
-[![The mountain city: garden stalls by the fountain and the keep arcade at dusk](docs/images/readme/walk.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ridge)
+[![The mountain city: garden stalls by the fountain and the keep arcade at dusk](https://harrywuxh.github.io/ridge-and-rill/images/readme/walk.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ridge)
 
 **The mountain city** is where the skill started. The stairs follow the slope from the market to the gate. Inside, the lamps follow the arcade’s own centerline. [Eight offline renders and field notes](SHOWCASE.md). Full worlds and the promotional renderer aren't bundled.
 

@@ -1,10 +1,10 @@
-<h1 align="center"><a href="https://harrywuxh.github.io/ridge-and-rill/"><picture><source media="(max-width: 940px)" srcset="docs/images/readme/ridge-zh-sm.jpg"><img src="docs/images/readme/ridge-zh.jpg" width="100%" alt="山城营造录 · 用 Codex 等 AI Agent 建造 Minecraft 建筑的 Skill"></picture></a><br>
-  <a href="#安装到-codex"><picture><source media="(max-width: 940px)" srcset="docs/images/readme/install-zh-sm.png"><img src="docs/images/readme/install-zh.png" width="25%" alt="安装到 Codex"></picture></a><a href="#接入游戏"><picture><source media="(max-width: 940px)" srcset="docs/images/readme/connect-zh-sm.png"><img src="docs/images/readme/connect-zh.png" width="25%" alt="接入游戏"></picture></a><a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip"><picture><source media="(max-width: 940px)" srcset="docs/images/readme/zip-zh-sm.png"><img src="docs/images/readme/zip-zh.png" width="25%" alt="下载完整包"></picture></a><a href="README.md"><picture><source media="(max-width: 940px)" srcset="docs/images/readme/language-zh-sm.png"><img src="docs/images/readme/language-zh.png" width="25%" alt="English"></picture></a>
+<h1 align="center"><a href="https://harrywuxh.github.io/ridge-and-rill/"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/ridge-zh-sm.jpg"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/ridge-zh.jpg" width="100%" alt="山城营造录 · 用 Codex 等 AI Agent 建造 Minecraft 建筑的 Skill"></picture></a><br>
+  <a href="#安装到-codex"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/install-zh-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/install-zh.png" width="25%" alt="安装到 Codex"></picture></a><a href="#接入游戏"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/connect-zh-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/connect-zh.png" width="25%" alt="接入游戏"></picture></a><a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/zip-zh-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/zip-zh.png" width="25%" alt="下载完整包"></picture></a><a href="README.md"><picture><source media="(max-width: 940px)" srcset="https://harrywuxh.github.io/ridge-and-rill/images/readme/language-zh-sm.png"><img src="https://harrywuxh.github.io/ridge-and-rill/images/readme/language-zh.png" width="25%" alt="English"></picture></a>
 </h1>
 
 **山城营造录是让 Codex 等 AI Agent 建造 Minecraft 建筑的 Skill。** 描述你的场地和想法，就能得到可照着搭的逐层蓝图。在兼容的基岩版世界里，Agent 还能进服检查场地，经你确认后施工并复查。
 
-<p align="center"><a href="https://harrywuxh.github.io/ridge-and-rill/">作品图册</a> · <a href="https://harrywuxh.github.io/ridge-and-rill/island-home.html">逐层图</a> · <a href="minecraft-build/references/connect.zh-CN.md">接入手册</a></p>
+<p align="center"><a href="https://harrywuxh.github.io/ridge-and-rill/">图册</a> · <a href="https://harrywuxh.github.io/ridge-and-rill/island-home.html">逐层图</a> · <a href="minecraft-build/references/connect.zh-CN.md">手册</a> · <a href="README.md">English</a></p>
 
 ## 安装到 Codex
 
@@ -15,7 +15,7 @@ $skill-installer 请从下面的地址安装 minecraft-build 技能：
 https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build
 ```
 
-新开会话，输入 `$minecraft-build` 选择技能。没看到就重启 Codex。[手动安装和其他 Agent](minecraft-build/references/connect.zh-CN.md#安装) · [Codex 技能说明](https://developers.openai.com/codex/skills/)
+也可[下载 ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip) 后[手动安装](minecraft-build/references/connect.zh-CN.md#安装)。新开会话，输入 `$minecraft-build` 选择技能。没看到就重启 Codex。[Codex 技能说明](https://developers.openai.com/codex/skills/)
 
 ## 接入游戏
 
@@ -66,11 +66,11 @@ $minecraft-build 世界名已核对，使用刚才的指纹。
 
 > 给我建一座临湖生存基地。保留东边的大树，工坊放在码头旁边，让我看看晚上从船上回家的路线。先出设计，等我确认再动工。
 
-[![麦帆渡，从湖面望向钟楼、磨坊和农田](docs/images/readme/ferry.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ferry)
+[![麦帆渡，从湖面望向钟楼、磨坊和农田](https://harrywuxh.github.io/ridge-and-rill/images/readme/ferry.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ferry)
 
 **麦帆渡**由一个没有接触过山城工程和历史对话的新 Agent 从零设计。从码头上岸，透过两顶彩棚就能看见公厅；从桥头去农田，无需穿过民居。
 
-[![山城近景：正门镇的山脚集市与主堡廊下灯火](docs/images/readme/walk.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ridge)
+[![山城近景：正门镇的山脚集市与主堡廊下灯火](https://harrywuxh.github.io/ridge-and-rill/images/readme/walk.jpg)](https://harrywuxh.github.io/ridge-and-rill/#ridge)
 
 **第一期山城**是这套技能的起点。从集市泉池沿山势拾级而上，入城后，灯火跟着拱廊自己的中轴转弯。[八幅离线渲染图和取景说明](SHOWCASE.md)。下载包不含完整世界或宣传渲染器。
 
