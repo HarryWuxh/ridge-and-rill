@@ -6,6 +6,15 @@ Pick **LAN** to let a local agent connect, **[pack](#pack)** to run an agent's b
 
 ## Installation
 
+Send the [project link](https://github.com/HarryWuxh/ridge-and-rill) to an agent with internet access, local files and a terminal. Or send this:
+
+> Set up this Minecraft skill for me: https://github.com/HarryWuxh/ridge-and-rill
+> Install it in this project, check my setup and help me connect. Ask before joining my world. Don’t place any blocks.
+
+The agent follows the [setup guide](https://github.com/HarryWuxh/ridge-and-rill/blob/main/AGENTS.md) to fetch, verify, install and load the skill in your project. No manual download or extraction. For an existing installation run `python3 -I -S -B scripts/onboard.py doctor` instead. Offline plans do not need Go. `lan: compiled` is a local build check, not a connection. Ask before installing missing dependencies.
+
+**Manual installation (optional)**
+
 [Download the ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip) and keep the extracted `minecraft-build` folder intact. Put it in a local project your agent can read, or use your agent’s skill installer. Keep one copy.
 
 > Read minecraft-build/SKILL.md in this project and use that skill for my Minecraft builds.
@@ -39,6 +48,8 @@ Send this privately, replacing `HOST:PORT`:
 ```text
 Connect to my Bedrock test world at HOST:PORT using the bundled LAN client. Build the client locally if needed. I authorize identify only. Show me the world name, fingerprint and permission, then stop. Do not check or place blocks.
 ```
+
+Only for the specifically approved test copy, the agent runs `python3 -I -S -B scripts/onboard.py identify --server HOST:PORT --allow-join` inside the skill directory. This builds a temporary client and checks identity only. Only `world: identified_and_disconnected` confirms a successful join and exit.
 
 A local connection briefly joins as `LocalBuilder` and may start game simulation. `identify` sends no construction commands. Expect `world="..." fingerprint=... permission=...`. Match the world name and check the site yourself. Save the fingerprint for this endpoint only. The client disconnects; it doesn't wait in chat for new instructions.
 

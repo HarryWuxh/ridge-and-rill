@@ -109,7 +109,7 @@ nav a:hover {
   min-height: clamp(495px, 65svh, 765px);
   padding: 56px 0 66px;
 }
-.hero img {
+.hero > img {
   position: absolute;
   inset: 0;
   z-index: -2;
@@ -162,10 +162,20 @@ h1 {
   color: white;
 }
 .hero .cta {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  min-width: 11em;
+  height: auto;
+  margin: 0;
+  border: 0;
+  font: inherit;
   background: #ffdfa0;
   color: #182d28;
   text-decoration: none;
-  padding: 11px 19px;
+  padding: 11px 14px;
   border-radius: 4px;
   text-shadow: none;
 }
@@ -214,6 +224,10 @@ h3 {
 .prompts {
   grid-template-columns: 0.84fr 1.16fr;
   gap: 7%;
+}
+#project-url {
+  font-weight: 650;
+  color: var(--pine);
 }
 .steps > .desc {
   margin-bottom: 18px;
@@ -389,7 +403,7 @@ footer {
   :lang(en) h1 {
     font-size: 44px;
   }
-  .hero img {
+  .hero > img {
     object-position: 55% 60%;
   }
   .hero:before {
@@ -427,6 +441,9 @@ footer {
   }
 }
 @media (max-width: 510px) {
+  .hero .row a[href="#try"] {
+    display: none;
+  }
   h1,
   :lang(en) h1 {
     font-size: 36px;

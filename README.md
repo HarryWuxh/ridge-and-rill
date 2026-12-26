@@ -2,20 +2,29 @@
 
 **Describe a house or an entire village in one sentence. Let your agent build it in Minecraft.** Review the design and ask for changes in chat. With your approval, your agent can place and check the build on an empty site in a compatible Bedrock world.
 
-**[Download the skill](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)** · [Connect to Minecraft](#connect) · [Showcase](#gallery) · [Website](https://harrywuxh.github.io/ridge-and-rill/?lang=en) · [简体中文](README.zh-CN.md)
+**[Get started](#start)** · [Connect to Minecraft](#connect) · [Setup for agents](AGENTS.md) · [Showcase](#gallery) · [Website](https://harrywuxh.github.io/ridge-and-rill/?lang=en) · [简体中文](README.zh-CN.md)
 
 <a name="install-in-codex"></a>
 <a name="start"></a>
 
-## Start with your own AI agent
+## Send this link to your agent
 
-[Download the ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip). Unzip it, put the entire `minecraft-build` folder in a project your agent can read, then send this message:
+Use an agent with web access, project files and a local terminal. It can install the skill and check your setup for you. No manual downloads or extraction.
 
 ```text
-Read minecraft-build/SKILL.md in this project and use that skill for my Minecraft builds.
+https://github.com/HarryWuxh/ridge-and-rill
 ```
 
-If your agent supports skill imports, you can import the whole folder instead.
+If it just describes the project, send this instead:
+
+```text
+Set up this Minecraft skill for me: https://github.com/HarryWuxh/ridge-and-rill
+Install it in this project, check my setup and help me connect. Ask before joining my world. Don’t place any blocks.
+```
+
+Installation stays out of your game. For Bedrock, open a test copy and privately confirm the host, port and permission to join. Your agent checks the world identity and disconnects. Building needs separate approval.
+
+[Setup for agents](AGENTS.md) · [Manual ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)
 
 <details>
 <summary>Optional: Install with Codex</summary>
@@ -44,7 +53,7 @@ Want a change? Just say “Make the dock a little wider.” No need to describe 
 You can design without opening Minecraft. To connect directly, your agent needs to run commands on a computer on the same local network.
 
 ```text
-I want to build this in my game. Check my setup and edition, then explain how to connect. Don’t join or change my world yet.
+My Bedrock test copy is open. Confirm the private host and port with me. Join only to check world identity, then disconnect. No site checks or building.
 ```
 
 - **[Bedrock LAN](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#host)**: Back up your world and open a test copy. Have your agent check the world and empty site. Approve placement separately, then let it build and verify.

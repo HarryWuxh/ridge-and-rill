@@ -16,6 +16,11 @@ jobs:
           cmp docs/island-home.html minecraft-build/assets/island-home.html
           python3 -I -S -B minecraft-build/scripts/bundle.py verify
           python3 -I -S -B minecraft-build/scripts/build.py check
+      - name: Exercise project-local installation and consent gates without a game
+        run: |
+          python3 -B minecraft-build/scripts/test_onboard.py
+          python3 -I -S -B minecraft-build/scripts/onboard.py install --skills-dir "$RUNNER_TEMP/test skills"
+          python3 -I -S -B "$RUNNER_TEMP/test skills/minecraft-build/scripts/onboard.py" doctor
       - name: Exercise the layout kit and simulated Bedrock runtime
         run: python3 -B minecraft-build/scripts/harness.py --core --runtime
       - name: Export a rotated market outside the checkout

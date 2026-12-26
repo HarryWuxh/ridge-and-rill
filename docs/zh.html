@@ -22,8 +22,8 @@
     <link rel="alternate" hreflang="en" href="https://harrywuxh.github.io/ridge-and-rill/" />
     <link rel="alternate" hreflang="zh-CN" href="https://harrywuxh.github.io/ridge-and-rill/zh.html" />
 
-    <link rel="stylesheet" href="gallery.css?v=121" />
-    <script defer src="guide.js?v=120"></script>
+    <link rel="stylesheet" href="gallery.css?v=130" />
+    <script defer src="guide.js?v=130"></script>
   </head>
   <body>
     <header class="wrap">
@@ -59,16 +59,14 @@
               从一句话开始
             </h1>
             <p>
-              告诉 AI Agent
-              你想建什么，从一栋小屋到一整座村庄。它会为你设计，按你的反馈修改。确认方案并授权后，它就能在兼容的基岩版空地上建造并复查。
+              把项目链接发给你的 AI
+              Agent。告诉它想建一栋小屋，还是一整座村庄。它会帮你设计，按你的反馈修改，并在你授权后到兼容的基岩版空地上建造和复查。
             </p>
             <div class="row">
-              <a
-                class="cta"
-                href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip"
-              >
-                下载 Skill ↓
-              </a>
+              <button type="button" class="cta" data-copy-target="project-url">
+                <img src="lucide/icons/copy.svg" alt="" />
+                <span>复制项目链接</span>
+              </button>
               <a href="#try">怎么开始？</a>
               <a href="#gallery">看作品</a>
             </div>
@@ -80,40 +78,32 @@
         <div class="wrap prompts" id="try">
           <div>
             <p class="tag">开始使用</p>
-            <h2>用你自己的 Agent</h2>
-            <p class="desc">解压后，把整个 minecraft-build 文件夹放进 Agent 能读取的项目里，然后发给它这句话：</p>
+            <h2>把链接发给 Agent</h2>
+            <p class="desc">
+              用能联网、读写项目和运行本地命令的 Agent。它会帮你安装技能、检查环境，整个过程不用手动下载或解压。
+            </p>
             <div class="cmd">
-              <pre>请读取项目里的 minecraft-build/SKILL.md，接下来用这个技能帮我建造。</pre>
-              <button data-text="复制到剪贴板" aria-label="复制加载请求">
+              <pre id="project-url">https://github.com/HarryWuxh/ridge-and-rill</pre>
+              <button data-text="复制项目链接" aria-label="复制项目链接">
                 <img src="lucide/icons/copy.svg" alt="" />
               </button>
             </div>
-            <p class="fine">如果你的 Agent 支持导入 Skill，也可以直接导入整个文件夹。</p>
-            <div class="links">
-              <a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip">
-                下载 ZIP ↓
-              </a>
-              <a
-                href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#安装"
+            <p class="fine">如果 Agent 只介绍了项目，直接发这条消息：</p>
+            <div class="cmd">
+              <pre>
+帮我接入这个 Minecraft 建造技能：https://github.com/HarryWuxh/ridge-and-rill
+在当前项目安装，检查环境并帮我连接游戏。进世界前先问我，不要放置方块。</pre
               >
-                安装指南 ↗
+              <button data-text="复制安装消息" aria-label="复制安装消息">
+                <img src="lucide/icons/copy.svg" alt="" />
+              </button>
+            </div>
+            <div class="links">
+              <a href="https://github.com/HarryWuxh/ridge-and-rill/blob/main/AGENTS.md">给 Agent 的接入说明 ↗</a>
+              <a href="https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip">
+                手动下载 ZIP ↓
               </a>
             </div>
-            <details>
-              <summary>用 Codex 安装（可选）</summary>
-              <p>
-                我们用 Codex 制作了这个项目。你可以用任何能读取技能目录的 AI Agent。在 Codex
-                的本地项目里发送下面这句话，安装后新开会话。
-              </p>
-              <div class="cmd">
-                <pre>
-$skill-installer 请安装 https://github.com/HarryWuxh/ridge-and-rill/tree/main/minecraft-build 中的 minecraft-build 技能。</pre
-                >
-                <button data-text="复制到剪贴板" aria-label="复制安装请求">
-                  <img src="lucide/icons/copy.svg" alt="" />
-                </button>
-              </div>
-            </details>
           </div>
           <div class="steps" id="example">
             <p class="tag">试试这两句</p>
@@ -144,9 +134,14 @@ $skill-installer 请安装 https://github.com/HarryWuxh/ridge-and-rill/tree/main
         <div>
           <p class="tag">从图纸到游戏</p>
           <h2>能直接建进我的世界吗？</h2>
-          <p class="desc">设计不需要打开游戏。直连需要 Agent 能在同一局域网的电脑上运行命令。</p>
+          <p class="desc">
+            安装不会进游戏。要接入基岩版，请先打开测试副本，再私下确认主机地址、端口和入服权限。Agent
+            只核对世界身份就退出，施工另行授权。
+          </p>
           <div class="cmd">
-            <pre>我想把方案建到游戏里。帮我检查设备和版本，告诉我怎么接入。先不要连接或修改世界。</pre>
+            <pre>
+我已打开基岩版测试副本。请先向我确认内网地址和端口，只核对世界身份，然后退出。不要检查场地或施工。</pre
+            >
             <button data-text="复制到剪贴板" aria-label="复制接入请求">
               <img src="lucide/icons/copy.svg" alt="" />
             </button>

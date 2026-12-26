@@ -2,20 +2,29 @@
 
 **用一句话，让你的 Agent 在 Minecraft 里建一栋房子，或一整座村庄。** 先看方案，直接在对话里改。确认并授权后，Agent 可以在兼容的基岩版空地上建造并复查。
 
-**[下载 Skill](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)** · [接入游戏](#connect) · [作品展示](#gallery) · [中文网站](https://harrywuxh.github.io/ridge-and-rill/zh.html) · [English](README.md)
+**[发给 Agent](#start)** · [接入游戏](#connect) · [给 Agent 的接入说明](AGENTS.md) · [作品展示](#gallery) · [中文网站](https://harrywuxh.github.io/ridge-and-rill/zh.html) · [English](README.md)
 
 <a name="安装到-codex"></a>
 <a name="start"></a>
 
-## 用你自己的 Agent 开始
+## 把链接发给 Agent
 
-[下载 ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)，把解压后的整个 `minecraft-build` 文件夹放进 Agent 能读取的项目里，再发给它这句话：
+用能联网、读写项目和运行本地命令的 Agent。它会帮你安装技能、检查环境，整个过程不用手动下载或解压。
 
 ```text
-请读取项目里的 minecraft-build/SKILL.md，接下来用这个技能帮我建造。
+https://github.com/HarryWuxh/ridge-and-rill
 ```
 
-已支持 Skill 的 Agent 也可以直接导入整个目录。
+如果 Agent 只介绍了项目，直接发这条消息：
+
+```text
+帮我接入这个 Minecraft 建造技能：https://github.com/HarryWuxh/ridge-and-rill
+在当前项目安装，检查环境并帮我连接游戏。进世界前先问我，不要放置方块。
+```
+
+安装不会进游戏。要接入基岩版，请先打开测试副本，再私下确认主机地址、端口和入服权限。Agent 只核对世界身份就退出，施工另行授权。
+
+[给 Agent 的接入说明](AGENTS.md) · [手动下载 ZIP](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)
 
 <details>
 <summary>用 Codex 安装（可选）</summary>
@@ -44,7 +53,7 @@ $skill-installer 请安装 https://github.com/HarryWuxh/ridge-and-rill/tree/main
 设计不需要打开游戏。直连需要 Agent 能在同一局域网的电脑上运行命令。
 
 ```text
-我想把方案建到游戏里。帮我检查设备和版本，告诉我怎么接入。先不要连接或修改世界。
+我已打开基岩版测试副本。请先向我确认内网地址和端口，只核对世界身份，然后退出。不要检查场地或施工。
 ```
 
 - **[基岩版局域网](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#开世界)**：先备份并打开测试副本，让 Agent 核对世界和空地。你单独授权后，它才会放置方块并复查。

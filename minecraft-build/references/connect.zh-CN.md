@@ -6,6 +6,15 @@
 
 ## 安装
 
+把[仓库链接](https://github.com/HarryWuxh/ridge-and-rill)发给可联网、能读写项目和运行本地命令的 Agent。也可以直接发：
+
+> 帮我接入这个 Minecraft 建造技能：https://github.com/HarryWuxh/ridge-and-rill
+> 在当前项目安装，检查环境并帮我连接游戏。进世界前先问我，不要放置方块。
+
+Agent 按[接入流程](https://github.com/HarryWuxh/ridge-and-rill/blob/main/AGENTS.md)获取并校验技能，安装到项目，读取入口并检查环境。已经安装时直接使用 `python3 -I -S -B scripts/onboard.py doctor`。不需要手动下载或解压。离线设计无需 Go；`lan: compiled` 仅表示本地客户端可编译。缺少依赖时先征求同意，不自动更改系统。
+
+**手动安装（可选）**
+
 [下载技能包](https://github.com/HarryWuxh/ridge-and-rill/releases/latest/download/minecraft-build.zip)，解压后保留完整的 `minecraft-build` 目录。让 Agent 读取本地项目里的这个文件夹，或用它自带的技能安装功能加载整个目录。任选一种，只保留一份。
 
 > 请读取项目里的 minecraft-build/SKILL.md，接下来用这个技能帮我建造。
@@ -39,6 +48,8 @@ $skill-installer 请安装 https://github.com/HarryWuxh/ridge-and-rill/tree/main
 ```text
 用随包的局域网客户端连接我的基岩版测试世界 HOST:PORT。需要时先在本机编译。只授权 identify，返回世界名、指纹和权限就停下，不检查场地、不放方块。
 ```
+
+仅对已获准的单个测试副本，Agent 在技能目录运行 `python3 -I -S -B scripts/onboard.py identify --server HOST:PORT --allow-join`。这会临时编译客户端并只核对身份，不会检查场地或施工。只有 `world: identified_and_disconnected` 代表已核对并退出。
 
 成功时会返回 `world="..." fingerprint=... permission=...`。先核对世界名和地标。`identify` 会以 `LocalBuilder` 短暂加入，可能触发游戏模拟，但不发施工命令。每次请求结束后角色都会离开，不是常驻聊天机器人。
 

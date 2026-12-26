@@ -2,7 +2,7 @@
 
 [English](https://github.com/HarryWuxh/ridge-and-rill#readme) · [中文](https://github.com/HarryWuxh/ridge-and-rill/blob/main/README.zh-CN.md)
 
-解压后，把整个 `minecraft-build` 目录安装到 Agent 的技能目录，或让 Agent 直接读取 [SKILL.md](SKILL.md)。不需要原工程、存档或聊天记录。
+把 [GitHub 项目链接](https://github.com/HarryWuxh/ridge-and-rill) 发给能访问本地文件和终端的 Agent，让它按[接入流程](https://github.com/HarryWuxh/ridge-and-rill/blob/main/AGENTS.md)安装并检查环境。无需手动下载、解压。已经安装就直接从 [SKILL.md](SKILL.md) 开始。安装不代表已连接游戏。
 
 ## 先说你想要什么
 

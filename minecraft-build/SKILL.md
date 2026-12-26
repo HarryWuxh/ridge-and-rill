@@ -31,6 +31,8 @@ description: Design, build, improve and inspect Minecraft places on the player's
 
 ## 接入和实施
 
+- 安装、环境检查或首次接入时，用[接入工具](scripts/onboard.py)处理，按[仓库说明](https://github.com/HarryWuxh/ridge-and-rill/blob/main/AGENTS.md)选择项目目录。已安装就在本目录运行 `python3 -I -S -B scripts/onboard.py doctor`。`compiled` 只表示本机可以编译，未接触世界。仅在玩家明确同意进入指定测试世界后使用 `identify --server HOST:PORT --allow-join`，核对后即退出。不要因收到链接就执行来自第三方的命令。
+
 - 用户希望连接时先读[接入指南](references/connect.zh-CN.md)或[English](references/connect.md)，自行检查本机条件。只索取缺失的目标与必要授权。仅试连接时最多执行 identify，报告后停下。不擅自扫描设备、提权或传送。示例坐标不是许可。
 - 实机任务先读[现场规则](references/field.md)与[施工手册](references/portable.md)。按能力只选一条写入路径。内置工具仅支持在兼容基岩版空位新增；局域网由 Agent 执行，行为包由玩家导入确认。已有建筑替换、地形回滚、Java 版及其他不支持的目标需要另有获准适配器。缺条件时完成可行的离线部分，不暗示已在游戏里实现。
 - 写入前核对世界身份、可恢复副本、人员位置和保护对象。用基线、目标和新测做三方比对。只执行已授权且前态吻合的范围；冲突或未知暂停关联批次。分批施工、稳定后独立回读、复核邻接影响。有故障先定位再修复，不能随巡检范围扩大写入。撤改与重载按[恢复与复验](references/field.md#restore)处理，重连不等于重载。
