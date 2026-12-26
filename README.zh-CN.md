@@ -4,7 +4,7 @@
 
 从进门就能用的工作台，到连起住宅、集市和码头的街巷，它会把屋里屋外一起规划好。
 
-**[看建造示例](#example)** · [开始使用](#start) · [接入游戏](#connect) · [给 Agent 的接入说明](AGENTS.md) · [作品展示](#gallery) · [中文网站](https://harrywuxh.github.io/ridge-and-rill/zh.html) · [English](README.md)
+**[看建造示例](#example)** · [开始使用](#start) · [接入游戏](#connect) · [为什么用它](#why) · [给 Agent 的接入说明](AGENTS.md) · [作品展示](#gallery) · [中文网站](https://harrywuxh.github.io/ridge-and-rill/zh.html) · [English](README.md)
 
 <a name="example"></a>
 
@@ -71,6 +71,20 @@ $skill-installer 请安装 https://github.com/HarryWuxh/ridge-and-rill/tree/main
 - **[基岩版局域网](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#开世界)**：先备份并打开测试副本，让 Agent 核对世界和空地。你单独授权后，它才会放置方块并复查。
 - **[基岩版行为包](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#行为包)**：Agent 准备文件，你在支持导入的设备上确认施工。
 - **[Java 版或手动搭建](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.zh-CN.md#离线)**：让 Agent 给出逐层图纸和用料清单，无需开放存档。
+
+<a name="why"></a>
+
+## 为什么用山城营造录？
+
+**先设计整体，再决定每一栋怎么建。** 每栋建筑都在争当主角，整座城反而没有了中心。山城营造录让 Agent 从你想怎样生活出发，把地形、建筑和它们之间的空间放在一起设计，再用同一套标准判断每次改动是否让整体变得更好。
+
+1. **从生活方式推导空间布局。** 从房间到街区，Agent 先理清哪些地方常要来回走，哪些活动需要彼此隔开，再顺着地势和水系组织空间。通行、停留和远眺需要的空地，与建筑一起规划。
+2. **用主次和节奏串起空间。** 沿玩家的来路安排主景、转折和背景。建筑的高低、疏密和空间的开合决定了人先看见什么、在哪里转向、走近后又能发现什么。
+3. **统一建筑语言，保留个体差异。** 整组建筑共享比例、结构和用材的规则，再按各自的功能与重要性分配体量和细节。即使分期扩建，新旧街区也能彼此呼应，各有面貌。
+4. **让总图和方块尺度相互校准。** 总图划定每栋建筑能占多大地方，Agent 用方块实尺试建，反推结构、通行和使用至少需要多少空间。两者冲突时，重新推敲间距、朝向和体量，必要时重排总图。
+5. **用整体体验检验每一次改动。** 从相同视角对比新旧方案，远看轮廓，沿途看空间变化，走进去检验日常使用。即使单栋更精美，只要它遮住主景或切断原有动线，就要回到布局重新设计。
+
+[麦帆渡与双钟坡：看两座村庄如何共用一张总图 →](https://harrywuxh.github.io/ridge-and-rill/showcase-zh.html#twins)
 
 <a name="gallery"></a>
 

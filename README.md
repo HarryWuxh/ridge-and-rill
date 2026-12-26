@@ -2,7 +2,7 @@
 
 **From one cabin to a whole village.** Tell your AI agent what you want in Minecraft. It designs and builds it for you, from a fully furnished cabin to a village with winding lanes, market stalls and lantern-lit docks.
 
-**[See examples](#example)** · [Get started](#start) · [Connect to Minecraft](#connect) · [Setup for agents](AGENTS.md) · [Showcase](#gallery) · [Website](https://harrywuxh.github.io/ridge-and-rill/?lang=en) · [简体中文](README.zh-CN.md)
+**[See examples](#example)** · [Get started](#start) · [Connect to Minecraft](#connect) · [Why this skill](#why) · [Setup for agents](AGENTS.md) · [Showcase](#gallery) · [Website](https://harrywuxh.github.io/ridge-and-rill/?lang=en) · [简体中文](README.zh-CN.md)
 
 <a name="example"></a>
 
@@ -69,6 +69,20 @@ My Bedrock test copy is open. Confirm the private host and port with me. Join on
 - **[Bedrock LAN](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#host)**: Back up your world and open a test copy. Have your agent check the world and empty site. Approve placement separately, then let it build and verify.
 - **[Bedrock behavior pack](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#pack)**: Your agent prepares the pack. You import and confirm placement on a supported device.
 - **[Java Edition or manual building](https://github.com/HarryWuxh/ridge-and-rill/blob/main/minecraft-build/references/connect.md#offline)**: Ask for a layer guide and materials list. No world access required.
+
+<a name="why"></a>
+
+## Why Ridge & Rill?
+
+**Plan the whole place before designing each building.** When every building competes for attention, a town loses its center. Ridge & Rill helps your agent plan around how you live, fitting buildings and open spaces to the land. It judges every revision by how well the whole place works.
+
+1. **Plan around how you live.** From rooms to districts, your agent keeps frequent trips short and separates activities that clash. Slopes and waterways shape the layout. Routes, gathering places and views get space from the start.
+2. **Compose the view as you move.** A landmark gives you a bearing. A shift in height or density marks a turn. Your agent alternates focal points with quieter stretches so each destination comes into view as you approach.
+3. **Give different buildings a shared identity.** Shared proportions, structural patterns and materials give a settlement its character. Purpose and prominence guide the size and detail of each building, so new districts belong without looking identical.
+4. **Test the master plan at block scale.** The site sets an upper limit on each footprint. A full-scale trial shows how much space the structure and its occupants need. If the two clash, your agent rethinks spacing, orientation and size, even if that means redrawing the plan.
+5. **Judge each revision in context.** Your agent compares drafts from the same viewpoints and checks the routes you use. If a finer building hides a landmark or cuts off a route, it’s time to revisit the layout.
+
+[See how two villages share one plan →](https://harrywuxh.github.io/ridge-and-rill/showcase.html?lang=en#twins)
 
 <a name="gallery"></a>
 
